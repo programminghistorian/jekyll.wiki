@@ -52,8 +52,9 @@ When the Markdown is rendered by Jekyll, this line will produce HTML that looks 
 
 As currently configured, the [figure include](../_includes/figure.html) will use the `src` parameter both for the image tag and as the `href` attribute for the link, and the `caption` parameter both for the image tag's `alt` attribute and the `figcaption`. (Hat tip to [Stackoverflow](http://stackoverflow.com/questions/19331362/using-an-image-caption-in-markdown-jekyll) for this nifty trick.)
 
+Note that when figure tags are added this way, the image will not show up in the Github repo preview, but will be rendered on the live site by Jekyll.
+
 ## Footnotes
 
 Jekyll does not support footnotes, even though many Markdown parsers (like [pandoc](http://johnmacfarlane.net/pandoc/)) do. To make use of footnote markup, one would need to convert the Markdown to HTML on a local machine using the parser, being careful to preserve other Programming Historian specific syntax, and then push that HTML directly into the `_site` folder.
-
 
