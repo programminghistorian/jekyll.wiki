@@ -1,0 +1,59 @@
+Most of the syntax described in [Markdown Basics](https://help.github.com/articles/markdown-basics) and [Github Flavored Markdown](https://help.github.com/articles/github-flavored-markdown) should be rendered on the Programming Historian static site, including Markdown PHP style tables. Github provides a [good beginner's guide to Markdown](https://guides.github.com/features/mastering-markdown/). For an introduction to Jekyll, see the [Jekyll Bootstrap](http://jekyllbootstrap.com/lessons/jekyll-introduction.html) site.
+
+The following kinds of syntax will need special handling, though.
+
+## Metadata Headers
+
+Jekyll (the underlying software that renders Github Pages) uses special [YAML front-matter blocks](http://jekyllrb.com/docs/frontmatter/) to store metadata about a page. Lessons on Programming Historian will need to include, at a minimum, a YAML block with these fields:
+
+``` yaml
+---
+title: Data Mining the Internet Archive Collection
+author: Caleb McDaniel
+date: 2014-03-03
+reviewers: William J. Turkel
+layout: default
+---
+```
+
+Note that because colons are a special character in YAML, values that contain colons (for example, a title that also has a subtitle) must be handled using YAML's syntax for block literals:
+
+``` yaml
+---
+title: |
+    Data Mining the Internet Archive Collection: An Introduction
+author: Caleb McDaniel
+date: 2014-03-03
+reviewers: William J. Turkel
+layout: default
+---
+```
+
+For more information, see the [YAML homepage](http://www.yaml.org).
+
+## Figures
+
+The `figure` and `figcaption` [elements provided by HTML5](http://html5doctor.com/the-figure-figcaption-elements/) provide useful ways to link text with an image, and were used extensively on the old Programming Historian site. To implement figures on the static site, use the following Liquid template line where you want the figure to go:
+
+    {% include figure.html src="../images/filename" caption="Caption to image" %}
+
+When the Markdown is rendered by Jekyll, this line will produce HTML that looks like this:
+
+``` html
+<figure>
+    <a href="../images/filename">
+       <img src="../images/filename" alt="Caption to image">
+    </a>
+<figcaption>
+    Caption to image
+</figcaption>
+</figure>
+```
+
+As currently configured, the [figure include](../_includes/figure.html) will use the `src` parameter both for the image tag and as the `href` attribute for the link, and the `caption` parameter both for the image tag's `alt` attribute and the `figcaption`. (Hat tip to [Stackoverflow](http://stackoverflow.com/questions/19331362/using-an-image-caption-in-markdown-jekyll) for this nifty trick.)
+
+## Footnotes
+
+Jekyll does not support footnotes, even though many Markdown parsers (like [pandoc](http://johnmacfarlane.net/pandoc/)) do. To make use of footnote markup, one would need to convert the Markdown to HTML on a local machine using the parser, being careful to preserve other Programming Historian specific syntax, and then push that HTML directly into the `_site` folder.
+
+
