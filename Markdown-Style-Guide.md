@@ -54,6 +54,32 @@ As currently configured, the [figure include](../_includes/figure.html) will use
 
 Note that when figure tags are added this way, the image will not show up in the Github repo preview, but will be rendered on the live site by Jekyll. See an [example of the preview with figures here](https://github.com/programminghistorian/jekyll/blob/3c3f97d3f05dd26149a398b9daa19793fe9f7820/lessons/working-with-web-pages.md), and the [live version here](http://programminghistorian.github.io/jekyll/lessons/working-with-web-pages).
 
+## Tables
+
+Rarely, you may need to create HTML tables. To do so, use the [extended table syntax](https://michelf.ca/projects/php-markdown/extra/#table) provided by Markdown PHP Extra, which is enabled by a special option on our Jekyll blog.
+
+The key principle to note is that columns are separated by pipe characters (`|`), and the header row is set off by dashes from the other rows.
+
+Here's an example:
+
+```
+| First Header  | Second Header |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
+```
+
+Note that the columns do not have to line up for the table to render correctly. For example, this also would work:
+
+```
+| First | Second |
+| ------------- | ------------- |
+| Content | Content  |
+| Content Cell  | Content Cell  | 
+```
+
+Adding colons to the dashed line separating the header row from the others can also control column alignment, as explained in the [full instructions for this feature](https://michelf.ca/projects/php-markdown/extra/#table).
+
 ## Footnotes
 
 Jekyll does not support footnotes, even though many Markdown parsers (like [pandoc](http://johnmacfarlane.net/pandoc/)) do. To make use of footnote markup, one would need to convert the Markdown to HTML on a local machine using the parser, being careful to preserve other Programming Historian specific syntax, and then push that HTML directly into the `_site` folder.
