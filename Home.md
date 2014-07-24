@@ -43,7 +43,7 @@ Caleb will help out by working on various of the lessons assigned to others, and
 - applied-archival-downloading-with-wget.md
 - automated-downloading-with-wget.md
 - cleaning-data-with-openrefine.md
-- cleaning-ocrd-text-with-regular-expressions.md
+- ~~cleaning-ocrd-text-with-regular-expressions.md~~ (Caleb)
 - code-reuse-and-modularity.md
 - counting-frequencies-from-zotero-items.md
 - counting-frequencies.md
