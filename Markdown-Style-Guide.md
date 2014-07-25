@@ -2,7 +2,7 @@ Most of the syntax described in [Markdown Basics](https://help.github.com/articl
 
 The following kinds of syntax will need special handling, though.
 
-## Metadata Headers
+## Metadata
 
 Jekyll (the underlying software that renders Github Pages) uses special [YAML front-matter blocks](http://jekyllrb.com/docs/frontmatter/) to store metadata about a page. Lessons on Programming Historian will need to include, at a minimum, a YAML block with these fields:
 
