@@ -9,7 +9,8 @@ Jekyll (the underlying software that renders Github Pages) uses special [YAML fr
 ``` yaml
 ---
 title: Data Mining the Internet Archive Collection
-author: Caleb McDaniel
+authors:
+- Caleb McDaniel
 date: 2014-03-03
 reviewers: William J. Turkel
 layout: default
@@ -21,13 +22,18 @@ Note that because colons are a special character in YAML, values that contain co
 ``` yaml
 ---
 title: |
-    Data Mining the Internet Archive Collection: An Introduction
-author: Caleb McDaniel
+    Getting Started with Topic Models: A MALLET Primer
+authors:
+- Ian Milligan
+- Shawn Graham
+- Scott Weingart
 date: 2014-03-03
 reviewers: William J. Turkel
 layout: default
 ---
 ```
+
+You must use the "list" format shown above for the authors field, even if there is only one author.
 
 For more information, see the [YAML homepage](http://www.yaml.org).
 
