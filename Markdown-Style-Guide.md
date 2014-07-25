@@ -89,3 +89,7 @@ Adding colons to the dashed line separating the header row from the others can a
 ## Footnotes
 
 Jekyll does not support footnotes, even though many Markdown parsers (like [pandoc](http://johnmacfarlane.net/pandoc/)) do. To make use of footnote markup, one would need to convert the Markdown to HTML on a local machine using the parser, being careful to preserve other Programming Historian specific syntax, and then push that HTML directly into the `_site` folder.
+
+## Code Blocks
+
+In some cases, code block formatting has been used to indicate the output of a program, rather than source code per se.  Use three backticks to represent output and three backticks followed by the language name (e.g., python) to represent code.
