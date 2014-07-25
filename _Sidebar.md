@@ -1,6 +1,7 @@
 ### For Editors
 
 - [[Markdown Style Guide]]
+- [[Adding New Lessons]]
 - [[Editing Lessons on GitHub]]
 - [[Creating Blog Posts]]
 - [[Reporting Issues]]
