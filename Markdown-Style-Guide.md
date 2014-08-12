@@ -93,3 +93,11 @@ Jekyll does not support footnotes, even though many Markdown parsers (like [pand
 ## Code Blocks
 
 In some cases, code block formatting has been used to indicate the output of a program, rather than source code per se.  Use three backticks to represent output and three backticks followed by the language name (e.g., python) to represent code.
+
+## Quotation Marks
+
+Whenever possible use straight single and double quotation marks for quotes and apostrophes. The Stylesheet that we are using will convert these into so-called smart quotes.
+
+## Emphasis Tagging
+
+Try to use backticks for reserved code words (as in `for` loop) and file names (e.g., `obo.py`). All other emphasis is done with paired asterisks (as in *client*, *protocol*, *The Old Bailey Online*).
