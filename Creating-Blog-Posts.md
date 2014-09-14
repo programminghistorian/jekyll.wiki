@@ -29,6 +29,6 @@ You don't need to include a date, because that will be inferred from the filenam
 
 ## Adding Author Avatar
 
-The author info section at the bottom of each blog post includes an author photo. This photo should be a PNG file in the `_images` directory whose name is the same as the author, except for a hyphen instead of a space. 
+The author info section at the bottom of each blog post includes an author photo. This photo should be a PNG file in the `avatars` directory whose name is the same as the author, except for a hyphen instead of a space. 
 
-So, to use the example post front matter above, there should be a `Miriam-Posner.png` photo file in `_images`.  This filename is case sensitive. If the post is written by someone who has not posted before, you'll need to add an avatar.
+So, to use the example post front matter above, there should be a `Miriam-Posner.png` photo file in `avatars`.  This filename is case sensitive. If the post is written by someone who has not posted before, you'll need to add an avatar.
