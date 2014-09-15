@@ -24,7 +24,7 @@ If you want the images to be seen in the GitHub preview, you should use syntax l
 
     ![Description of image](../../images/filename.png)
 
-The `../../` is important. Ultimately, when the lesson is published, you'll need to use the Figure syntax described in our [Markdown Style Guide](https://github.com/programminghistorian/jekyll/wiki/Markdown-Style-Guide#figures).
+The `../../` is important if you are trying to get the images to show up within GitHub's preview of the draft. Ultimately, when the lesson is published, you'll need to use the Figure syntax described in our [Markdown Style Guide](https://github.com/programminghistorian/jekyll/wiki/Markdown-Style-Guide#figures).
 
 ## Create Author Bio
 
