@@ -60,6 +60,8 @@ As currently configured, the [figure include](../_includes/figure.html) will use
 
 Note that when figure tags are added this way, the image will not show up in the Github repo preview, but will be rendered on the live site by Jekyll. See an [example of the preview with figures here](https://github.com/programminghistorian/jekyll/blob/3c3f97d3f05dd26149a398b9daa19793fe9f7820/lessons/working-with-web-pages.md), and the [live version here](http://programminghistorian.github.io/jekyll/lessons/working-with-web-pages).
 
+The `../images` part of the `src` path presumes that the file you are editing is within a directory that resides at the root of the repository (that is, at the same directory level as the `images` folder). Usually, these figures will appear in `lessons`, which are at the same directory level as `images`, so the `../` part of the path will enable Jekyll to find the image.
+
 ## Tables
 
 Rarely, you may need to create HTML tables. To do so, use the [extended table syntax](https://michelf.ca/projects/php-markdown/extra/#table) provided by Markdown PHP Extra, which is enabled by a special option on our Jekyll blog.
