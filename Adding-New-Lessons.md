@@ -20,6 +20,12 @@ The name for the new lesson file should conform to these guidelines:
 
 If the lesson has any images, they need to be placed in the [images directory](https://github.com/programminghistorian/jekyll/tree/gh-pages/images) at the root of our repository. If you are unsure how to upload images file to the GitHub repository, email a zip file containing all the images to an editor who can "push" them online.
 
+If you want the images to be seen in the GitHub preview, you should use syntax like this:
+
+    ![Description of image](../../images/filename.png)
+
+The `../../` is important. Ultimately, when the lesson is published, you'll need to use the Figure syntax described in our [Markdown Style Guide](https://github.com/programminghistorian/jekyll/wiki/Markdown-Style-Guide#figures).
+
 ## Create Author Bio
 
 If the lesson has been written by a new author, you'll need to add information about the author to the site's [authors directory](https://github.com/programminghistorian/jekyll/blob/gh-pages/_data/authors.yml). Follow the syntax for the examples already included there:
