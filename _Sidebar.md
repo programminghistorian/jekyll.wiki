@@ -1,7 +1,7 @@
 ### For Editors
 
 - [[Markdown Style Guide]]
-- [[Adding New Lessons]]
+- [[Adding Lessons: Start to Finish]]
 - [[Editing Lessons on GitHub]]
 - [[Creating Blog Posts]]
 - [[Reporting Issues]]
