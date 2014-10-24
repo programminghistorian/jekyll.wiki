@@ -2,41 +2,6 @@ Most of the syntax described in [Markdown Basics](https://help.github.com/articl
 
 The following kinds of syntax will need special handling, though.
 
-## Metadata
-
-Jekyll (the underlying software that renders Github Pages) uses special [YAML front-matter blocks](http://jekyllrb.com/docs/frontmatter/) to store metadata about a page. Lessons on Programming Historian will need to include, at a minimum, a YAML block with these fields:
-
-``` yaml
----
-title: Data Mining the Internet Archive Collection
-authors:
-- Caleb McDaniel
-date: 2014-03-03
-reviewers: William J. Turkel
-layout: default
----
-```
-
-Note that because colons are a special character in YAML, values that contain colons (for example, a title that also has a subtitle) must be handled using YAML's syntax for block literals:
-
-``` yaml
----
-title: |
-    Getting Started with Topic Models: A MALLET Primer
-authors:
-- Ian Milligan
-- Shawn Graham
-- Scott Weingart
-date: 2014-03-03
-reviewers: William J. Turkel
-layout: default
----
-```
-
-You must use the "list" format shown above for the authors field, even if there is only one author.
-
-For more information, see the [YAML homepage](http://www.yaml.org).
-
 ## Figures
 
 The `figure` and `figcaption` [elements provided by HTML5](http://html5doctor.com/the-figure-figcaption-elements/) provide useful ways to link text with an image, and were used extensively on the old Programming Historian site. To implement figures on the static site, use the following Liquid template line where you want the figure to go:
