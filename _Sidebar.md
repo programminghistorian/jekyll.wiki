@@ -9,7 +9,7 @@
 ### For Writers
 
 - [[Markdown Style Guide]]
-- [[Editing Lessons on GitHub]]
+- [[Adding Lessons: Start to Finish]]
 
 ### For Readers
 
