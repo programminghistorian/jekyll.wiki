@@ -1,7 +1,7 @@
 ### For Editors
 
 - [[Markdown Style Guide]]
-- [[Adding Lessons: Start to Finish]]
+- [[New Lesson Workflow]]
 - [[Editing Lessons on GitHub]]
 - [[Creating Blog Posts]]
 - [[Reporting Issues]]
@@ -9,7 +9,7 @@
 ### For Writers
 
 - [[Markdown Style Guide]]
-- [[Adding Lessons: Start to Finish]]
+- [[New Lesson Workflow]]
 
 ### For Readers
 
