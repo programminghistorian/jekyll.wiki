@@ -106,10 +106,10 @@ Whitespace is important, so be sure that the indentation matches the other examp
 
 At this point, the **Editor**, the **Author**, and any reviewers will want to carefully go over the lesson looking for errors. Since the **Editor** will have permission to edit the repo on GitHub, he or she can correct errors simply by following the instructions for [[Editing Lessons on GitHub]].
 
-Authors and reviewers should instead suggest or make changes in one of the following ways, all of which assume they have created a GitHub account and are logged in:
+Authors and reviewers should instead suggest or make changes in **ONE** of the following ways, all of which assume they have created a GitHub account and are logged in:
 
-- Submit pull requests for the lesson (if they are comfortable using GitHub).
-- Follow the instructions for [[Reporting Issues]].
+- Submit pull requests for the lesson (if they are comfortable using GitHub); *OR*
+- Follow the instructions for [[Reporting Issues]]; *OR*
 - Comment directly on a line that needs changing.
 
 To use this last option, the **Author** or reviewer should first navigate to the  [lessons directory](https://github.com/programminghistorian/jekyll/tree/gh-pages/lessons/) and click on the relevant lesson. Next, click on the history button:
