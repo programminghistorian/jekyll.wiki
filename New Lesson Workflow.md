@@ -79,7 +79,7 @@ Finally, at the bottom of the page, click on the `Commit new file` button.
 
 ## Push Images
 
-If the lesson has any images, please give them consistent, serial filenames that clearly relate to the lesson in which they will appear. (For example, `qgis-intro-1.png`, `qgis-intro-2.png`, and so on.) Web-friendly formats such as PNG or JPEG should be used.
+If the lesson has any images, please give them consistent, serial filenames that clearly relate to the lesson in which they will appear. It is preferable to use the same hyphenated filename slug used for the lesson itself, followed by numbers to indicate which figure it is (For example, `counting-frequencies-1.png`, `counting-frequencies-2.png`, and so on.) Make sure the images are in web-friendly formats such as PNG or JPEG.
 
 The appropriately named images then need to be placed in the [images directory](https://github.com/programminghistorian/jekyll/tree/gh-pages/images) at the root of our repository. Data files linked from the lessons should go in the [assets directory](https://github.com/programminghistorian/jekyll/tree/gh-pages/assets).
 
