@@ -79,7 +79,9 @@ Finally, at the bottom of the page, click on the `Commit new file` button.
 
 ## Push Images
 
-If the lesson has any images, they need to be placed in the [images directory](https://github.com/programminghistorian/jekyll/tree/gh-pages/images) at the root of our repository. Data files linked from the lessons should go in the [assets directory](https://github.com/programminghistorian/jekyll/tree/gh-pages/assets).
+If the lesson has any images, please give them consistent, serial filenames that clearly relate to the lesson in which they will appear. (For example, `qgis-intro-1.png`, `qgis-intro-2.png`, and so on.) Web-friendly formats such as PNG or JPEG should be used.
+
+The appropriately named images then need to be placed in the [images directory](https://github.com/programminghistorian/jekyll/tree/gh-pages/images) at the root of our repository. Data files linked from the lessons should go in the [assets directory](https://github.com/programminghistorian/jekyll/tree/gh-pages/assets).
 
 This can be done by an author pull request, or by an editor who has "push" access to the repo. If you are unsure how to upload images file to the GitHub repository, email a zip file containing all the images to an editor who can "push" them online.
 
