@@ -22,7 +22,8 @@ title: Data Mining the Internet Archive Collection
 authors:
 - Caleb McDaniel
 date: 2014-03-03
-reviewers: William J. Turkel
+reviewers:
+- William J. Turkel
 layout: default
 ---
 ```
@@ -38,12 +39,13 @@ authors:
 - Shawn Graham
 - Scott Weingart
 date: 2014-03-03
-reviewers: William J. Turkel
+reviewers:
+- William J. Turkel
 layout: default
 ---
 ```
 
-You must use the "list" format shown above for the authors field, even if there is only one author.
+You must use the "list" format shown above for the authors and reviewers fields, even if there is only one author or reviewer.
 
 For more information, see the [YAML homepage](http://www.yaml.org).
 
