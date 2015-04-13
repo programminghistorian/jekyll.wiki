@@ -16,3 +16,4 @@
 ### For Readers
 
 - [[Reporting Issues]]
+- [People Using the PH](https://github.com/programminghistorian/jekyll/wiki/People-who-use-the-Programming-Historian)
