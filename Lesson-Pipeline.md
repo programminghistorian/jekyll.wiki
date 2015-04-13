@@ -7,4 +7,4 @@ In Review:
 
 Under Development
 
-* First Steps with R
+* First Steps with R (Caleb McDaniel & William J. Turkel, eds.)
