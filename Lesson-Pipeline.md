@@ -4,6 +4,11 @@ __In Review:__
 
 * Antconc for Historians (Fred Gibbs, ed.)
 * Paper Machines: Topic modeling lesson (Adam Crymble, ed.)
+* Getting Started with Markdown (Fred Gibbs, ed.)
+
+__Does not have an editor:__
+
+* Httr https://github.com/programminghistorian/jekyll/pull/77
 
 __Under Development__
 
