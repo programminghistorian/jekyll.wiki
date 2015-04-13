@@ -5,6 +5,7 @@
 - [[Editing Lessons on GitHub]]
 - [[Creating Blog Posts]]
 - [[Reporting Issues]]
+- [[Lesson Pipeline]]
 
 ### For Writers
 
