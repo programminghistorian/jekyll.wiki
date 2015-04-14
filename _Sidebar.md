@@ -5,6 +5,7 @@
 - [[Editing Lessons on GitHub]]
 - [[Creating Blog Posts]]
 - [[Reporting Issues]]
+- [[Website Usability Testing]]
 - [[Lesson Pipeline]]
 
 ### For Writers
