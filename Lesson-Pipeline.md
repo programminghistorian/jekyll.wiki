@@ -1,22 +1,25 @@
-This is a list of lessons that the author has agreed to write or that is currently in review.
+Lessons in various stages of production and the managing editor:
 
-__In Review:__
-
-* Antconc for Historians (Fred Gibbs, ed.)
-* Paper Machines: Topic modeling lesson (Adam Crymble, ed.)
-* Getting Started with Markdown (Fred Gibbs, ed.)
-
-__Does not have an editor:__
-
+__Does not have an editor:__  
 * Httr https://github.com/programminghistorian/jekyll/pull/77
 
-__Under Development__
 
+__In Review:__  
+* Antconc for Historians (FG)
+* Getting Started with Markdown (FG)
+* Paper Machines: Topic modeling lesson (Adam Crymble, ed.)
+
+
+__Under Development__  
+* Renaming Lots of Image Files with Python (FG)
+* Python and the HathiTrust Data API (FG)
 * First Steps with R (Caleb McDaniel & William J. Turkel, eds.)
-* TF-IDF in Libre Office (Fred Gibbs, ed.)
 * Part of Speech tagging (Adam Crymble, ed.)
 * OCR Workflow (Caleb McDaniel, ed.)
 * Massmine.org start up (Ian Milligan, ed.)
 * SQLite data to database (William J. Turkel, ed.)
 * XSLT on ALTO XML (Adam Crymble, ed.)
 
+
+__Drifters__
+* TF-IDF in Libre Office (FG)
