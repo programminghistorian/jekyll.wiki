@@ -25,3 +25,7 @@ For more information on pull requests, see the GitHub Guide on [Forking Projects
 ## Send Us an Email
 
 If you are unable to create an issue or make a pull request, you can also contact us by email. Just head to the [Contribute page](http://programminghistorian.github.io/jekyll/contribute) to find out how to contact an editor.
+
+## Further Resources for Git and GitHub
+
+Using Git and GitHub can be fairly simple once you get the hang of it.  If you are interested in learning more and contributing, the [GitHub](https://help.github.com/articles/good-resources-for-learning-git-and-github/) website is a great place to start.
