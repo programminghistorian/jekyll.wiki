@@ -20,6 +20,7 @@ __Under Development__
 * Massmine.org start up (Ian Milligan, ed.)
 * SQLite data to database (William J. Turkel, ed.)
 * XSLT on ALTO XML (Adam Crymble, ed.)
+* Correlation Mining in Time Series Data (William J. Turkel, ed.)
 
 
 __Drifters__
