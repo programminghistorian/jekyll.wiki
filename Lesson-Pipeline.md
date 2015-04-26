@@ -21,6 +21,11 @@ __Under Development__
 * SQLite data to database (William J. Turkel, ed.)
 * XSLT on ALTO XML (Adam Crymble, ed.)
 * Correlation Mining in Time Series Data (William J. Turkel, ed.)
+* Intro to APIs -- what they're good for, how to make requests and use the results. (James Baker w Adam Crymble, eds.)
+* Harvesting -- use an API to assemble a dataset for offline analysis of metadata, text or images (James Baker w Adam Crymble, eds.).
+* Integration -- Enrich existing sites by bringing in API results on the fly. Create a simple widget (James Baker w Adam Crymble, eds.).
+* Interfaces -- Using APIs to create alternative views of cultural collections. Create a simple visualisation (James Baker w Adam Crymble, eds.).
+* Activation -- Using APIs beyond the web page. Create a Twitter bot (James Baker w Adam Crymble, eds.).
 
 
 __Drifters__
