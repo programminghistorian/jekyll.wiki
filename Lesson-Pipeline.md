@@ -16,7 +16,6 @@ __Under Development__
 * Python and the HathiTrust Data API (FG)
 * First Steps with R (Caleb McDaniel & William J. Turkel, eds.)
 * Part of Speech tagging (Adam Crymble, ed.)
-* OCR Workflow (Caleb McDaniel, ed.)
 * Massmine.org start up (Ian Milligan, ed.)
 * SQLite data to database (William J. Turkel, ed.)
 * XSLT on ALTO XML (Adam Crymble, ed.)
