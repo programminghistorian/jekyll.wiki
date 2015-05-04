@@ -14,7 +14,7 @@ __In Review:__
 __Under Development__  
 * Renaming Lots of Image Files with Python (FG)
 * Python and the HathiTrust Data API (FG)
-* First Steps with R (Caleb McDaniel & William J. Turkel, eds.)
+* First Steps with R (William J. Turkel, eds.)
 * Part of Speech tagging (Adam Crymble, ed.)
 * Aaron Beveridge and Nicholas van Horn, Massmine.org start up (Ian Milligan, ed.)
 * Erin Bush, SQLite data to database (William J. Turkel, ed.)
