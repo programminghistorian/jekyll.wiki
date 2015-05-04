@@ -28,4 +28,4 @@ __Under Development__
 
 
 __Drifters__
-* TF-IDF in Libre Office (FG)
+* Doug Knox and Anupam Basu, TF-IDF in Libre Office (FG)
