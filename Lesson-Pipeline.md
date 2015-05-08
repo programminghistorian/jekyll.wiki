@@ -9,23 +9,21 @@ __In Review:__
 * Heather Froelich, Antconc for Historians (FG)
 * Getting Started with Markdown (FG)
 * Erick Piersen, Paper Machines: Topic modeling lesson (Adam Crymble, ed.)
-
+* Erin Bush, SQLite data to database (William J. Turkel, ed.)
 
 __Under Development__  
 * Renaming Lots of Image Files with Python (FG)
 * Python and the HathiTrust Data API (FG)
-* First Steps with R (William J. Turkel, eds.)
+* Taryn Dewar, First Steps with R (William J. Turkel, ed.)
 * Part of Speech tagging (Adam Crymble, ed.)
 * Aaron Beveridge and Nicholas van Horn, Massmine.org start up (Ian Milligan, ed.)
-* Erin Bush, SQLite data to database (William J. Turkel, ed.)
 * Matthew Christy and Michelle Moravac, XSLT on ALTO XML (Adam Crymble, ed.)
-* Correlation Mining in Time Series Data (William J. Turkel, ed.)
+* Douglas Duhaime, Correlation Mining in Time Series Data (William J. Turkel, ed.)
 * Tim Sherratt, Intro to APIs -- what they're good for, how to make requests and use the results. (James Baker w Adam Crymble, eds.)
 * Tim Sherratt, Harvesting -- use an API to assemble a dataset for offline analysis of metadata, text or images (James Baker w Adam Crymble, eds.).
 * Tim Sherratt, Integration -- Enrich existing sites by bringing in API results on the fly. Create a simple widget (James Baker w Adam Crymble, eds.).
 * Tim Sherratt, Interfaces -- Using APIs to create alternative views of cultural collections. Create a simple visualisation (James Baker w Adam Crymble, eds.).
 * Tim Sherratt, Activation -- Using APIs beyond the web page. Create a Twitter bot (James Baker w Adam Crymble, eds.).
-
 
 __Drifters__
 * Doug Knox and Anupam Basu, TF-IDF in Libre Office (FG)
