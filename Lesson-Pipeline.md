@@ -9,7 +9,7 @@ __In Review:__
 * Heather Froelich, Antconc for Historians (FG)
 * Getting Started with Markdown (FG)
 * Erick Piersen, Paper Machines: Topic modeling lesson (Adam Crymble, ed.)
-* Erin Bush, SQLite data to database (William J. Turkel, ed.)
+* Erin Bush, Organizing and Managing your Research Data in SQLite (William J. Turkel, ed.)
 
 __Under Development__  
 * Renaming Lots of Image Files with Python (FG)
