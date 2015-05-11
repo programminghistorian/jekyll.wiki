@@ -24,6 +24,7 @@ __Under Development__
 * Tim Sherratt, Integration -- Enrich existing sites by bringing in API results on the fly. Create a simple widget (James Baker w Adam Crymble, eds.).
 * Tim Sherratt, Interfaces -- Using APIs to create alternative views of cultural collections. Create a simple visualisation (James Baker w Adam Crymble, eds.).
 * Tim Sherratt, Activation -- Using APIs beyond the web page. Create a Twitter bot (James Baker w Adam Crymble, eds.).
+* Kim Pham, Introduction to the Google Maps Javascript API. Conceptual introduction followed by example of creating your own map using OpenLondon data. (Ian Milligan, ed.)
 
 __Drifters__
 * Doug Knox and Anupam Basu, TF-IDF in Libre Office (FG)
