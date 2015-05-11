@@ -20,6 +20,7 @@ ___2014___
 * Jennifer Guiliano, '[Making/Building Digital History](http://devdh.org/files/downloads/Guiliano_Digital_History_Syllabus_Fall2014_IUPUI.pdf)', Indiana University-Purdue University Indianapolis, USA (Autumn 2014).
 * Andrew J. Torget, '[Introtudction to Digital Scholarship (HIST 5100)](http://torget.us/HIST5100/syllabus/)', University of North Texas, USA (Spring 2014).
 * Anne Mitchell Whisnant, '[Introduction to Public History (History 671)](http://publichistory.web.unc.edu/syllabus/)', UNC-Chapel Hill, USA (Autumn 2014).
+* Ian Milligan, '[Digital History (HIST 303)](https://ianmilli.files.wordpress.com/2014/01/w2014-hist-303.pdf)', University of Waterloo, Canada (Winter 2014).
 
 ___2013___
 
@@ -32,7 +33,6 @@ ___2013___
 ___2012___
 
 * Matthew Wilkens, '[Digital Humanities (English 90127)](http://www3.nd.edu/~mwilkens/Wilkens_DH_Syllabus_Init.pdf)', Notre Dame, USA (Autumn 2012).
-* Ian Milligan, '[The Historian's Digital Toolbox (HIST 2900)](https://ianmilli.files.wordpress.com/2012/04/digital-toolkit-syllabus.pdf)', University of Waterloo, Canada (Autumn 2012).
 
 ___2011___
 
