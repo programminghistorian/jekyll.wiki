@@ -1,8 +1,8 @@
 Lessons in various stages of production and the managing editor:
 
 __Does not have an editor:__  
-* Httr https://github.com/programminghistorian/jekyll/pull/77
-* Extracting Sets of Keywords from Free-Flowing Text
+* Peter Carr Jones, Httr https://github.com/programminghistorian/jekyll/pull/77
+* Adam Crymble, Extracting Sets of Keywords from Free-Flowing Text
 
 
 __In Review:__  
