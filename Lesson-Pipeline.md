@@ -7,7 +7,7 @@ __Does not have an editor:__
 
 __In Review:__  
 * Heather Froelich, Antconc for Historians (FG)
-* Getting Started with Markdown (FG)
+* Getting Started with Markdown (FG) https://github.com/programminghistorian/jekyll/pull/61
 * Erick Piersen, Paper Machines: Topic modeling lesson (Adam Crymble, ed.)
 * Erin Bush, Organizing and Managing your Research Data in SQLite (William J. Turkel, ed.)
 
