@@ -8,7 +8,6 @@ __Does not have an editor:__
 __In Review:__  
 * Heather Froelich, Antconc for Historians (FG)
 * [Getting Started with Markdown](https://github.com/programminghistorian/jekyll/pull/61) (FG)
-* Erick Piersen, Paper Machines: Topic modeling lesson (Adam Crymble, ed.)
 * Erin Bush, Organizing and Managing your Research Data in SQLite (William J. Turkel, ed.)
 
 __Under Development__  
@@ -28,3 +27,4 @@ __Under Development__
 
 __Drifters__
 * Doug Knox and Anupam Basu, TF-IDF in Libre Office (FG)
+* Erick Piersen, Paper Machines: Topic modeling lesson (Adam Crymble, ed.)
