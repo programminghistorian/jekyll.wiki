@@ -1,13 +1,13 @@
 Lessons in various stages of production and the managing editor:
 
 __Does not have an editor:__  
-* Peter Carr Jones, [Httr](https://github.com/programminghistorian/jekyll/pull/77), #77
+* Peter Carr Jones, [Httr](https://github.com/programminghistorian/jekyll/pull/77)
 * Adam Crymble, Extracting Sets of Keywords from Free-Flowing Text
 
 
 __In Review:__  
 * Heather Froelich, Antconc for Historians (FG)
-* Getting Started with Markdown (FG) https://github.com/programminghistorian/jekyll/pull/61
+* [Getting Started with Markdown](https://github.com/programminghistorian/jekyll/pull/61) (FG)
 * Erick Piersen, Paper Machines: Topic modeling lesson (Adam Crymble, ed.)
 * Erin Bush, Organizing and Managing your Research Data in SQLite (William J. Turkel, ed.)
 
