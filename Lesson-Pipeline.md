@@ -4,7 +4,7 @@ __Does not have an editor:__
 * Peter Carr Jones, [Httr](https://github.com/programminghistorian/jekyll/pull/77)
 
 __In Review:__  
-* Heather Froelich, Antconc for Historians (FG)
+* Heather Froelich, [Corpus Analysis with Antconc](https://github.com/programminghistorian/jekyll/blob/gh-pages/lessons/corpus-analysis-with-antconc.md) (FG)
 * Sarah Simpkin, [Getting Started with Markdown](https://github.com/programminghistorian/jekyll/pull/61) (FG)
 * Erin Bush, Organizing and Managing your Research Data in SQLite (William J. Turkel, ed.)
 
