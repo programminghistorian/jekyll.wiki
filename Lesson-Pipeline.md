@@ -5,11 +5,11 @@ __Does not have an editor:__
 
 __In Review:__  
 * Heather Froelich, Antconc for Historians (FG)
-* [Getting Started with Markdown](https://github.com/programminghistorian/jekyll/pull/61) (FG)
+* Sarah Simpkin, [Getting Started with Markdown](https://github.com/programminghistorian/jekyll/pull/61) (FG)
 * Erin Bush, Organizing and Managing your Research Data in SQLite (William J. Turkel, ed.)
 
 __Under Development__  
-* Mila Oiva, OCR Workflow with ScanTailor and Tesseract (FG)
+* Mila Oiva, [OCR Workflow with ScanTailor and Tesseract](https://github.com/programminghistorian/jekyll/pull/95) (FG)
 * Adam Crymble, Extracting Sets of Keywords from Free-Flowing Text (FG)
 * Gary Scales, Renaming Lots of Image Files with Python (FG)
 * Python and the HathiTrust Data API (FG)
