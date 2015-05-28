@@ -9,10 +9,11 @@ __In Review:__
 * Erin Bush, Organizing and Managing your Research Data in SQLite (William J. Turkel, ed.)
 
 __Under Development__  
-* Mila Oiva, [OCR Workflow with ScanTailor and Tesseract](https://github.com/programminghistorian/jekyll/pull/95) (FG)
-* Adam Crymble, Extracting Sets of Keywords from Free-Flowing Text (FG)
-* Gary Scales, Renaming Lots of Image Files with Python (FG)
-* Python and the HathiTrust Data API (FG)
+* Jim Clifford, Intro to NLTK (FG; May 28)
+* Mila Oiva, [OCR Workflow with ScanTailor and Tesseract](https://github.com/programminghistorian/jekyll/pull/95) (FG; May 26)
+* Adam Crymble, Extracting Sets of Keywords from Free-Flowing Text (FG; May 28)
+* Gary Scales, Renaming Lots of Image Files with Python (FG; May 7)
+* Iain Watts, Python and the HathiTrust Data API (FG; April 8)
 * Taryn Dewar, First Steps with R (William J. Turkel, ed.)
 * Part of Speech tagging (Adam Crymble, ed.)
 * Aaron Beveridge and Nicholas van Horn, Massmine.org start up (Ian Milligan, ed.)
