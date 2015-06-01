@@ -7,6 +7,7 @@
 - [[Reporting Issues]]
 - [[Website Usability Testing]]
 - [[Lesson Pipeline]]
+- [[Scholarly Activities]]
 
 ### For Writers
 
