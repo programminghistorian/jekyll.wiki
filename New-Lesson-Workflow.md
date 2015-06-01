@@ -59,38 +59,27 @@ published: false
 
 That line will make it possible to edit and review the Markdown lesson on GitHub without it being generated as part of our live HTML site.
 
+
 ## Create the Lesson File
 
-Once the lesson file has been drafted and named, there are *two options* for adding it to the Programming Historian GitHub repo so that the **Editor**, **Author**, and any reviewers can begin the process of editing it.
+Once the lesson file has been drafted and named, the author should fork the Programming Historian repository (or make sure an existing fork is in sync), [following these directions](https://help.github.com/articles/fork-a-repo/), add the new tutorial to the lessons directory in the forked repository, and issue a pull request. An editor will accept your pull request to add your new lesson to the main Programming Historian repository where other people can review it, and where it will eventually be published.
 
-### Option A: The Author Submits a Pull Request
 
-If the **Author** is familiar with the process of submitting a "pull request" on GitHub, he or she can fork the Jekyll repo, add the lesson file to the `lessons` directory, and submit a pull request that an **Editor** can then accept.
+## Referencing Images in Your Lesson
 
-### Option B: The Editor Creates the Lesson File
+If you use any images in your lesson, please give them consistent, serially numbered filenames that clearly relate to the lesson in which they will appear--ideally using the same hyphenated filename slug as the lesson itself (or an abbreviated version if the lesson title is rather long), followed by numbers to indicate which figure it is (For example, `counting-frequencies-1.png`, `counting-frequencies-2.png`, and so on.) Make sure the images are in web-friendly formats such as PNG or JPEG and sized appropriately (both in terms of pixels and bytes).
 
-Another option, recommended if either author or editor is unfamiliar with "pull requests," is for the **Author** to email the Markdown file to the **Editor**, who can then *copy and paste* the text from that file into a new file in our repo using GitHub's browser functionality.
+When referencing the images in your lesson (ie the Markdown code), use the syntax described in our [Markdown Style Guide](https://github.com/programminghistorian/jekyll/wiki/Markdown-Style-Guide#figures).
 
-First, navigate to the [lessons directory](https://github.com/programminghistorian/jekyll/tree/gh-pages/lessons/) in our repo. Then click on the plus sign to "create a new file here."
 
-![](https://cloud.githubusercontent.com/assets/1126864/4265405/40862476-3c4f-11e4-8daf-d42987c929bf.png)
+## Pushing Images
 
-Enter the hyphenated name of the file in the `Name your file . . .` box, with its `*.md` extension, and then paste the lesson sent by the editor into the editing box.
-
-Finally, at the bottom of the page, click on the `Commit new file` button.
-
-## Push Images
-
-If you use any images in your lesson, please give them consistent, serially numbered filenames that clearly relate to the lesson in which they will appear--perhaps using the same hyphenated filename slug as the lesson itself (or an abbreviated version if the lesson title is rather long), followed by numbers to indicate which figure it is (For example, `counting-frequencies-1.png`, `counting-frequencies-2.png`, and so on.) Make sure the images are in web-friendly formats such as PNG or JPEG.
-
-The appropriately named images then need to be placed in the [images directory](https://github.com/programminghistorian/jekyll/tree/gh-pages/images) at the root of our repository. Similarly, data files linked from the lessons should go in the [assets directory](https://github.com/programminghistorian/jekyll/tree/gh-pages/assets).
+Just as you added your lesson with a pull request, you'll need to do the same for your images. Images need to be placed in the [images directory](https://github.com/programminghistorian/jekyll/tree/gh-pages/images) at the root of our repository. Similarly, data files linked from the lessons should go in the [assets directory](https://github.com/programminghistorian/jekyll/tree/gh-pages/assets).
 
 When you have placed all of your images in the images directory, you should issue a pull request so that they can be merged into the main PH repository.
 
-When referencing the images in your lesson, use the syntax described in our [Markdown Style Guide](https://github.com/programminghistorian/jekyll/wiki/Markdown-Style-Guide#figures).
 
-
-## Create Author Bio
+## Create an Author Bio
 
 If the lesson has been written by a new author, you'll need to add information about the author to the site's [authors directory](https://github.com/programminghistorian/jekyll/blob/gh-pages/_data/authors.yml). Follow the syntax for the examples already included there:
 
@@ -101,7 +90,7 @@ If the lesson has been written by a new author, you'll need to add information a
        at the University of Saskatchewan.
 ```
 
-Whitespace is important, so be sure that the indentation matches the other examples.
+**Whitespace is important**, so be sure that the indentation matches the other examples.
 
 
 ## Review the Lesson for Errors
