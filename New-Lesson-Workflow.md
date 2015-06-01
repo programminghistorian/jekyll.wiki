@@ -81,17 +81,14 @@ Finally, at the bottom of the page, click on the `Commit new file` button.
 
 ## Push Images
 
-If the lesson has any images, please give them consistent, serial filenames that clearly relate to the lesson in which they will appear. It is preferable to use the same hyphenated filename slug used for the lesson itself, followed by numbers to indicate which figure it is (For example, `counting-frequencies-1.png`, `counting-frequencies-2.png`, and so on.) Make sure the images are in web-friendly formats such as PNG or JPEG.
+If you use any images in your lesson, please give them consistent, serially numbered filenames that clearly relate to the lesson in which they will appear--perhaps using the same hyphenated filename slug as the lesson itself (or an abbreviated version if the lesson title is rather long), followed by numbers to indicate which figure it is (For example, `counting-frequencies-1.png`, `counting-frequencies-2.png`, and so on.) Make sure the images are in web-friendly formats such as PNG or JPEG.
 
-The appropriately named images then need to be placed in the [images directory](https://github.com/programminghistorian/jekyll/tree/gh-pages/images) at the root of our repository. Data files linked from the lessons should go in the [assets directory](https://github.com/programminghistorian/jekyll/tree/gh-pages/assets).
+The appropriately named images then need to be placed in the [images directory](https://github.com/programminghistorian/jekyll/tree/gh-pages/images) at the root of our repository. Similarly, data files linked from the lessons should go in the [assets directory](https://github.com/programminghistorian/jekyll/tree/gh-pages/assets).
 
-This can be done by an author pull request, or by an editor who has "push" access to the repo. If you are unsure how to upload images file to the GitHub repository, email a zip file containing all the images to an editor who can "push" them online.
+When you have placed all of your images in the images directory, you should issue a pull request so that they can be merged into the main PH repository.
 
-If you want the images to be seen in the GitHub preview, you should use syntax like this when inserting images in the draft lessons:
+When referencing the images in your lesson, use the syntax described in our [Markdown Style Guide](https://github.com/programminghistorian/jekyll/wiki/Markdown-Style-Guide#figures).
 
-    ![Description of image](../images/filename.png)
-
-The `../` is important if you are trying to get the images to show up within GitHub's preview of the draft. Ultimately, when the lesson is published, you'll need to use the Figure syntax described in our [Markdown Style Guide](https://github.com/programminghistorian/jekyll/wiki/Markdown-Style-Guide#figures).
 
 ## Create Author Bio
 
@@ -105,6 +102,7 @@ If the lesson has been written by a new author, you'll need to add information a
 ```
 
 Whitespace is important, so be sure that the indentation matches the other examples.
+
 
 ## Review the Lesson for Errors
 
