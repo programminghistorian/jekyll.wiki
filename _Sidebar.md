@@ -13,7 +13,10 @@
 
 - [[Markdown Style Guide]]
 - [[New Lesson Workflow]]
-- [Correcting Your Lessons](https://github.com/programminghistorian/jekyll/wiki/New-Lesson-Workflow#review-the-lesson-for-errors)
+- [[Reviewing Lessons With GitHub]]
+
+### For Reviewers
+- [[Reviewing Lessons With GitHub]]
 
 ### For Readers
 
