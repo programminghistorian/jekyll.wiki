@@ -12,7 +12,7 @@
 ### For Writers
 
 - [[Markdown Style Guide]]
-- [[New Lesson Workflow]]
+- [[New Lesson Workflow for Authors]]
 - [[Reviewing Lessons With GitHub]]
 
 ### For Reviewers
