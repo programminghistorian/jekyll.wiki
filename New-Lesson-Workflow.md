@@ -1,18 +1,43 @@
-This page documents the workflow for adding a *new* lesson to the Programming Historian site, beginning from the draft phase to the publication phase.
+This page documents the editorial workflow for adding a *new* lesson to the Programming Historian site, beginning from the draft phase to the publication phase. It is written primarily for lesson editors, but may be useful for others interested in the editorial process.
 
-## Write the Lesson in Markdown
-
-The **Author** should draft the lesson in a text editor using Markdown syntax, as described in the [Markdown Style Guide](https://github.com/programminghistorian/jekyll/wiki/Markdown-Style-Guide) for our site.
+## Add to Lesson Pipeline
+Once a prospective author has contacted an editor, usually via email, to suggest a lesson. The editor should accept responsibility for editing the lesson or pass the lesson to another editor. Once this process is complete, the tentative lesson title, a brief description, and the author should be added to the Lesson Pipeline wiki page. 
 
 ## Name the Lesson File
-
 The **Editor** should suggest a name for the new lesson file that conforms to these guidelines:
 
 - Make the filename short, but descriptive; this filename will eventually become the slug for the lesson's URL when published.
 - Do not put spaces in the filename; use hyphens instead.
 - The filename extension should be `.md` so that GitHub will generate a preview of the lesson.
 
-## Add the Metadata Block
+
+## Lessons must be submitted in Markdown
+
+All new lessons should be submitted as Markdown files (ideally created as such, but at least converted to Markdown if drafted in another language (or file format like Word), as described in the [Markdown Style Guide](https://github.com/programminghistorian/jekyll/wiki/Markdown-Style-Guide) for our site.
+
+
+## Lessons must be submitted via pull requests
+
+Once the lesson file has been drafted and named, the author should fork the Programming Historian repository (or make sure an existing fork is in sync), [following these directions](https://help.github.com/articles/fork-a-repo/), add the new tutorial to the lessons directory in the forked repository, and issue a pull request. An editor will accept the pull request to add your new lesson to the main Programming Historian repository where other people can review it, and where it will eventually be published.
+
+
+## Referencing Images in Your Lesson
+
+If you use any images in your lesson, please give them consistent, serially numbered filenames that clearly relate to the lesson in which they will appear--ideally using the same hyphenated filename slug as the lesson itself (or an abbreviated version if the lesson title is rather long), followed by numbers to indicate which figure it is (For example, `counting-frequencies-1.png`, `counting-frequencies-2.png`, and so on.) Make sure the images are in web-friendly formats such as PNG or JPEG and sized appropriately (both in terms of pixels and bytes).
+
+When referencing the images in your lesson (ie the Markdown code), use the syntax described in our [Markdown Style Guide](https://github.com/programminghistorian/jekyll/wiki/Markdown-Style-Guide#figures).
+
+
+## Pushing Images
+
+Just as you added your lesson with a pull request, you'll need to do the same for your images. Images need to be placed in the [images directory](https://github.com/programminghistorian/jekyll/tree/gh-pages/images) at the root of our repository. Similarly, data files linked from the lessons should go in the [assets directory](https://github.com/programminghistorian/jekyll/tree/gh-pages/assets).
+
+When you have placed all of your images in the images directory, you should issue a pull request so that they can be merged into the main PH repository.
+
+## Accept the author's pull request
+Once the author has made a pull request, that version of the lesson becomes the official first draft of the lesson. It may be modified before being sent out for review, but all changes from that point forward should be managed via Git.
+
+## Verify the Metadata Block
 
 Jekyll (the underlying software that renders Github Pages) uses special [YAML front-matter blocks](http://jekyllrb.com/docs/frontmatter/) to store metadata about a page. Lessons on Programming Historian will need to include, at a minimum, a YAML block at the top of the lesson with these fields:
 
@@ -49,39 +74,9 @@ You must use the "list" format shown above for the authors and reviewers fields,
 
 For more information, see the [YAML homepage](http://www.yaml.org).
 
-## Set "published" to "false"
-
-GitHub Pages automatically turns any Markdown file in our lessons directory into an HTML page that can be viewed on our live site. But we don't want lessons that are still being drafted to be converted. So the editor or author should be sure to add the following line anywhere in the YAML metadata block (like, for example, after the date line):
-
-``` yaml
-published: false
-```
-
-That line will make it possible to edit and review the Markdown lesson on GitHub without it being generated as part of our live HTML site.
-
-
-## Create the Lesson File
-
-Once the lesson file has been drafted and named, the author should fork the Programming Historian repository (or make sure an existing fork is in sync), [following these directions](https://help.github.com/articles/fork-a-repo/), add the new tutorial to the lessons directory in the forked repository, and issue a pull request. An editor will accept your pull request to add your new lesson to the main Programming Historian repository where other people can review it, and where it will eventually be published.
-
-
-## Referencing Images in Your Lesson
-
-If you use any images in your lesson, please give them consistent, serially numbered filenames that clearly relate to the lesson in which they will appear--ideally using the same hyphenated filename slug as the lesson itself (or an abbreviated version if the lesson title is rather long), followed by numbers to indicate which figure it is (For example, `counting-frequencies-1.png`, `counting-frequencies-2.png`, and so on.) Make sure the images are in web-friendly formats such as PNG or JPEG and sized appropriately (both in terms of pixels and bytes).
-
-When referencing the images in your lesson (ie the Markdown code), use the syntax described in our [Markdown Style Guide](https://github.com/programminghistorian/jekyll/wiki/Markdown-Style-Guide#figures).
-
-
-## Pushing Images
-
-Just as you added your lesson with a pull request, you'll need to do the same for your images. Images need to be placed in the [images directory](https://github.com/programminghistorian/jekyll/tree/gh-pages/images) at the root of our repository. Similarly, data files linked from the lessons should go in the [assets directory](https://github.com/programminghistorian/jekyll/tree/gh-pages/assets).
-
-When you have placed all of your images in the images directory, you should issue a pull request so that they can be merged into the main PH repository.
-
 
 ## Create an Author Bio
-
-If the lesson has been written by a new author, you'll need to add information about the author to the site's [authors directory](https://github.com/programminghistorian/jekyll/blob/gh-pages/_data/authors.yml). Follow the syntax for the examples already included there:
+If the lesson has been written by a new author, editors should add information about the author to the site's [authors directory](https://github.com/programminghistorian/jekyll/blob/gh-pages/_data/authors.yml). Follow the syntax for the examples already included there:
 
 ```yaml
 - name: Jim Clifford
@@ -92,23 +87,8 @@ If the lesson has been written by a new author, you'll need to add information a
 
 **Whitespace is important**, so be sure that the indentation matches the other examples.
 
-
-## Publish Lesson
-
-When the lesson is ready to be published, an **Editor** should change the metadata line that says:
-
-``` yaml
-published: false
-```
-
-So that the line instead says:
-
-``` yaml
-published: true
-```
-
-Within a few minutes, the lesson should be appear on the live site, where it can be checked again for any problems. 
+## Find reviewers and send the link to the lesson
+The lesson, even in progress, is now a fully visible lesson. But it's virtually impossible to find unless one has a link to the specific less.
 
 ## Add the Lesson to the Directory
-
-The final step is to add a link to the lesson from lessons directory, under an appropriate category.
+Once the review process is complete and the authors has made corresponding revisions, and the editor has accepted any last pull requests, the final step is to add a link to the lesson from lessons directory, under an appropriate category. Tweeting about the new lesson is a good way to bring some attention to the newest addition to Programming Historian.
