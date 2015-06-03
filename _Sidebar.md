@@ -1,7 +1,7 @@
 ### For Editors
 
 - [[Markdown Style Guide]]
-- [[New Lesson Workflow]]
+- [[New Lesson Workflow for Editors]]
 - [[Editing Lessons on GitHub]]
 - [[Creating Blog Posts]]
 - [[Reporting Issues]]
