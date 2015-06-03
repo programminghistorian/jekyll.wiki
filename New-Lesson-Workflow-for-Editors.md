@@ -21,18 +21,14 @@ All new lessons should be submitted as Markdown files (ideally created as such, 
 Once the lesson file has been drafted and named, the author should fork the Programming Historian repository (or make sure an existing fork is in sync), [following these directions](https://help.github.com/articles/fork-a-repo/), add the new tutorial to the lessons directory in the forked repository, and issue a pull request. An editor will accept the pull request to add your new lesson to the main Programming Historian repository where other people can review it, and where it will eventually be published.
 
 
-## Referencing Images in Your Lesson
+## Verify Images
 
-If you use any images in your lesson, please give them consistent, serially numbered filenames that clearly relate to the lesson in which they will appear--ideally using the same hyphenated filename slug as the lesson itself (or an abbreviated version if the lesson title is rather long), followed by numbers to indicate which figure it is (For example, `counting-frequencies-1.png`, `counting-frequencies-2.png`, and so on.) Make sure the images are in web-friendly formats such as PNG or JPEG and sized appropriately (both in terms of pixels and bytes).
+All images should use consistent, serially numbered filenames that clearly relate to the lesson in which they will appear--ideally using the same hyphenated filename slug as the lesson itself (or an abbreviated version if the lesson title is rather long), followed by numbers to indicate which figure it is (For example, `counting-frequencies-1.png`, `counting-frequencies-2.png`, and so on.) Make sure the images are in web-friendly formats such as PNG or JPEG and sized appropriately (both in terms of pixels and bytes).
 
-When referencing the images in your lesson (ie the Markdown code), use the syntax described in our [Markdown Style Guide](https://github.com/programminghistorian/jekyll/wiki/Markdown-Style-Guide#figures).
+All references to images should use the syntax described in our [Markdown Style Guide](https://github.com/programminghistorian/jekyll/wiki/Markdown-Style-Guide#figures).
 
+All images should be brought into the PH repository via a pull request. Images need to be placed in the [images directory](https://github.com/programminghistorian/jekyll/tree/gh-pages/images) at the root of our repository. Similarly, data files linked from the lessons should go in the [assets directory](https://github.com/programminghistorian/jekyll/tree/gh-pages/assets).
 
-## Pushing Images
-
-Just as you added your lesson with a pull request, you'll need to do the same for your images. Images need to be placed in the [images directory](https://github.com/programminghistorian/jekyll/tree/gh-pages/images) at the root of our repository. Similarly, data files linked from the lessons should go in the [assets directory](https://github.com/programminghistorian/jekyll/tree/gh-pages/assets).
-
-When you have placed all of your images in the images directory, you should issue a pull request so that they can be merged into the main PH repository.
 
 ## Accept the author's pull request
 Once the author has made a pull request, that version of the lesson becomes the official first draft of the lesson. It may be modified before being sent out for review, but all changes from that point forward should be managed via Git.
@@ -75,6 +71,9 @@ You must use the "list" format shown above for the authors and reviewers fields,
 For more information, see the [YAML homepage](http://www.yaml.org).
 
 
+## Create an issue titled "Review of <<lesson-title-slug>>
+This issue will house all review comments, which can be entered via the comment feature for tickets. This way we will have one ticket for each lesson being reviewed, and all relevant comments can appear there. The ticket should be closed once the author has finished making edits based on the reviewers comments.
+
 ## Create an Author Bio
 If the lesson has been written by a new author, editors should add information about the author to the site's [authors directory](https://github.com/programminghistorian/jekyll/blob/gh-pages/_data/authors.yml). Follow the syntax for the examples already included there:
 
@@ -88,7 +87,7 @@ If the lesson has been written by a new author, editors should add information a
 **Whitespace is important**, so be sure that the indentation matches the other examples.
 
 ## Find reviewers and send the link to the lesson
-The lesson, even in progress, is now a fully visible lesson. But it's virtually impossible to find unless one has a link to the specific less.
+The lesson, even in progress, is now a fully accessible lesson. But it's virtually impossible to find unless one has a link to the specific less.
 
 ## Add the Lesson to the Directory
 Once the review process is complete and the authors has made corresponding revisions, and the editor has accepted any last pull requests, the final step is to add a link to the lesson from lessons directory, under an appropriate category. Tweeting about the new lesson is a good way to bring some attention to the newest addition to Programming Historian.
