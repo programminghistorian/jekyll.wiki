@@ -9,6 +9,7 @@ __In Review:__
 * Erin Bush, Organizing and Managing your Research Data in SQLite (William J. Turkel, ed.)
 
 __Under Development__  
+* Daniel van Strien, Intro to GitHub Pages, with practical example of how to use Git and GitHub to create a small website and contribute to ours (Caleb, ed.)
 * Jim Clifford, Intro to NLTK (FG; May 28)
 * Mila Oiva, [OCR Workflow with ScanTailor and Tesseract](https://github.com/programminghistorian/jekyll/pull/95) (FG; May 26)
 * Adam Crymble, Extracting Sets of Keywords from Free-Flowing Text (FG; May 28)
