@@ -1,7 +1,7 @@
 Lessons in various stages of production and the managing editor:
 
 __Does not have an editor:__  
-* Peter Carr Jones, [Httr](https://github.com/programminghistorian/jekyll/pull/77)
+* Peter Carr Jones, [Httr](https://github.com/programminghistorian/jekyll/pull/77) (IM)
 
 __In Review:__  
 * Heather Froelich, [Corpus Analysis with Antconc](https://github.com/programminghistorian/jekyll/blob/gh-pages/lessons/corpus-analysis-with-antconc.md) (FG)
@@ -24,7 +24,8 @@ __Under Development__
 * Tim Sherratt, Integration -- Enrich existing sites by bringing in API results on the fly. Create a simple widget (James Baker w Adam Crymble, eds.).
 * Tim Sherratt, Interfaces -- Using APIs to create alternative views of cultural collections. Create a simple visualisation (James Baker w Adam Crymble, eds.).
 * Tim Sherratt, Activation -- Using APIs beyond the web page. Create a Twitter bot (James Baker w Adam Crymble, eds.).
-* Kim Pham, Introduction to the Google Maps Javascript API. Conceptual introduction followed by example of creating your own map using OpenLondon data. (Ian Milligan, ed.)
+* Kim Pham, Introduction to the Google Maps Javascript API. (Ian Milligan, ed.)
+    * *This lesson will be structured as followed: conceptual introduction to APIs; Introduction Google Maps Javascript API; Creating your Own Map with the API; Introduction to More Complex Features; Resources*
 
 __Drifters__
 * Doug Knox and Anupam Basu, TF-IDF in Libre Office (FG)
