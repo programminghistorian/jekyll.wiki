@@ -1,4 +1,4 @@
-This page documents the authorial workflow for adding a *new* lesson to the Programming Historian site, beginning from the draft phase to the publication phase. It is written primarily for lesson authors/
+This page documents the authorial workflow for adding a *new* lesson to the Programming Historian site, beginning from the draft phase to the publication phase. It is written primarily for lesson authors.
 
 ## Contact an editor
 If you have an idea for a new lesson, or have already written a tutorial for some reason that you think could be adapted for the Programming Historian, contact an editor about your idea. The editor will post the tentative lesson title, a brief description, and the author will be added to the public Lesson Pipeline wiki page. 
