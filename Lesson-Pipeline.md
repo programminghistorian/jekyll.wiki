@@ -13,7 +13,7 @@ __Under Development__
 * Jim Clifford, Intro to NLTK (FG; May 28)
 * Mila Oiva, [OCR Workflow with ScanTailor and Tesseract](https://github.com/programminghistorian/jekyll/pull/95) (FG; May 26)
 * Adam Crymble, Extracting Sets of Keywords from Free-Flowing Text (FG; May 28)
-    * * A lesson that teaches readers to use python to extract pre-defined sets of keywords from a series of mini-biographies, and to structure the data in a CSV format. Useful for people working with lots of texts that need to know which ones contain one of a number of possible keywords / phrases. A corpus filtering exercise.
+    * *A lesson that teaches readers to use python to extract pre-defined sets of keywords from a series of mini-biographies, and to structure the data in a CSV format. Useful for people working with lots of texts that need to know which ones contain one of a number of possible keywords / phrases. A corpus filtering exercise.*
 * Gary Scales, Renaming Lots of Image Files with Python (FG; May 7)
 * Iain Watts, Python and the HathiTrust Data API (FG; April 8)
 * Taryn Dewar, First Steps with R (William J. Turkel, ed.)
