@@ -1,6 +1,8 @@
 _Programming Historian_ uses GitHub's issue tracking functionality to keep track of reviewing and editing of lessons.
 
-Authors and reviewers should suggest or make changes in **ONE** of the following ways, all of which assume they have created a GitHub account and are logged in:
+If you are peer reviewing one of our lessons, the editor who contacted you about the review will have created a GitHub "Issue" that will help manage the review process. Once you have written your review, you should click on the Issue icon on the right of the _Programming Historian_ repository page (the circle with the exclamation mark), find the ticket that will be labeled as "Review of <Lesson Title>", click on the ticket name, and add your review as a comment at the bottom of the page. This way, your comment will be logged as a part of the lesson itself.
+
+Authors or others who want to suggest/make minor changes to a lesson should do so **ONE** of the following ways, all of which assume they have created a GitHub account and are logged in:
 
 - Submit pull requests for the lesson (if they are comfortable using GitHub); *OR*
 - Follow the instructions for [[Reporting Issues]]; *OR*
