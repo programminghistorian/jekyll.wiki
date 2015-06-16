@@ -3,18 +3,20 @@ Lessons in various stages of production and the managing editor:
 __Does not have an editor:__  
 * Peter Carr Jones, [Httr](https://github.com/programminghistorian/jekyll/pull/77) (IM)
 
+__Post-Review Revisions:__  
+* Heather Froehlich, [Corpus Analysis with Antconc](https://github.com/programminghistorian/jekyll/blob/gh-pages/lessons/corpus-analysis-with-antconc.md) (FG; reviewer comments complete June 2)
+
 __In Review:__  
-* Heather Froelich, [Corpus Analysis with Antconc](https://github.com/programminghistorian/jekyll/blob/gh-pages/lessons/corpus-analysis-with-antconc.md) (FG)
 * Sarah Simpkin, [Getting Started with Markdown](https://github.com/programminghistorian/jekyll/pull/61) (FG)
 * Erin Bush, Organizing and Managing your Research Data in SQLite (William J. Turkel, ed.)
 
-__Under Development__  
+__Under Initial Development__  
 * Daniel van Strien, Intro to GitHub Pages, with practical example of how to use Git and GitHub to create a small website and contribute to ours (Caleb, ed.)
-* Jim Clifford, Intro to NLTK (FG; May 28)
+* Jim Clifford, Intro to NLTK (FG; May 28; on hold until July)
 * Mila Oiva, [OCR Workflow with ScanTailor and Tesseract](https://github.com/programminghistorian/jekyll/pull/95) (FG; May 26)
-* Adam Crymble, Extracting Sets of Keywords from Free-Flowing Text (FG; May 28)
+* Adam Crymble, Extracting Sets of Keywords from Free-Flowing Text (FG; submitted for review, last email June 15)
     * *A lesson that teaches readers to use python to extract pre-defined sets of keywords from a series of mini-biographies, and to structure the data in a CSV format. Useful for people working with lots of texts that need to know which ones contain one of a number of possible keywords / phrases. A corpus filtering exercise.*
-* Gary Scales, Renaming Lots of Image Files with Python (FG; May 7)
+* Gary Scales, Renaming Lots of Image Files with Python (FG; initial feedback provided on June 16)
 * Iain Watts, Python and the HathiTrust Data API (FG; April 8)
 * Taryn Dewar, First Steps with R (William J. Turkel, ed.)
 * Part of Speech tagging (Adam Crymble, ed.)
