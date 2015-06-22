@@ -11,6 +11,7 @@ __In Review:__
 * Erin Bush, Organizing and Managing your Research Data in SQLite (William J. Turkel, ed.)
 
 __Under Initial Development__  
+* Matt Lincoln, SPARQL and Linked Open Data (FG; June 22)
 * Daniel van Strien, Intro to GitHub Pages, with practical example of how to use Git and GitHub to create a small website and contribute to ours (Caleb, ed.)
 * Jim Clifford, Intro to NLTK (FG; May 28; on hold until July)
 * Mila Oiva, [OCR Workflow with ScanTailor and Tesseract](https://github.com/programminghistorian/jekyll/pull/95) (Allison Hegel; June 22)
