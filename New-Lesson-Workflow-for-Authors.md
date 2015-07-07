@@ -3,18 +3,18 @@ This page documents the authorial workflow for adding a *new* lesson to the Prog
 ## Contact an editor
 If you have an idea for a new lesson, or have already written a tutorial for some reason that you think could be adapted for the Programming Historian, contact an editor about your idea. The editor will post the tentative lesson title, a brief description, and the author will be added to the public Lesson Pipeline wiki page. 
 
+## Lessons must be submitted in Markdown
+
+All new lessons should be submitted as Markdown files (ideally created as such, but at least converted to Markdown from another format), as described in the [Markdown Style Guide](https://github.com/programminghistorian/jekyll/wiki/Markdown-Style-Guide) for our site. 
+
+We recommend that you draft your lesson in a plain text editor on your computer, such as the free TextEdit or TextWrangler for Mac, or Notepad or Notepad++ on Windows. If you are unfamiliar with plain text editing and Markdown, you may wish to read the Programming Historian lesson on [Sustainable Authorship in Plain Text](http://programminghistorian.org/lessons/sustainable-authorship-in-plain-text-using-pandoc-and-markdown).
+
 ## Name the Lesson File
 Name your new new lesson file following these guidelines:
 
 - Make the filename short, but descriptive; this filename will eventually become the slug for the lesson's URL when published.
 - Do not put spaces in the filename; use hyphens instead.
 - The filename extension should be `.md` so that GitHub will generate a preview of the lesson.
-
-
-## Lessons must be submitted in Markdown
-
-All new lessons should be submitted as Markdown files (ideally created as such, but at least converted to Markdown if drafted in another language (or file format like Word), as described in the [Markdown Style Guide](https://github.com/programminghistorian/jekyll/wiki/Markdown-Style-Guide) for our site.
-
 
 ## Referencing Images in Lessons
 
@@ -59,10 +59,27 @@ You must use the "list" format shown above for the authors and reviewers fields,
 
 For more information, see the [YAML homepage](http://www.yaml.org).
 
+## Submit your Lesson with a Pull Request
 
-## Lessons must be submitted via pull requests
-Once the lesson file has been drafted and named, the author should fork the Programming Historian repository (or make sure an existing fork is in sync), [following these directions](https://help.github.com/articles/fork-a-repo/), add the new tutorial to the lessons directory in the forked repository, and issue a pull request. An editor will accept the pull request to add your new lesson to the main Programming Historian repository where other people can review it, and where it will eventually be published.
+Once your lesson file has been drafted and named, you should submit it for review by creating a "pull request" on GitHub. While there are various ways to do this, using both command line tools and programs like GitHub for Mac, it is also possible to create a basic pull request using nothing but your web browser---even if you have never used GitHub or git before.
 
+### The Quickest Way to Make a Pull Request
+
+1. Make sure you have created an account on GitHub and are logged in.
+2. Navigate to the Programming Historian repository at https://github.com/programminghistorian/jekyll.
+3. Click on the "Fork" button in the upper-right-hand corner, just below your profile picture. After a few seconds, you will now be on the page for your "forked" repo; take a look at the URL to see how it differs from the main Programming Historian repo. It will look something like this: https://github.com/YOUR_USERNAME/jekyll.
+4. Scroll down and click on the `lessons` folder. 
+5. Look for the hyperlinked plus-sign (`+`) at the top of the page. Hovering over it with your mouse, you should see a message that says "Create New File Here." Click on that plus sign.
+6. Now you will see the screen where you will enter your lesson. Enter the name of your local file, following the conventions described above and being sure to use the `.md` file extension. Then, copy and paste the text of your lesson from your text editor.
+7. Scroll down until you see the dialog box titled "Commit New File." Click on the circle next to the text that reads "Create a new branch for this commit and start a pull request." (The other circle is selected by default, so you'll need to make sure you select the correct option.) You will now be prompted to name the new branch: for clarity, re-enter the filename of your lesson, but without the `.md` file extension.
+8. Click on the green "Propose New File" button. Then, on the screen that appears, click on "Create a Pull Request." (If you'd like, you can add a comment in the "Leave a Comment" box before clicking on this button. You might want to mention the name of the editor you've been working on, for example, or request feedback on specific parts of the lesson you are unsure about.)
+
+That's it! You've submitted your new lesson via pull request! You should now see your lesson listed with the other [pending pull requests on our repo](https://github.com/programminghistorian/jekyll/pulls). If you click on the Pull Request there, you can make additional comments. Editors or reviewers may also leave comments for you here. 
+
+If someone suggests changes to your Pull Request that you would like to implement in your lesson, navigate back to your "forked" repository (the one that contains your username in the URL). 
+
+
+the author should fork the Programming Historian repository (or make sure an existing fork is in sync), [following these directions](https://help.github.com/articles/fork-a-repo/), add the new tutorial to the lessons directory in the forked repository, and issue a pull request. 
 
 ## Pushing Images or other required resources
 Just as you added your lesson with a pull request, you'll need to do the same for your images. Images need to be placed in the [images directory](https://github.com/programminghistorian/jekyll/tree/gh-pages/images) at the root of our repository. Similarly, data files linked from the lessons should go in the [assets directory](https://github.com/programminghistorian/jekyll/tree/gh-pages/assets).
