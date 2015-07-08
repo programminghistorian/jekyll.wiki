@@ -82,14 +82,14 @@ Once the Programming Historian's editorial team has decided that your lesson is 
 
 ### The Better Way to Submit a Pull Request
 
-If all you intend to do is submit one lesson to Programming Historian and never touch the GitHub repo again, the above method should work for you. However, we hope that won't be the case! That's why we encourage you to learn more about GitHub and the git workflow using [official directions](https://help.github.com/articles/fork-a-repo/) or [independent tutorials](https://gun.io/blog/how-to-github-fork-branch-and-pull-request/).
+If all you intend to do is submit one lesson to Programming Historian and never contribute to the GitHub repo again, the above method should work for you. However, we hope that won't be the case! That's why we encourage you to learn more about GitHub and the git workflow using [official directions](https://help.github.com/articles/fork-a-repo/) or [independent tutorials](https://gun.io/blog/how-to-github-fork-branch-and-pull-request/). Richard Zach's [Git for Philosophers](https://github.com/rzach/git4phi) is a helpful introduction to collaborative writing on GitHub aimed at academics in the humanities.
 
-The web-browser-only method described above has several limitations; you'll need to learn some terminal commands or one of GitHub's free programs like GitHub for Mac if you ever want to do either of the following:
+The web-browser-only method described above has several limitations; you'll need to learn some terminal commands or one of GitHub's free graphical programs like GitHub for Mac if you ever want to do either of the following:
 
-- Add image or data files to your pull request (see below).
+- Add image or data files to your pull request.
 - Use your forked repository to contribute to the Programming Historian again in the future by "syncing" your fork with our repo, which will probably change by the time you decide to make another submission or suggest a change.
 
-So, while you can begin the process of contributing to the Programming Historian as an author by using the above, step-by-step method in the browser, we encourage you to seek out GitHub and git tutorials online or contact your editor for advice about how to learn more.
+So, while you can begin the process of contributing to the Programming Historian as an author by using only your browser, we encourage you to seek out GitHub and git tutorials online or contact your editor for advice about how to learn more.
 
 ## Pushing Images or other required resources
 Just as you added your lesson with a pull request, you'll need to do the same for your images. Images need to be placed in the [images directory](https://github.com/programminghistorian/jekyll/tree/gh-pages/images) at the root of our repository. Similarly, data files linked from the lessons should go in the [assets directory](https://github.com/programminghistorian/jekyll/tree/gh-pages/assets).
