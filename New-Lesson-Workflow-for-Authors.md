@@ -82,7 +82,7 @@ Once the Programming Historian's editorial team has decided that your lesson is 
 
 ### The Better Way to Submit a Pull Request
 
-If all you intend to do is submit one lesson to Programming Historian and never contribute to the GitHub repo again, the above method should work for you. However, we hope that won't be the case! That's why we encourage you to learn more about GitHub and the git workflow using [official directions](https://help.github.com/articles/fork-a-repo/) or [independent tutorials](https://gun.io/blog/how-to-github-fork-branch-and-pull-request/). Richard Zach's [Git for Philosophers](https://github.com/rzach/git4phi) is a helpful introduction to collaborative writing on GitHub aimed at academics in the humanities.
+If all you intend to do is submit one lesson to Programming Historian and never contribute to the GitHub repo again, the above method should work for you. However, we hope you'll want to continue contributing to the Programming Historian in the future! That's why we encourage you to learn more about GitHub and the git workflow using [official directions](https://help.github.com/articles/fork-a-repo/) or [independent tutorials](https://gun.io/blog/how-to-github-fork-branch-and-pull-request/). Richard Zach's [Git for Philosophers](https://github.com/rzach/git4phi) is a helpful introduction to collaborative writing on GitHub aimed at academics in the humanities.
 
 The web-browser-only method described above has several limitations; you'll need to learn some terminal commands or one of GitHub's free graphical programs like GitHub for Mac if you ever want to do either of the following:
 
