@@ -1,7 +1,7 @@
 This page documents the authorial workflow for adding a *new* lesson to the Programming Historian site, beginning from the draft phase to the publication phase. It is written primarily for lesson authors.
 
 ## Contact an editor
-If you have an idea for a new lesson, or have already written a tutorial for some reason that you think could be adapted for the Programming Historian, contact an editor about your idea. The editor will post the tentative lesson title, a brief description, and the author will be added to the public Lesson Pipeline wiki page. 
+If you have an idea for a new lesson, or have already written a tutorial for some reason that you think could be adapted for the Programming Historian, [contact an editor](http://programminghistorian.org/project-team#editorial-board) about your idea. The editor will post the tentative lesson title, a brief description, and the author will be added to the public Lesson Pipeline wiki page. 
 
 ## Lessons must be submitted in Markdown
 
@@ -82,7 +82,7 @@ Once the Programming Historian's editorial team has decided that your lesson is 
 
 ### The Better Way to Submit a Pull Request
 
-If all you intend to do is submit one lesson to Programming Historian and never contribute to the GitHub repo again, the above method should work for you. However, we hope you'll want to continue contributing to the Programming Historian in the future! That's why we encourage you to learn more about GitHub and the git workflow using official directions for [forking](https://help.github.com/articles/fork-a-repo/) and [pull requesting](https://help.github.com/articles/using-pull-requests/) or [independent tutorials](https://gun.io/blog/how-to-github-fork-branch-and-pull-request/). Richard Zach's [Git for Philosophers](https://github.com/rzach/git4phi) is a helpful introduction to collaborative writing on GitHub aimed at academics in the humanities.
+If all you intend to do is submit one lesson to Programming Historian and never contribute to the GitHub repo again, the above method should work for you. However, we hope you'll want to continue contributing to the Programming Historian in the future! That's why we encourage you to learn more about GitHub and the git workflow using [GitHub Guides](https://guides.github.com/activities/forking/), official directions for [forking](https://help.github.com/articles/fork-a-repo/) and [pull requesting](https://help.github.com/articles/using-pull-requests/) or [independent tutorials](https://gun.io/blog/how-to-github-fork-branch-and-pull-request/). Richard Zach's [Git for Philosophers](https://github.com/rzach/git4phi) is a helpful introduction to collaborative writing on GitHub aimed at academics in the humanities.
 
 The web-browser-only method described above has several limitations; you'll need to learn some terminal commands or one of GitHub's free graphical programs like GitHub for Mac if you ever want to do either of the following:
 
