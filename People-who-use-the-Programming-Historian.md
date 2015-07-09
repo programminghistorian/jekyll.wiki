@@ -2,7 +2,7 @@ This is not a comprehensive bibliography. It is intended to be illustrative of s
 
 __Mentions__
 
-* Tim Sherratt, '[Unremembering the Forgotten](http://discontents.com.au/unremembering-the-forgotten),' Keynote at DH2015, University of Western Australia (July 3, 2015).
+* Tim Sherratt, '[Unremembering the Forgotten](http://discontents.com.au/unremembering-the-forgotten)', Keynote at DH2015, University of Western Australia (July 3, 2015).
 
 __University Syllabi__
 
