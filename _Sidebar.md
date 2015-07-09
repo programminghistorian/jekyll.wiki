@@ -13,10 +13,6 @@
 
 - [[Markdown Style Guide]]
 - [[New Lesson Workflow for Authors]]
-- [[Reviewing Lessons With GitHub]]
-
-### For Reviewers
-- [[Reviewing Lessons With GitHub]]
 
 ### For Readers
 
