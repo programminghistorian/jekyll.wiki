@@ -1,5 +1,9 @@
 This is not a comprehensive bibliography. It is intended to be illustrative of some of the ways people are using or mentioning the Programming Historian.
 
+__Mentions__
+
+* Tim Sherratt, '[Unremembering the Forgotten](http://discontents.com.au/unremembering-the-forgotten),' Keynote at DH2015, University of Western Australia (July 3, 2015).
+
 __University Syllabi__
 
 ___2015___
