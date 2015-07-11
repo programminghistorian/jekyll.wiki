@@ -87,7 +87,9 @@ If the lesson has been written by a new author, editors should add information a
 **Whitespace is important**, so be sure that the indentation matches the other examples.
 
 ## Find reviewers and send the link to the lesson
-The lesson, even in progress, is now a fully accessible lesson. But it's virtually impossible to find unless one has a link to the specific less.
+The lesson, even in progress, is now a fully accessible lesson. But it's virtually impossible to find unless one has a link to the specific lesson.
+
+While the lesson is under review, editors should choose an image to represent it in the lessons directory by following the process outlined in [[Lesson Images]].
 
 ## Add the Lesson to the Directory
-Once the review process is complete and the authors has made corresponding revisions, and the editor has accepted any last pull requests, the final step is to add a link to the lesson from lessons directory, under an appropriate category. Tweeting about the new lesson is a good way to bring some attention to the newest addition to Programming Historian.
+Once the review process is complete and the authors has made corresponding revisions, and the editor has accepted any last pull requests, the final step is to add a link to the lesson from the lessons directory, under an appropriate category. Tweeting about the new lesson is a good way to bring some attention to the newest addition to Programming Historian.
