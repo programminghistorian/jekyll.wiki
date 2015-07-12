@@ -1,3 +1,5 @@
+PLEASE NOTE THIS DOCUMENT DOES NOT CONTAIN THE MOST UP TO DATE INFORMATION. THE MOST UP TO DATE INSTRUCTIONS CAN BE FOUND AT http://programminghistorian.org/new-lesson-workflow
+
 This page documents the authorial workflow for adding a *new* lesson to the Programming Historian site, beginning from the draft phase to the publication phase. It is written primarily for lesson authors.
 
 ## Contact an editor
