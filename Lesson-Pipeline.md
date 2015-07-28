@@ -33,6 +33,7 @@ __Under Initial Development__
 * Tim Sherratt, Activation -- Using APIs beyond the web page. Create a Twitter bot (James Baker w Adam Crymble, eds.).
 * Kim Pham, Introduction to the Google Maps Javascript API. (Ian Milligan, ed.)
     * *This lesson will be structured as followed: conceptual introduction to APIs; Introduction Google Maps Javascript API; Creating your Own Map with the API; Introduction to More Complex Features; Resources*
+* Jason Heppler, Javascript/D3 for visualization (Caleb McDaniel, ed.)
 
 __Drifters__
 * Doug Knox and Anupam Basu, TF-IDF in Libre Office (FG)
