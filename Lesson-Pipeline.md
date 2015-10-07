@@ -22,7 +22,7 @@ __Under Initial Development__
     * *A lesson that teaches readers to use python to extract pre-defined sets of keywords from a series of mini-biographies, and to structure the data in a CSV format. Useful for people working with lots of texts that need to know which ones contain one of a number of possible keywords / phrases. A corpus filtering exercise.*
 * Gary Scales, Renaming Lots of Image Files with Python (FG; initial feedback provided on June 16, 2015)
 * Iain Watts, Python and the HathiTrust Data API (FG; April 8, 2015)
-* Part of Speech tagging (Adam Crymble, ed.)
+* Author Unknown, Part of Speech tagging (Adam Crymble, ed.)
 * Aaron Beveridge and Nicholas van Horn, Massmine.org start up (Ian Milligan, ed.)
 * Matthew Christy and Michelle Moravac, XSLT on ALTO XML (Adam Crymble, ed.)
 * Douglas Duhaime, Correlation Mining in Time Series Data (William J. Turkel, ed.)
