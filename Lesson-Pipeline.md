@@ -4,17 +4,16 @@ __Does not have an editor:__
 * Peter Carr Jones, [Httr](https://github.com/programminghistorian/jekyll/pull/77) (IM)
 
 __Post-Review Revisions:__  
-* Heather Froehlich, [Corpus Analysis with Antconc](https://github.com/programminghistorian/jekyll/blob/gh-pages/lessons/corpus-analysis-with-antconc.md) (FG; reviewer comments complete June 2)
 * John Laudun, Mesoanalysis with Python: directory, glob, statistics, pandas module (William J. Turkel, ed.; Sep 8, 2015; reviewers Frederik Elwert)
 * Taryn Dewar, First Steps with R (William J. Turkel, ed.; September 23, 2015; reviewers James Baker and John Russell)
 
 __In Review:__  
-* Adam Crymble, Extracting Sets of Keywords from Free-Flowing Text (FG; recruiting reviewers, June 23, 2015)
+* Matt Lincoln, SPARQL and Linked Open Data (FG; reviews expected end of October 2015)
+* Adam Crymble, Extracting Sets of Keywords from Free-Flowing Text (FG; reviews expected mid-October 2015)
 * Sarah Simpkin, [Getting Started with Markdown](https://github.com/programminghistorian/jekyll/pull/61) (FG)
 * Erin Bush, Organizing and Managing your Research Data in SQLite (William J. Turkel, ed.; June 3, 2015)
 
 __Under Initial Development__  
-* Matt Lincoln, SPARQL and Linked Open Data (FG; June 24, 2015)
 * Daniel van Strien, Intro to GitHub Pages, with practical example of how to use Git and GitHub to create a small website and contribute to ours (Caleb, ed.)
 * Jim Clifford, Intro to NLTK (FG; May 28, 2015; on hold until July 2015)
 * Mila Oiva, [OCR Workflow with ScanTailor and Tesseract](https://github.com/programminghistorian/jekyll/pull/95) (Allison Hegel; June 22, 2015)
