@@ -14,14 +14,14 @@ __In Review:__
 * Erin Bush, Organizing and Managing your Research Data in SQLite (William J. Turkel, ed.; June 3, 2015)
 
 __Under Initial Development__  
-* Matt Lincoln, SPARQL and Linked Open Data (FG; June 24)
+* Matt Lincoln, SPARQL and Linked Open Data (FG; June 24, 2015)
 * Daniel van Strien, Intro to GitHub Pages, with practical example of how to use Git and GitHub to create a small website and contribute to ours (Caleb, ed.)
-* Jim Clifford, Intro to NLTK (FG; May 28; on hold until July)
-* Mila Oiva, [OCR Workflow with ScanTailor and Tesseract](https://github.com/programminghistorian/jekyll/pull/95) (Allison Hegel; June 22)
+* Jim Clifford, Intro to NLTK (FG; May 28, 2015; on hold until July 2015)
+* Mila Oiva, [OCR Workflow with ScanTailor and Tesseract](https://github.com/programminghistorian/jekyll/pull/95) (Allison Hegel; June 22, 2015)
 
     * *A lesson that teaches readers to use python to extract pre-defined sets of keywords from a series of mini-biographies, and to structure the data in a CSV format. Useful for people working with lots of texts that need to know which ones contain one of a number of possible keywords / phrases. A corpus filtering exercise.*
-* Gary Scales, Renaming Lots of Image Files with Python (FG; initial feedback provided on June 16)
-* Iain Watts, Python and the HathiTrust Data API (FG; April 8)
+* Gary Scales, Renaming Lots of Image Files with Python (FG; initial feedback provided on June 16, 2015)
+* Iain Watts, Python and the HathiTrust Data API (FG; April 8, 2015)
 * Part of Speech tagging (Adam Crymble, ed.)
 * Aaron Beveridge and Nicholas van Horn, Massmine.org start up (Ian Milligan, ed.)
 * Matthew Christy and Michelle Moravac, XSLT on ALTO XML (Adam Crymble, ed.)
