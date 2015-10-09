@@ -14,7 +14,7 @@ __In Review:__
 * Erin Bush, Organizing and Managing your Research Data in SQLite (William J. Turkel, ed.; June 3, 2015)
 
 __Under Initial Development__  
-* Mary Beth Start, Programming Historian GitHub Submission Screencast (Caleb Mcdaniel and William J. Turkel, eds.; October 9, 2015)
+* Mary Beth Start, Programming Historian GitHub Submission Screencast (Caleb McDaniel and William J. Turkel, eds.; October 9, 2015)
 * Daniel van Strien, Intro to GitHub Pages, with practical example of how to use Git and GitHub to create a small website and contribute to ours (Caleb, ed.)
 * Jim Clifford, Intro to NLTK (FG; May 28, 2015; on hold until July 2015)
 * Mila Oiva, [OCR Workflow with ScanTailor and Tesseract](https://github.com/programminghistorian/jekyll/pull/95) (Allison Hegel; June 22, 2015)
