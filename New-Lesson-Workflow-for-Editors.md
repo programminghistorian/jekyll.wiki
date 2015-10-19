@@ -18,7 +18,7 @@ All new lessons should be submitted as Markdown files (ideally created as such, 
 
 ## Lessons must be submitted via pull requests
 
-Once the lesson file has been drafted and named, the author should fork the Programming Historian repository (or make sure an existing fork is in sync), [following these directions](https://help.github.com/articles/fork-a-repo/), add the new tutorial to the lessons directory in the forked repository, and issue a pull request. An editor will accept the pull request to add your new lesson to the main Programming Historian repository where other people can review it, and where it will eventually be published.
+Once the lesson file has been drafted and named, the author should fork the Programming Historian repository (or make sure an existing fork is in sync), [following these directions](http://programminghistorian.org/new-lesson-workflow#submit-your-lesson), add the new tutorial to the lessons directory in the forked repository, and issue a pull request. 
 
 
 ## Verify Images
@@ -28,10 +28,6 @@ All images should use consistent, serially numbered filenames that clearly relat
 All references to images should use the syntax described in our [Markdown Style Guide](https://github.com/programminghistorian/jekyll/wiki/Markdown-Style-Guide#figures).
 
 All images should be brought into the PH repository via a pull request. Images need to be placed in the [images directory](https://github.com/programminghistorian/jekyll/tree/gh-pages/images) at the root of our repository. Similarly, data files linked from the lessons should go in the [assets directory](https://github.com/programminghistorian/jekyll/tree/gh-pages/assets).
-
-
-## Accept the author's pull request
-Once the author has made a pull request, that version of the lesson becomes the official first draft of the lesson. It may be modified before being sent out for review, but all changes from that point forward should be managed via Git.
 
 ## Verify the Metadata Block
 
@@ -71,8 +67,9 @@ You must use the "list" format shown above for the authors and reviewers fields,
 For more information, see the [YAML homepage](http://www.yaml.org).
 
 
-## Create an issue titled "Review of <<lesson-title-slug>>
-This issue will house all review comments, which can be entered via the comment feature for tickets. This way we will have one ticket for each lesson being reviewed, and all relevant comments can appear there. The ticket should be closed once the author has finished making edits based on the reviewers comments.
+## Invite Reviewers to Examine the Pull Request
+
+Send reviewers the link to the Pull Request for the lesson, and ask them to make comments directly on that pull request using the provided comment boxes. (Reviewers will need a GitHub account if they don't have one already.) Authors can make revisions on their forked repo's branch, which should automatically update the pull request. 
 
 ## Create an Author Bio
 If the lesson has been written by a new author, editors should add information about the author to the site's [authors directory](https://github.com/programminghistorian/jekyll/blob/gh-pages/_data/authors.yml). Follow the syntax for the examples already included there:
@@ -92,4 +89,4 @@ The lesson, even in progress, is now a fully accessible lesson. But it's virtual
 While the lesson is under review, editors should choose an image to represent it in the lessons directory by following the process outlined in [[Lesson Images]].
 
 ## Add the Lesson to the Directory
-Once the review process is complete and the author has made corresponding revisions, and the editor has accepted any last pull requests, the final step is to add a link to the lesson from the lessons directory, under an appropriate category. Tweeting about the new lesson is a good way to bring some attention to the newest addition to Programming Historian.
+Once the review process is complete and the author has made corresponding revisions, the final step is to accept the pull request and add a link to the lesson from the lessons directory, under an appropriate category. Tweeting about the new lesson is a good way to bring some attention to the newest addition to Programming Historian.
