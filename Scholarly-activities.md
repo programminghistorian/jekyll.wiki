@@ -1,5 +1,6 @@
 A list of scholarly activities (events, posters, presentations, articles, etc) by project team members that are related to the Programming Historian. Please update accordingly.
 
+* James Baker, 'Programming Historian Live', {Event} Software Sustainability Institute, London (19 October 2015).
 * Fred Gibbs, ['Editorial Sustainability and Open Peer Review at Programming Historian',] (http://dhcommons.org/journal/issue-1/editorial-sustainability-and-open-peer-review-programming-historian) _DH Commons_, Vol. 1 (2015).
 * Miriam Posner, ['Digital Project Consultations',](https://dhatasa2015.wordpress.com/) _American Studies Association_, University of Toronto (10 October 2015)
 * Adam Crymble, 'Python Programming for Humanists', _Day of Digital Ideas_, University of Edinburgh (26 May 2015).
