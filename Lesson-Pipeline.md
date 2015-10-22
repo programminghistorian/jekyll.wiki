@@ -10,6 +10,7 @@ __Post-Review Revisions:__
 __In Review:__  
 * Matt Lincoln, SPARQL and Linked Open Data (FG; reviews expected end of October 2015)
 * Adam Crymble, Extracting Sets of Keywords from Free-Flowing Text (FG; reviews expected mid-October 2015)
+    * *A lesson that teaches readers to use python to extract pre-defined sets of keywords from a series of mini-biographies, and to structure the data in a CSV format. Useful for people working with lots of texts that need to know which ones contain one of a number of possible keywords / phrases. A corpus filtering exercise.*
 * Sarah Simpkin, [Getting Started with Markdown](https://github.com/programminghistorian/jekyll/pull/61) (FG)
 * Erin Bush, Organizing and Managing your Research Data in SQLite (William J. Turkel, ed.; June 3, 2015)
 
@@ -20,7 +21,7 @@ __Under Initial Development__
 * Mila Oiva, [OCR Workflow with ScanTailor and Tesseract](https://github.com/programminghistorian/jekyll/pull/95) (Allison Hegel; June 22, 2015)
 * Melodee Beals, Intro to XSLT (AC ed. - initial contact Oct 2015.)
 
-    * *A lesson that teaches readers to use python to extract pre-defined sets of keywords from a series of mini-biographies, and to structure the data in a CSV format. Useful for people working with lots of texts that need to know which ones contain one of a number of possible keywords / phrases. A corpus filtering exercise.*
+
 * Gary Scales, Renaming Lots of Image Files with Python (FG; initial feedback provided on June 16, 2015)
 * Iain Watts, Python and the HathiTrust Data API (FG; April 8, 2015)
 
