@@ -18,13 +18,14 @@ __Under Initial Development__
 * Daniel van Strien, Intro to GitHub Pages, with practical example of how to use Git and GitHub to create a small website and contribute to ours (Caleb, ed.)
 * Jim Clifford, Intro to NLTK (FG; May 28, 2015; on hold until July 2015)
 * Mila Oiva, [OCR Workflow with ScanTailor and Tesseract](https://github.com/programminghistorian/jekyll/pull/95) (Allison Hegel; June 22, 2015)
+* Melodee Beals, Intro to XSLT (AC ed. - initial contact Oct 2015.)
 
     * *A lesson that teaches readers to use python to extract pre-defined sets of keywords from a series of mini-biographies, and to structure the data in a CSV format. Useful for people working with lots of texts that need to know which ones contain one of a number of possible keywords / phrases. A corpus filtering exercise.*
 * Gary Scales, Renaming Lots of Image Files with Python (FG; initial feedback provided on June 16, 2015)
 * Iain Watts, Python and the HathiTrust Data API (FG; April 8, 2015)
-* Author Unknown, Part of Speech tagging (Adam Crymble, ed.)
+
 * Aaron Beveridge and Nicholas van Horn, Massmine.org start up (Ian Milligan, ed.)
-* Matthew Christy and Michelle Moravac, XSLT on ALTO XML (Adam Crymble, ed.)
+
 * Douglas Duhaime, Correlation Mining in Time Series Data (William J. Turkel, ed.)
 * Tim Sherratt, Intro to APIs -- what they're good for, how to make requests and use the results. (James Baker w Adam Crymble, eds.)
 * Tim Sherratt, Harvesting -- use an API to assemble a dataset for offline analysis of metadata, text or images (James Baker w Adam Crymble, eds.).
@@ -39,3 +40,4 @@ __Under Initial Development__
 __Drifters__
 * Doug Knox and Anupam Basu, TF-IDF in Libre Office (FG)
 * Erick Piersen, Paper Machines: Topic modeling lesson (Adam Crymble, ed.)
+* Matthew Christy and Michelle Moravac, XSLT on ALTO XML (Adam Crymble, ed.)
