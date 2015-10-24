@@ -40,5 +40,5 @@ __Under Initial Development__
 
 __Drifters__
 * Doug Knox and Anupam Basu, TF-IDF in Libre Office (FG)
-* Erick Piersen, Paper Machines: Topic modeling lesson (Adam Crymble, ed. - contacted Oct 2015 to ask about getting a coauthor)
+* Erick Peirsen, Paper Machines: Topic modeling lesson (Adam Crymble, ed. - contacted Oct 2015 to ask about getting a coauthor)
 * Matthew Christy and Michelle Moravac, XSLT on ALTO XML (Adam Crymble, ed.)
