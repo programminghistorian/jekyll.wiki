@@ -12,7 +12,7 @@ __In Review:__
 * Adam Crymble, Extracting Sets of Keywords from Free-Flowing Text (FG; reviews expected mid-October 2015)
     * *A lesson that teaches readers to use python to extract pre-defined sets of keywords from a series of mini-biographies, and to structure the data in a CSV format. Useful for people working with lots of texts that need to know which ones contain one of a number of possible keywords / phrases. A corpus filtering exercise.*
 * Sarah Simpkin, [Getting Started with Markdown](https://github.com/programminghistorian/jekyll/pull/61) (FG; revisions submitted October 10, 2015)
-* Erin Bush, Organizing and Managing your Research Data in SQLite (William J. Turkel, ed.; June 3, 2015)
+* Erin Bush, Organizing and Managing your Research Data in SQLite (William J. Turkel, ed.; June 3, 2015 - Contacted by AC on 9 Nov 2015 to see where this lesson is)
 
 __Under Initial Development__
 * Will Hanley, RDF databases (FG); November 2, 2015
