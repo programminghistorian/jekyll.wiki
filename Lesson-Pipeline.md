@@ -1,13 +1,11 @@
 Lessons in various stages of production and the managing editor:
 
-__Does not have an editor:__  
-* Peter Carr Jones, [Httr](https://github.com/programminghistorian/jekyll/pull/77) (IM)
-
 __Post-Review Revisions:__  
 * John Laudun, Mesoanalysis with Python: directory, glob, statistics, pandas module (William J. Turkel, ed.; Sep 8, 2015; reviewers Frederik Elwert)
 * Taryn Dewar, First Steps with R (William J. Turkel, ed.; September 23, 2015; reviewers James Baker and John Russell)
 
 __In Review:__  
+* Peter Carr Jones, [Httr](https://github.com/programminghistorian/jekyll/pull/77) (IM)
 * Matt Lincoln, SPARQL and Linked Open Data (FG; reviews expected end of October 2015)
 * Adam Crymble, Extracting Sets of Keywords from Free-Flowing Text (FG; reviews expected mid-October 2015)
     * *A lesson that teaches readers to use python to extract pre-defined sets of keywords from a series of mini-biographies, and to structure the data in a CSV format. Useful for people working with lots of texts that need to know which ones contain one of a number of possible keywords / phrases. A corpus filtering exercise.*
