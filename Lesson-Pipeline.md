@@ -16,7 +16,7 @@ __In Review:__
 
 __Under Initial Development__
 * Will Hanley, RDF databases (FG); November 2, 2015
-* Mary Beth Start, Programming Historian GitHub Submission Screencast (Caleb McDaniel and William J. Turkel, eds.; October 9, 2015)
+* Mary Beth Start, Programming Historian GitHub Submission Screencast (Caleb McDaniel ~~and William J. Turkel, eds.~~; October 9, 2015)
 * Daniel van Strien, Intro to GitHub Pages, with practical example of how to use Git and GitHub to create a small website and contribute to ours (Caleb, ed.)
 * Jim Clifford, Intro to NLTK (FG; May 28, 2015; on hold until July 2015)
 * Mila Oiva, [OCR Workflow with ScanTailor and Tesseract](https://github.com/programminghistorian/jekyll/pull/95) (Allison Hegel; June 22, 2015)
@@ -28,7 +28,7 @@ __Under Initial Development__
 
 * Aaron Beveridge and Nicholas van Horn, Massmine.org start up (Ian Milligan, ed.)
 
-* Douglas Duhaime, Correlation Mining in Time Series Data (William J. Turkel, ed.)
+* Douglas Duhaime, Correlation Mining in Time Series Data (~~William J. Turkel, ed.~~)
 * Tim Sherratt, Intro to APIs -- what they're good for, how to make requests and use the results. (James Baker w Adam Crymble, eds.)
 * Tim Sherratt, Harvesting -- use an API to assemble a dataset for offline analysis of metadata, text or images (James Baker w Adam Crymble, eds.).
 * Tim Sherratt, Integration -- Enrich existing sites by bringing in API results on the fly. Create a simple widget (James Baker w Adam Crymble, eds.).
