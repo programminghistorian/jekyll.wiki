@@ -16,6 +16,7 @@ __Mentions__
 __University Syllabi__
 
 ___2015___
+* Shawn Graham, '[Digital Humanities](http://dhcu.ca/2015/what-is-a-tool-tutorial)', Carleton University, Canada (Autumn 2015).
 * Manan Ahmed, '[Borderlands: Towards a Spatial History of Empire](http://mananahmed.github.io/borderlands.html)', Columbia University, USA (Spring 2015).
 * Andrew Ross, '[Exploring Digital Humanities (HIST 4170)](https://www.uoguelph.ca/history/sites/uoguelph.ca.history/files/syllabus/4170%20W15.pdf)', University of Guelph, Canada (Winter 2015).
 * Adam Crymble, '[Intro to Digital History](http://adamcrymble.org/intro-to-digital-history-2015/)', University of Hertfordshire, UK (Spring 2015).
