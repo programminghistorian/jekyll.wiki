@@ -10,6 +10,7 @@ __In Review:__
 * Kim Pham, Introduction to the Google Maps Javascript API. (Ian Milligan, ed.)
     * *This lesson will be structured as followed: conceptual introduction to APIs; Introduction Google Maps
 * Melodee Beals, Intro to XSLT (AC ed. - initial contact Oct 2015.)
+* Miriam Posner, Palladio to get to know a dataset (AC ed).
 
 __Under Initial Development__
 
