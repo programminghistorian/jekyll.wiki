@@ -1,24 +1,22 @@
 Lessons in various stages of production and the managing editor:
 __Awaiting Publication to Lessons Page__
-* Adam Crymble, Extracting Sets of Keywords from Free-Flowing Text (FG; reviews expected mid-October 2015)
-    * *A lesson that teaches readers to use python to extract pre-defined sets of keywords from a series of mini-biographies, and to structure the data in a CSV format. Useful for people working with lots of texts that need to know which ones contain one of a number of possible keywords / phrases. A corpus filtering exercise.*
-* Sarah Simpkin, [Getting Started with Markdown](https://github.com/programminghistorian/jekyll/pull/61) (FG; revisions submitted October 10, 2015)
 
 __Post-Review Revisions:__  
 * John Laudun, Mesoanalysis with Python: directory, glob, statistics, pandas module (William J. Turkel, ed.; Sep 8, 2015; reviewers Frederik Elwert)
-* Taryn Dewar, First Steps with R (William J. Turkel, ed.; September 23, 2015; reviewers James Baker and John Russell)
+* Taryn Dewar, First Steps with R (Adam Crymble, ed.; September 23, 2015; reviewers James Baker and John Russell)
 
 __In Review:__  
 * Peter Carr Jones, [Httr](https://github.com/programminghistorian/jekyll/pull/77) (IM)
 * Kim Pham, Introduction to the Google Maps Javascript API. (Ian Milligan, ed.)
     * *This lesson will be structured as followed: conceptual introduction to APIs; Introduction Google Maps
+* Melodee Beals, Intro to XSLT (AC ed. - initial contact Oct 2015.)
 
 __Under Initial Development__
 
 AC
 --
 * Erin Bush, Organizing and Managing your Research Data in SQLite (Adam Crymble, ed.; June 3, 2015 - Taken over from WJT on 9 November 2015.)
-* Melodee Beals, Intro to XSLT (AC ed. - initial contact Oct 2015.)
+
 
 FG
 --
