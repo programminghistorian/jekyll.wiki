@@ -2,7 +2,7 @@ Lessons in various stages of production and the managing editor:
 __Awaiting Publication to Lessons Page__
 
 __Post-Review Revisions:__  
-* John Laudun, Mesoanalysis with Python: directory, glob, statistics, pandas module (William J. Turkel, ed.; Sep 8, 2015; reviewers Frederik Elwert)
+* John Laudun, Mesoanalysis with Python: directory, glob, statistics, pandas module (Caleb McDaniel, ed.; Sep 8, 2015; reviewers Frederik Elwert)
 * Taryn Dewar, First Steps with R (Adam Crymble, ed.; September 23, 2015; reviewers James Baker and John Russell)
 
 __In Review:__  
