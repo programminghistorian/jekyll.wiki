@@ -1,23 +1,11 @@
 Lessons in various stages of production and the managing editor:
-__Awaiting Publication to Lessons Page__
-
-__Post-Review Revisions:__  
-* John Laudun, Mesoanalysis with Python: directory, glob, statistics, pandas module (Caleb McDaniel, ed.; Sep 8, 2015; reviewers Frederik Elwert)
-* Taryn Dewar, First Steps with R (Adam Crymble, ed.; September 23, 2015; reviewers James Baker and John Russell)
-
-__In Review:__  
-* Peter Carr Jones, [Httr](https://github.com/programminghistorian/jekyll/pull/77) (IM)
-* Kim Pham, Introduction to the Google Maps Javascript API. (Ian Milligan, ed.)
-    * *This lesson will be structured as followed: conceptual introduction to APIs; Introduction Google Maps
-* Melodee Beals, Intro to XSLT (AC ed. - initial contact Oct 2015.)
-* Miriam Posner, Palladio to get to know a dataset (AC ed).
-
-__Under Initial Development__
 
 Adam Crymble - not currently accepting submissions.
 --
 * Erin Bush, Organizing and Managing your Research Data in SQLite (Adam Crymble, ed.; June 3, 2015 - Taken over from WJT on 9 November 2015.)
-
+* Taryn Dewar, First Steps with R (Adam Crymble, ed.; September 23, 2015; reviewers James Baker and John Russell)
+* Melodee Beals, Intro to XSLT (AC ed. - initial contact Oct 2015.)
+* Miriam Posner, Palladio to get to know a dataset (AC ed).
 
 Fred Gibbs
 --
@@ -26,20 +14,24 @@ Fred Gibbs
 * Gary Scales, Renaming Lots of Image Files with Python (FG; June 16, 2015)
 * Iain Watts, Python and the HathiTrust Data API (FG; April 8, 2015)
 
+Allison Hegel
+--
+* Mila Oiva, [OCR Workflow with ScanTailor and Tesseract](https://github.com/programminghistorian/jekyll/pull/95) (Allison Hegel; June 22, 2015)
+
 Ian Milligan
 --
 * Aaron Beveridge and Nicholas van Horn, Massmine.org start up (Ian Milligan, ed.)
 * Susan Chabot, Text Editors (Ian Milligan ed. Nov 2015 initial discussions)
+* Peter Carr Jones, [Httr](https://github.com/programminghistorian/jekyll/pull/77) (IM)
+* Kim Pham, Introduction to the Google Maps Javascript API. (Ian Milligan, ed.)
+    * *This lesson will be structured as followed: conceptual introduction to APIs; Introduction Google Maps
 
 Caleb McDaniel
 --
+* John Laudun, Mesoanalysis with Python: directory, glob, statistics, pandas module (Caleb McDaniel, ed.; Sep 8, 2015; reviewers Frederik Elwert)
 * Daniel van Strien, Intro to GitHub Pages, with practical example of how to use Git and GitHub to create a small website and contribute to ours (Caleb, ed.)
 * Mary Beth Start, Programming Historian GitHub Submission Screencast (Caleb McDaniel ~~and William J. Turkel, eds.~~; October 9, 2015)
 * Jason Heppler, Javascript/D3 for visualization (Caleb McDaniel, ed.)
-
-Allison Hegel
---
-* Mila Oiva, [OCR Workflow with ScanTailor and Tesseract](https://github.com/programminghistorian/jekyll/pull/95) (Allison Hegel; June 22, 2015)
 
 Jeri Wieringa
 --
@@ -51,7 +43,7 @@ No Editor
 * Evan Taparata, Introducing distant reading in the undergraduate classroom  
 
 
-__Drifters__
+__Presumed Withdrawn by Author__
 * Doug Knox and Anupam Basu, TF-IDF in Libre Office (FG)
 * Erick Peirsen, Paper Machines: Topic modeling lesson (Adam Crymble, ed. - contacted Oct 2015 to ask about getting a coauthor)
 * Matthew Christy and Michelle Moravac, XSLT on ALTO XML (Adam Crymble, ed.)
