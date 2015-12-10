@@ -14,32 +14,36 @@ __In Review:__
 
 __Under Initial Development__
 
-AC
+Adam Crymble - not currently accepting submissions.
 --
 * Erin Bush, Organizing and Managing your Research Data in SQLite (Adam Crymble, ed.; June 3, 2015 - Taken over from WJT on 9 November 2015.)
 
 
-FG
+Fred Gibbs
 --
 * Will Hanley, RDF databases (FG); November 2, 2015
 * Jim Clifford, Intro to NLTK (FG; May 28, 2015; on hold until July 2015)
 * Gary Scales, Renaming Lots of Image Files with Python (FG; June 16, 2015)
 * Iain Watts, Python and the HathiTrust Data API (FG; April 8, 2015)
 
-IM
+Ian Milligan
 --
 * Aaron Beveridge and Nicholas van Horn, Massmine.org start up (Ian Milligan, ed.)
 * Susan Chabot, Text Editors (Ian Milligan ed. Nov 2015 initial discussions)
 
-CM
+Caleb McDaniel
 --
 * Daniel van Strien, Intro to GitHub Pages, with practical example of how to use Git and GitHub to create a small website and contribute to ours (Caleb, ed.)
 * Mary Beth Start, Programming Historian GitHub Submission Screencast (Caleb McDaniel ~~and William J. Turkel, eds.~~; October 9, 2015)
 * Jason Heppler, Javascript/D3 for visualization (Caleb McDaniel, ed.)
 
-AH
+Allison Hegel
 --
 * Mila Oiva, [OCR Workflow with ScanTailor and Tesseract](https://github.com/programminghistorian/jekyll/pull/95) (Allison Hegel; June 22, 2015)
+
+Jeri Wieringa
+--
+
 
 No Editor
 ----------
