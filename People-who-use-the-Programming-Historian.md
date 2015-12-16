@@ -1,5 +1,8 @@
 This is not a comprehensive bibliography. It is intended to be illustrative of some of the ways people are using or mentioning the Programming Historian.
 
+__Scholarly Reviews__
+
+* Cameron Blevins, '[Review of the Programming Historian](http://jitp.commons.gc.cuny.edu/review-of-the-programming-historian/)', _The Journal of Interactive Technology & Pedagogy_, vol. 8 (2015)
 __Citations__
 
 * Shawn Graham, Ian Milligan, and Scott Weingart, 'Exploring Big Historical Data: The Historian's Macroscope' (Imperial College Press, 2015).
