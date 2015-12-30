@@ -1,6 +1,6 @@
 Lessons in various stages of production and the managing editor:
 
-Adam Crymble - not currently accepting submissions.
+Adam Crymble
 --
 * Erin Bush, Organizing and Managing your Research Data in SQLite (Adam Crymble, ed.; June 3, 2015 - Taken over from WJT on 9 November 2015.)
 * Taryn Dewar, First Steps with R (Adam Crymble, ed.; September 23, 2015; reviewers James Baker and John Russell)
@@ -11,6 +11,7 @@ Fred Gibbs
 --
 * Yvonne Perkins, Intro to Trove API (December 30, 2015)
 * Eli Pousson, Creating and Displaying Map Data w/ GeoJSON (December 29, 2015)
+* Amanda Visconti, Intro to Git, Github, and Jekyll (to be reconciled with van Strien's lesson; December 29, 2015)
 * Gary Scales, Renaming Lots of Image Files with Python (December 23, 2015)
 * Will Hanley, RDF databases (November 2, 2015)
 * Jim Clifford, Intro to NLTK (May 28, 2015; on hold until July 2015)
