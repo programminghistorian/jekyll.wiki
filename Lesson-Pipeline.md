@@ -26,8 +26,7 @@ Ian Milligan
 * Aaron Beveridge and Nicholas van Horn, Massmine.org start up (Ian Milligan, ed.)
 * Susan Chabot, Text Editors (Ian Milligan ed. Nov 2015 initial discussions)
 * Peter Carr Jones, [Httr](https://github.com/programminghistorian/jekyll/pull/77) (IM)
-* Kim Pham, Introduction to the Google Maps Javascript API. (Ian Milligan, ed.)
-    * *This lesson will be structured as followed: conceptual introduction to APIs; Introduction Google Maps
+* Kim Pham, Introduction to the Google Maps Javascript API. (Ian Milligan, ed.); Peer review process (Jim Clifford and Shawn Graham) complete, author revising to resubmit.
 
 Caleb McDaniel
 --
