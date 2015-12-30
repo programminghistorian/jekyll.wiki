@@ -9,10 +9,12 @@ Adam Crymble - not currently accepting submissions.
 
 Fred Gibbs
 --
-* Will Hanley, RDF databases (FG); November 2, 2015
-* Jim Clifford, Intro to NLTK (FG; May 28, 2015; on hold until July 2015)
-* Gary Scales, Renaming Lots of Image Files with Python (FG; June 16, 2015)
-* Iain Watts, Python and the HathiTrust Data API (FG; April 8, 2015)
+* Yvonne Perkins, Intro to Trove API (December 30, 2015)
+* Eli Pousson, Creating and Displaying Map Data w/ GeoJSON (December 29, 2015)
+* Gary Scales, Renaming Lots of Image Files with Python (December 23, 2015)
+* Will Hanley, RDF databases (November 2, 2015)
+* Jim Clifford, Intro to NLTK (May 28, 2015; on hold until July 2015)
+* Iain Watts, Python and the HathiTrust Data API (email inquiry December 30, 2015)
 
 Allison Hegel
 --
