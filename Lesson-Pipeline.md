@@ -33,7 +33,7 @@ Caleb McDaniel
 --
 * John Laudun, Mesoanalysis with Python: directory, glob, statistics, pandas module (Caleb McDaniel, ed.; Sep 8, 2015; reviewers Frederik Elwert)
 * Daniel van Strien, Intro to GitHub Pages, with practical example of how to use Git and GitHub to create a small website and contribute to ours (Caleb, ed.)
-* Mary Beth Start, Programming Historian GitHub Submission Screencast (Caleb McDaniel ~~and William J. Turkel, eds.~~; October 9, 2015)
+* ~~Mary Beth Start, Programming Historian GitHub Submission Screencast (Caleb McDaniel and William J. Turkel, eds.; October 9, 2015)~~
 * Jason Heppler, Javascript/D3 for visualization (Caleb McDaniel, ed.)
 
 Jeri Wieringa
