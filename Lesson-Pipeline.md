@@ -33,7 +33,6 @@ Caleb McDaniel
 --
 * John Laudun, Mesoanalysis with Python: directory, glob, statistics, pandas module (Caleb McDaniel, ed.; Sep 8, 2015; reviewers Frederik Elwert)
 * Daniel van Strien, Intro to GitHub Pages, with practical example of how to use Git and GitHub to create a small website and contribute to ours (Caleb, ed.)
-* ~~Mary Beth Start, Programming Historian GitHub Submission Screencast (Caleb McDaniel and William J. Turkel, eds.; October 9, 2015)~~
 * Jason Heppler, Javascript/D3 for visualization (Caleb McDaniel, ed.)
 
 Jeri Wieringa
@@ -42,11 +41,11 @@ Jeri Wieringa
 
 No Editor
 ----------
-* Douglas Duhaime, Correlation Mining in Time Series Data (~~William J. Turkel, ed.~~)
-* Evan Taparata, Introducing distant reading in the undergraduate classroom  
 
 
 __Presumed Withdrawn by Author__
+* Evan Taparata, Introducing distant reading in the undergraduate classroom  
+* Douglas Duhaime, Correlation Mining in Time Series Data (~~William J. Turkel, ed.~~)
 * Doug Knox and Anupam Basu, TF-IDF in Libre Office (FG)
 * Erick Peirsen, Paper Machines: Topic modeling lesson (Adam Crymble, ed. - contacted Oct 2015 to ask about getting a coauthor)
 * Matthew Christy and Michelle Moravac, XSLT on ALTO XML (Adam Crymble, ed.)
@@ -57,3 +56,4 @@ __Presumed Withdrawn by Author__
 * Tim Sherratt, Activation -- Using APIs beyond the web page. Create a Twitter bot (James Baker w Adam Crymble, eds.).
  Javascript API; Creating your Own Map with the API; Introduction to More Complex Features; Resources*
 * Erin Bush, Organizing and Managing your Research Data in SQLite (Adam Crymble, ed.; June 3, 2015 - Taken over from WJT on 9 November 2015. - withdrawn by author due to lack of time)
+* ~~Mary Beth Start, Programming Historian GitHub Submission Screencast (Caleb McDaniel and William J. Turkel, eds.; October 9, 2015)~~
