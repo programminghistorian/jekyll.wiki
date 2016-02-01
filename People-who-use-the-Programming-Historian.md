@@ -19,6 +19,11 @@ __Mentions__
 
 __University Syllabi__
 
+___2016___
+* Shawn Graham, '[Digital History Methods as Public History Performance](http://grad.craftingdigitalhistory.ca/weekly.html)', Carleton University, Canada (Spring 2016).
+* Adam Crymble, 'Intro to Digital History', University of Hertfordshire, UK (Spring 2016).
+* Adam Crymble, 'Digital History Workshop', University of Hertfordshire, UK (Spring 2016).
+
 ___2015___
 * Shawn Graham, '[Digital Humanities](http://dhcu.ca/2015/what-is-a-tool-tutorial)', Carleton University, Canada (Autumn 2015).
 * Manan Ahmed, '[Borderlands: Towards a Spatial History of Empire](http://mananahmed.github.io/borderlands.html)', Columbia University, USA (Spring 2015).
