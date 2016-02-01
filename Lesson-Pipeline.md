@@ -2,7 +2,6 @@ Lessons in various stages of production and the managing editor:
 
 Adam Crymble
 --
-* Erin Bush, Organizing and Managing your Research Data in SQLite (Adam Crymble, ed.; June 3, 2015 - Taken over from WJT on 9 November 2015.)
 * Taryn Dewar, First Steps with R (Adam Crymble, ed.; September 23, 2015; reviewers James Baker and John Russell)
 * Melodee Beals, Intro to XSLT (AC ed. - initial contact Oct 2015.)
 * Miriam Posner, Palladio to get to know a dataset (AC ed).
@@ -57,3 +56,4 @@ __Presumed Withdrawn by Author__
 * Tim Sherratt, Interfaces -- Using APIs to create alternative views of cultural collections. Create a simple visualisation (James Baker w Adam Crymble, eds.).
 * Tim Sherratt, Activation -- Using APIs beyond the web page. Create a Twitter bot (James Baker w Adam Crymble, eds.).
  Javascript API; Creating your Own Map with the API; Introduction to More Complex Features; Resources*
+* Erin Bush, Organizing and Managing your Research Data in SQLite (Adam Crymble, ed.; June 3, 2015 - Taken over from WJT on 9 November 2015. - withdrawn by author due to lack of time)
