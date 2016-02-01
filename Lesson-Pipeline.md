@@ -27,7 +27,8 @@ Ian Milligan
 * Susan Chabot, Text Editors (Ian Milligan ed. Nov 2015 initial discussions)
 * Peter Carr Jones, [Httr](https://github.com/programminghistorian/jekyll/pull/77) (IM)
 * Kim Pham, Introduction to the Google Maps Javascript API. (Ian Milligan, ed.); Peer review process (Jim Clifford and Shawn Graham) complete, author revising to resubmit.
-* Shawn Graham, Introduction to Sonification (Ian Milligan, ed); initial author discussion. 
+* Shawn Graham, Introduction to Sonification (Ian Milligan, ed); Shawn is writing first draft.
+* Beatrice Alice, Geoparsing with the [Edinburgh Geoparser](https://www.ltg.ed.ac.uk/software/geoparser/) (Ian Milligan, ed); Bea is writing first draft in communication w/ me.
 
 Caleb McDaniel
 --
