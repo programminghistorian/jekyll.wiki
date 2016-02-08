@@ -8,6 +8,7 @@
 - [[Website Usability Testing]]
 - [[Lesson Pipeline]]
 - [[Scholarly Activities]]
+- [[Editorial Roles]]
 
 ### For Writers
 
