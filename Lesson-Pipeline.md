@@ -1,21 +1,34 @@
 Lessons in various stages of production and the managing editor:
 
+[In our last meeting, we discussed organizing this page by lesson stage rather than author, so perhaps future edits to this page by individual editors as lessons move through their various stages can work toward that end.]
+
+AWAITING FIRST DRAFT PAST DUE
+* Eli Pousson, Creating and Displaying Map Data w/ GeoJSON (last contact 1/1/16; first draft expected end of Jan 2016; FG)
+* Iain Watts, Python and the HathiTrust Data API (last contact: December 30, 2015; FG)
+* Gary Scales, Renaming Lots of Image Files with Python (last contact: December 23, 2015; FG)
+
+
+AWAITING FIRST DRAFT
+* Elizabeth Wickes, Using xpath with python (first draft expected March 2016; no editor assigned)
+* Mike Jones, Omeka API Tutorial (first draft expected end of April 2016; no editor assigned)
+* Amanda Visconti, Using Jekyll to build a static website (first draft expected end of February 2016; JW)
+* Yvonne Perkins, Intro to Trove API (December 30, 2015; FG)
+* Will Hanley, RDF databases (last contact: November 2, 2015; FG)
+
+
+FIRST DRAFT SUBMITTED
+Jake Green, Intro to Augmented Reality (Feb 1, 2016; awaiting editor review - FG)
+
+
+FIRST DRAFT RETURNED
+* Jim Clifford, Intro to NLTK (last contact August 24, 2015; awaiting revisions; FG/JW)
+
+
 Adam Crymble
 --
 * Taryn Dewar, First Steps with R (Adam Crymble, ed.; September 23, 2015; reviewers James Baker and John Russell)
 * Melodee Beals, Intro to XSLT (AC ed. - initial contact Oct 2015.)
 * Miriam Posner, Palladio to get to know a dataset (AC ed).
-
-Fred Gibbs
---
-* Amanda Visconti, Using Jekyll to build a static website (Jan 19, 2016)
-* Yvonne Perkins, Intro to Trove API (December 30, 2015)
-* Iain Watts, Python and the HathiTrust Data API (December 30, 2015)
-* Eli Pousson, Creating and Displaying Map Data w/ GeoJSON (December 29, 2015)
-* Gary Scales, Renaming Lots of Image Files with Python (December 23, 2015)
-* Will Hanley, RDF databases (November 2, 2015)
-* Jim Clifford, Intro to NLTK (May 28, 2015; on hold until July 2015)
-
 
 Allison Hegel
 --
@@ -38,7 +51,6 @@ Caleb McDaniel
 
 Jeri Wieringa
 --
-
 
 No Editor
 ----------
