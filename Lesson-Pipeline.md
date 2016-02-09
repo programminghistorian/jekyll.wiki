@@ -3,12 +3,14 @@ Lessons in various stages of production and the managing editor:
 [In our last meeting, we discussed organizing this page by lesson stage rather than author, so perhaps future edits to this page by individual editors as lessons move through their various stages can work toward that end.]
 
 AWAITING FIRST DRAFT PAST DUE
+--
 * Eli Pousson, Creating and Displaying Map Data w/ GeoJSON (last contact 1/1/16; first draft expected end of Jan 2016; FG)
 * Iain Watts, Python and the HathiTrust Data API (last contact: December 30, 2015; FG)
 * Gary Scales, Renaming Lots of Image Files with Python (last contact: December 23, 2015; FG)
 
 
 AWAITING FIRST DRAFT
+--
 * Elizabeth Wickes, Using xpath with python (first draft expected March 2016; no editor assigned)
 * Mike Jones, Omeka API Tutorial (first draft expected end of April 2016; no editor assigned)
 * Amanda Visconti, Using Jekyll to build a static website (first draft expected end of February 2016; JW)
@@ -17,10 +19,12 @@ AWAITING FIRST DRAFT
 
 
 FIRST DRAFT SUBMITTED
+--
 Jake Green, Intro to Augmented Reality (Feb 1, 2016; awaiting editor review - FG)
 
 
 FIRST DRAFT RETURNED
+--
 * Jim Clifford, Intro to NLTK (last contact August 24, 2015; awaiting revisions; FG/JW)
 
 
