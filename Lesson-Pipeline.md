@@ -16,6 +16,9 @@ AWAITING FIRST DRAFT
 * Amanda Visconti, Using Jekyll to build a static website (first draft expected end of February 2016; JW)
 * Yvonne Perkins, Intro to Trove API (December 30, 2015; FG)
 * Will Hanley, RDF databases (last contact: November 2, 2015; FG)
+* Aaron Beveridge and Nicholas van Horn, Massmine.org start up (Ian Milligan, ed.)
+* Susan Chabot, Text Editors (Ian Milligan ed. Nov 2015 initial discussions)
+
 
 
 FIRST DRAFT SUBMITTED
@@ -26,6 +29,13 @@ Jake Green, Intro to Augmented Reality (Feb 1, 2016; awaiting editor review - FG
 FIRST DRAFT RETURNED
 --
 * Jim Clifford, Intro to NLTK (last contact August 24, 2015; awaiting revisions; FG/JW)
+* Peter Carr Jones, [Httr](https://github.com/programminghistorian/jekyll/pull/77) (IM)
+* Kim Pham, Introduction to the Google Maps Javascript API. (Ian Milligan, ed.); Peer review process (Jim Clifford and Shawn Graham) complete, author revising to resubmit.
+* Shawn Graham, Introduction to Sonification (Ian Milligan, ed); SG is revising.
+* Beatrice Alice, Geoparsing with the [Edinburgh Geoparser](https://www.ltg.ed.ac.uk/software/geoparser/) (Ian Milligan, ed); editorial review, returned to her.
+
+
+
 
 
 Adam Crymble
@@ -37,15 +47,6 @@ Adam Crymble
 Allison Hegel
 --
 * Mila Oiva, [OCR Workflow with ScanTailor and Tesseract](https://github.com/programminghistorian/jekyll/pull/95) (Allison Hegel; June 22, 2015)
-
-Ian Milligan
---
-* Aaron Beveridge and Nicholas van Horn, Massmine.org start up (Ian Milligan, ed.)
-* Susan Chabot, Text Editors (Ian Milligan ed. Nov 2015 initial discussions)
-* Peter Carr Jones, [Httr](https://github.com/programminghistorian/jekyll/pull/77) (IM)
-* Kim Pham, Introduction to the Google Maps Javascript API. (Ian Milligan, ed.); Peer review process (Jim Clifford and Shawn Graham) complete, author revising to resubmit.
-* Shawn Graham, Introduction to Sonification (Ian Milligan, ed); Shawn is writing first draft.
-* Beatrice Alice, Geoparsing with the [Edinburgh Geoparser](https://www.ltg.ed.ac.uk/software/geoparser/) (Ian Milligan, ed); Bea is writing first draft in communication w/ me.
 
 Caleb McDaniel
 --
