@@ -11,6 +11,8 @@ AWAITING FIRST DRAFT PAST DUE
 
 AWAITING FIRST DRAFT
 --
+* Douglas Duhaime, Using Scikit to cluster word vectors for nlp analysis (JW)
+* Ted Dawson, Introduction to PowerShell (first draft expected April 1, 2015; JW)
 * Elizabeth Wickes, Using xpath with python (first draft expected March 2016; no editor assigned)
 * Mike Jones, Omeka API Tutorial (first draft expected end of April 2016; no editor assigned)
 * Amanda Visconti, Using Jekyll to build a static website (first draft expected end of February 2016; JW)
@@ -20,10 +22,10 @@ AWAITING FIRST DRAFT
 * Susan Chabot, Text Editors (Ian Milligan ed. Nov 2015 initial discussions)
 
 
-
 FIRST DRAFT SUBMITTED
 --
-Jake Green, Intro to Augmented Reality (Feb 1, 2016; awaiting editor review - FG)
+* Jake Green, Intro to Augmented Reality (Feb 1, 2016; awaiting editor review - FG)
+* Brandon Walsh, Editing Audio with Audacity (Feb 28, 2016; awaiting editor review - JW)
 
 
 FIRST DRAFT RETURNED
@@ -54,8 +56,6 @@ Caleb McDaniel
 * Daniel van Strien, Intro to GitHub Pages, with practical example of how to use Git and GitHub to create a small website and contribute to ours (Caleb, ed.)
 * Jason Heppler, Javascript/D3 for visualization (Caleb McDaniel, ed.)
 
-Jeri Wieringa
---
 
 No Editor
 ----------
@@ -63,7 +63,7 @@ No Editor
 
 __Presumed Withdrawn by Author__
 * Evan Taparata, Introducing distant reading in the undergraduate classroom  
-* Douglas Duhaime, Correlation Mining in Time Series Data (~~William J. Turkel, ed.~~)
+* ~~Douglas Duhaime, Correlation Mining in Time Series Data (William J. Turkel, ed.)~~
 * Doug Knox and Anupam Basu, TF-IDF in Libre Office (FG)
 * Erick Peirsen, Paper Machines: Topic modeling lesson (Adam Crymble, ed. - contacted Oct 2015 to ask about getting a coauthor)
 * Matthew Christy and Michelle Moravac, XSLT on ALTO XML (Adam Crymble, ed.)
