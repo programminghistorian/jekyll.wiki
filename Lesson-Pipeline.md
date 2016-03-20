@@ -11,11 +11,10 @@ AWAITING FIRST DRAFT PAST DUE
 
 AWAITING FIRST DRAFT
 --
-* Douglas Duhaime, Using Scikit to cluster word vectors for nlp analysis (JW)
+* Douglas Duhaime, Data Visualization with D3 (JW)
 * Ted Dawson, Introduction to PowerShell (first draft expected April 1, 2015; JW)
 * Elizabeth Wickes, Using xpath with python (first draft expected March 2016; no editor assigned)
 * Mike Jones, Omeka API Tutorial (first draft expected end of April 2016; no editor assigned)
-* Amanda Visconti, Using Jekyll to build a static website (first draft expected end of February 2016; JW)
 * Yvonne Perkins, Intro to Trove API (December 30, 2015; FG)
 * Will Hanley, RDF databases (last contact: November 2, 2015; FG)
 * Aaron Beveridge and Nicholas van Horn, Massmine.org start up (Ian Milligan, ed.)
@@ -25,8 +24,6 @@ AWAITING FIRST DRAFT
 FIRST DRAFT SUBMITTED
 --
 * Jake Green, Intro to Augmented Reality (Feb 1, 2016; awaiting editor review - FG)
-* Brandon Walsh, Editing Audio with Audacity (Feb 28, 2016; awaiting editor review - JW)
-
 
 FIRST DRAFT RETURNED
 --
