@@ -1,13 +1,12 @@
 Lessons in various stages of production and the managing editor:
 
-[In our last meeting, we discussed organizing this page by lesson stage rather than author, so perhaps future edits to this page by individual editors as lessons move through their various stages can work toward that end.]
+[We continue to re-organize this page by lesson stage rather than author, so perhaps future edits to this page by individual editors as lessons move through their various stages can work toward that end.]
 
 AWAITING FIRST DRAFT PAST DUE
 --
 * Eli Pousson, Creating and Displaying Map Data w/ GeoJSON (last contact 1/1/16; first draft expected end of Jan 2016; FG)
-* Iain Watts, Python and the HathiTrust Data API (last contact: December 30, 2015; FG)
-* Gary Scales, Renaming Lots of Image Files with Python (last contact: December 23, 2015; FG)
-
+* Iain Watts, Python and the HathiTrust Data API (last contact: Jan 1, 2016; FG)
+* Yvonne Perkins, Intro to Trove API (December 30, 2015; FG)
 
 AWAITING FIRST DRAFT
 --
@@ -15,7 +14,6 @@ AWAITING FIRST DRAFT
 * Ted Dawson, Introduction to PowerShell (first draft expected April 1, 2015; JW)
 * Elizabeth Wickes, Using xpath with python (first draft expected March 2016; no editor assigned)
 * Mike Jones, Omeka API Tutorial (first draft expected end of April 2016; no editor assigned)
-* Yvonne Perkins, Intro to Trove API (December 30, 2015; FG)
 * Will Hanley, RDF databases (last contact: November 2, 2015; FG)
 * Aaron Beveridge and Nicholas van Horn, Massmine.org start up (Ian Milligan, ed.)
 * Susan Chabot, Text Editors (Ian Milligan ed. Nov 2015 initial discussions)
@@ -24,6 +22,8 @@ AWAITING FIRST DRAFT
 FIRST DRAFT SUBMITTED
 --
 * Jake Green, Intro to Augmented Reality (Feb 1, 2016; awaiting editor review - FG)
+* Gary Scales, Renaming Lots of Image Files with Python (last contact: March 4, 2016; FG)
+
 
 FIRST DRAFT RETURNED
 --
@@ -32,9 +32,7 @@ FIRST DRAFT RETURNED
 * Kim Pham, Introduction to the Google Maps Javascript API. (Ian Milligan, ed.); Peer review process (Jim Clifford and Shawn Graham) complete, author revising to resubmit.
 * Shawn Graham, Introduction to Sonification (Ian Milligan, ed); SG is revising.
 * Beatrice Alice, Geoparsing with the [Edinburgh Geoparser](https://www.ltg.ed.ac.uk/software/geoparser/) (Ian Milligan, ed); editorial review, returned to her.
-
-
-
+* Amanda Visconti, Static Websites with Jekyll and GitHub Pages (FG/JW, eds.); AV is revising [last update 3/22]
 
 
 Adam Crymble
@@ -52,10 +50,6 @@ Caleb McDaniel
 * John Laudun, Mesoanalysis with Python: directory, glob, statistics, pandas module (Caleb McDaniel, ed.; Sep 8, 2015; reviewers Frederik Elwert)
 * Daniel van Strien, Intro to GitHub Pages, with practical example of how to use Git and GitHub to create a small website and contribute to ours (Caleb, ed.)
 * Jason Heppler, Javascript/D3 for visualization (Caleb McDaniel, ed.)
-
-
-No Editor
-----------
 
 
 __Presumed Withdrawn by Author__
