@@ -4,36 +4,32 @@ Lessons in various stages of production and the managing editor:
 
 AWAITING FIRST DRAFT PAST DUE
 --
-* Eli Pousson, Creating and Displaying Map Data w/ GeoJSON (last contact 1/1/16; first draft expected end of Jan 2016; FG)
-* Iain Watts, Python and the HathiTrust Data API (last contact: Jan 1, 2016; FG)
-* Yvonne Perkins, Intro to Trove API (December 30, 2015; FG)
 
 AWAITING FIRST DRAFT
 --
+* Iain Watts, Python and the HathiTrust Data API (last contact: Apr 5, 2016; FG)
 * Douglas Duhaime, Data Visualization with D3 (JW)
 * Ted Dawson, Introduction to PowerShell (first draft expected April 1, 2015; JW)
 * Elizabeth Wickes, Using xpath with python (first draft expected March 2016; no editor assigned)
 * Mike Jones, Omeka API Tutorial (first draft expected end of April 2016; no editor assigned)
-* Will Hanley, RDF databases (last contact: November 2, 2015; FG)
+* Will Hanley, RDF databases (last contact: November 2, 2015; no editor assigned)
 * Aaron Beveridge and Nicholas van Horn, Massmine.org start up (Ian Milligan, ed.)
 * Susan Chabot, Text Editors (Ian Milligan ed. Nov 2015 initial discussions)
 
 
 FIRST DRAFT SUBMITTED
 --
-* Jake Green, Intro to Augmented Reality (Feb 1, 2016; awaiting editor review - FG)
-* Gary Scales, Renaming Lots of Image Files with Python (last contact: March 4, 2016; FG)
-
 
 FIRST DRAFT RETURNED
 --
-* Jim Clifford, Intro to NLTK (last contact August 24, 2015; awaiting revisions; FG/JW)
+* Jim Clifford, Intro to NLTK (last contact August 24, 2015; awaiting revisions; JW)
 * Peter Carr Jones, [Httr](https://github.com/programminghistorian/jekyll/pull/77) (IM)
 * Kim Pham, Introduction to the Google Maps Javascript API. (Ian Milligan, ed.); Peer review process (Jim Clifford and Shawn Graham) complete, author revising to resubmit.
 * Shawn Graham, Introduction to Sonification (Ian Milligan, ed); SG is revising.
 * Beatrice Alice, Geoparsing with the [Edinburgh Geoparser](https://www.ltg.ed.ac.uk/software/geoparser/) (Ian Milligan, ed); editorial review, returned to her.
-* Amanda Visconti, Static Websites with Jekyll and GitHub Pages (FG/JW, eds.); AV is revising [last update 3/22]
-
+* Gary Scales, Renaming Lots of Image Files with Python (ed. FG) last contact: March 4, 2016. Adding screenshots.
+* Amanda Visconti, Static Websites with Jekyll and GitHub Pages (FG, ed.); AV is revising [last update 3/22]
+* Jake Green, Intro to Augmented Reality (FG, ed.); More revisions beginning Apr 7, 2016.
 
 Adam Crymble
 --
@@ -53,7 +49,9 @@ Caleb McDaniel
 
 
 __Presumed Withdrawn by Author__
-* Evan Taparata, Introducing distant reading in the undergraduate classroom  
+
+* Eli Pousson, Creating and Displaying Map Data w/ GeoJSON (last contact 1/1/16; first draft expected end of Jan 2016; FG)
+* Yvonne Perkins, Intro to Trove API (December 30, 2015; FG)
 * ~~Douglas Duhaime, Correlation Mining in Time Series Data (William J. Turkel, ed.)~~
 * Doug Knox and Anupam Basu, TF-IDF in Libre Office (FG)
 * Erick Peirsen, Paper Machines: Topic modeling lesson (Adam Crymble, ed. - contacted Oct 2015 to ask about getting a coauthor)
