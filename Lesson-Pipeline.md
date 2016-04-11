@@ -15,7 +15,7 @@ AWAITING FIRST DRAFT
 * Will Hanley, RDF databases (last contact: November 2, 2015; no editor assigned)
 * Aaron Beveridge and Nicholas van Horn, Massmine.org start up (Ian Milligan, ed.)
 * Susan Chabot, Text Editors (Ian Milligan ed. Nov 2015 initial discussions)
-
+* Ryan Omizo, Rhetorical Analysis with Python (Ian Milligan, Ryan reached out and has a draft already!)
 
 FIRST DRAFT SUBMITTED
 --
