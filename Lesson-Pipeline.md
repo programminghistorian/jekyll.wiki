@@ -20,6 +20,8 @@ AWAITING FIRST DRAFT
 
 FIRST DRAFT SUBMITTED
 --
+* Taryn Dewar, First Steps with R (Adam Crymble, ed.; September 23, 2015; reviewers James Baker and John Russell)
+* Melodee Beals, Intro to XSLT (AC ed. - initial contact Oct 2015.)
 
 FIRST DRAFT RETURNED
 --
@@ -31,12 +33,6 @@ FIRST DRAFT RETURNED
 * Gary Scales, Renaming Lots of Image Files with Python (ed. FG) last contact: March 4, 2016. Adding screenshots.
 * Amanda Visconti, Static Websites with Jekyll and GitHub Pages (FG, ed.); AV is revising [last update 3/22]
 * Jake Green, Intro to Augmented Reality (FG, ed.); More revisions beginning Apr 7, 2016.
-
-Adam Crymble
---
-* Taryn Dewar, First Steps with R (Adam Crymble, ed.; September 23, 2015; reviewers James Baker and John Russell)
-* Melodee Beals, Intro to XSLT (AC ed. - initial contact Oct 2015.)
-
 
 Allison Hegel
 --
