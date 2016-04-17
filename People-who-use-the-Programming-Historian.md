@@ -2,7 +2,7 @@ This is not a comprehensive bibliography. It is intended to be illustrative of s
 
 __Translations__
 
-* http://cibercliografia.org/manuales/introduccion-a-python/
+* Spanish: http://cibercliografia.org/manuales/introduccion-a-python/
 
 __Scholarly Reviews__
 
