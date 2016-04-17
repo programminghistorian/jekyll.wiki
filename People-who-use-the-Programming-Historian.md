@@ -1,5 +1,9 @@
 This is not a comprehensive bibliography. It is intended to be illustrative of some of the ways people are using or mentioning the Programming Historian.
 
+__Translations__
+
+* http://cibercliografia.org/manuales/introduccion-a-python/
+
 __Scholarly Reviews__
 
 * Cameron Blevins, '[Review of the Programming Historian](http://jitp.commons.gc.cuny.edu/review-of-the-programming-historian/)', _The Journal of Interactive Technology & Pedagogy_, vol. 8 (2015)
