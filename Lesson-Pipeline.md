@@ -2,6 +2,11 @@ Lessons in various stages of production and the managing editor:
 
 [We continue to re-organize this page by lesson stage rather than author, so perhaps future edits to this page by individual editors as lessons move through their various stages can work toward that end.]
 
+AUTHOR MAKING FINAL EDITS
+--
+* Taryn Dewar, First Steps with R (Adam Crymble, ed.; September 23, 2015; reviewers James Baker and John Russell)
+* Melodee Beals, Intro to XSLT (AC ed. - initial contact Oct 2015.)
+
 AWAITING FIRST DRAFT PAST DUE
 --
 
@@ -20,8 +25,7 @@ AWAITING FIRST DRAFT
 
 FIRST DRAFT SUBMITTED
 --
-* Taryn Dewar, First Steps with R (Adam Crymble, ed.; September 23, 2015; reviewers James Baker and John Russell)
-* Melodee Beals, Intro to XSLT (AC ed. - initial contact Oct 2015.)
+
 
 FIRST DRAFT RETURNED
 --
