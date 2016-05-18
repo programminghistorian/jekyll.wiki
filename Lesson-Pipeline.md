@@ -21,10 +21,11 @@ AWAITING FIRST DRAFT
 * Aaron Beveridge and Nicholas van Horn, Massmine.org start up (Ian Milligan, ed.)
 * Susan Chabot, Text Editors (Ian Milligan ed. Nov 2015 initial discussions)
 * Ryan Omizo, Rhetorical Analysis with Python (Ian Milligan, Ryan reached out and has a draft already!)
-* Peter Organisciak, Data Analysis in Python through the HTRC Feature Reader (Ian Milligan, working with him on a first draft)
+* Matthew Lincoln, Tutorial on jq (Ian Milligan, ed. Will submit in a few months, probably July?)
 
 FIRST DRAFT SUBMITTED
 --
+* Peter Organisciak, Data Analysis in Python through the HTRC Feature Reader (Ian Milligan, working with him on a first draft)
 
 
 FIRST DRAFT RETURNED
