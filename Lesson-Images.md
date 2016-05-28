@@ -1,3 +1,5 @@
+#This material has all been moved to http://programminghistorian.org/editor-guidelines
+
 ### Selecting an Image
 Here are a few places to look for lesson images:
 * [British Library](https://www.flickr.com/photos/britishlibrary)
