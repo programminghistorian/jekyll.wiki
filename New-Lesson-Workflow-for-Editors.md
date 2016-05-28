@@ -1,3 +1,5 @@
+#This material has all been moved to http://programminghistorian.org/editor-guidelines
+
 This page documents the editorial workflow for adding a *new* lesson to the Programming Historian site, beginning from the draft phase to the publication phase. It is written primarily for lesson editors, but may be useful for others interested in the editorial process.
 
 ## Add to Lesson Pipeline
