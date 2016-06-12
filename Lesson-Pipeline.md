@@ -36,7 +36,6 @@ FIRST DRAFT RETURNED
 * Shawn Graham, Introduction to Sonification (Ian Milligan, ed); SG is revising.
 * Beatrice Alice, Geoparsing with the [Edinburgh Geoparser](https://www.ltg.ed.ac.uk/software/geoparser/) (Ian Milligan, ed); editorial review, returned to her.
 * Gary Scales, Renaming Lots of Image Files with Python (ed. FG) last contact: March 4, 2016. Adding screenshots.
-* Amanda Visconti, Static Websites with Jekyll and GitHub Pages (FG, ed.); AV is revising [last update 3/22]
 * Jake Green, Intro to Augmented Reality (FG, ed.); More revisions beginning Apr 7, 2016.
 
 Allison Hegel
