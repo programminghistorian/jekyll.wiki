@@ -45,7 +45,6 @@ Allison Hegel
 Caleb McDaniel
 --
 * John Laudun, Mesoanalysis with Python: directory, glob, statistics, pandas module (Caleb McDaniel, ed.; Sep 8, 2015; reviewers Frederik Elwert)
-* Daniel van Strien, Intro to GitHub Pages, with practical example of how to use Git and GitHub to create a small website and contribute to ours (Caleb, ed.)
 * Jason Heppler, Javascript/D3 for visualization (Caleb McDaniel, ed.)
 
 
