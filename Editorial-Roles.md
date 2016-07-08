@@ -49,7 +49,7 @@ CALEB
 IAN
 
 ### ombudspeople
-IAN, MIRIAM
+IAN, AMANDA
 
 ### site documentation
 CALEB, FRED
