@@ -5,7 +5,7 @@ Lessons in various stages of production and the managing editor:
 AUTHOR MAKING FINAL EDITS
 --
 * Taryn Dewar, First Steps with R (Adam Crymble, ed.; September 23, 2015; reviewers James Baker and John Russell)
-* Melodee Beals, Intro to XSLT (AC ed. - initial contact Oct 2015.)
+
 
 AWAITING FIRST DRAFT PAST DUE
 --
