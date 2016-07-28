@@ -14,7 +14,6 @@ AWAITING FIRST DRAFT
 --
 * Iain Watts, Python and the HathiTrust Data API (last contact: Apr 5, 2016; FG)
 * Douglas Duhaime, Data Visualization with D3 (JW)
-* Ted Dawson, Introduction to PowerShell (first draft expected April 1, 2015; JW)
 * Elizabeth Wickes, Using xpath with python (first draft expected March 2016; no editor assigned)
 * Mike Jones, Omeka API Tutorial (first draft expected end of April 2016; no editor assigned)
 * Will Hanley, RDF databases (last contact: November 2, 2015; no editor assigned)
