@@ -1,3 +1,5 @@
+!!! This has been moved to the main about page of the site !!!
+
 A list of scholarly activities (events, posters, presentations, articles, etc) by project team members that are related to the Programming Historian. Please update accordingly.
 
 * Adam Crymble, 'Intro to Data Mining', {Event}, Institute of Historical Research, London (2 February 2016).
