@@ -21,6 +21,7 @@ AWAITING FIRST DRAFT
 * Susan Chabot, Text Editors (Ian Milligan ed. Nov 2015 initial discussions)
 * Ryan Omizo, Rhetorical Analysis with Python (Ian Milligan, Ryan reached out and has a draft already!)
 * Matthew Lincoln, Tutorial on jq (Ian Milligan, ed. Will submit in a few months, probably July?)
+* Samantha Abrams, [Setting up and running a digital preservation lab, formal title TBD] (Amanda Visconti, ed.; working from existing documentation and blog posts)
 
 FIRST DRAFT SUBMITTED
 --
