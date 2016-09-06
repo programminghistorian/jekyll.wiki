@@ -69,3 +69,15 @@ ___2012___
 ___2011___
 
 * Deena Engel '[Computing in the Humanities and the Arts](http://cs.nyu.edu/courses/spring11/V22.0380-001/HC_ResLiterature_sp11.htm)', NYU, USA (Spring 2011).
+
+__Other Teaching__
+___[Jekyll lesson](http://programminghistorian.org/lessons/building-static-sites-with-jekyll-github-pages)___
+* [DH at Guelph Minimal Computing class](https://twitter.com/antimony27/status/730808295410311169) (Spring 2016).
+* Scott Weingart graduate teaching (Spring 2016)
+
+__Stuff Created__
+___Academic Jekyll-generated websites created___
+* [Stewart Varner](https://twitter.com/StewartVarner/status/722520696606298112)
+* [Eric Loy](https://twitter.com/eric_loy/status/758039397539409921)
+* [Jamie Howe](https://twitter.com/Gaymerbrarian/status/721490542366994432)
+* [Will Hanley](https://twitter.com/HanleyWill/status/725880236315934720) for [prosop.org](http://prosop.org)?
