@@ -72,11 +72,12 @@ ___2011___
 
 __Other Teaching__
 
-___[Jekyll lesson](http://programminghistorian.org/lessons/building-static-sites-with-jekyll-github-pages)___
+___Using [the intro Jekyll lesson](http://programminghistorian.org/lessons/building-static-sites-with-jekyll-github-pages)___
 * [DH at Guelph Minimal Computing class](https://twitter.com/antimony27/status/730808295410311169) (Spring 2016).
 * Scott Weingart graduate teaching (Spring 2016)
 
 __Stuff Created__
+
 ___Academic Jekyll-generated websites created___
 * [Stewart Varner](https://twitter.com/StewartVarner/status/722520696606298112)
 * [Eric Loy](https://twitter.com/eric_loy/status/758039397539409921)
