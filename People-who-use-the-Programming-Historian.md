@@ -71,6 +71,7 @@ ___2011___
 * Deena Engel '[Computing in the Humanities and the Arts](http://cs.nyu.edu/courses/spring11/V22.0380-001/HC_ResLiterature_sp11.htm)', NYU, USA (Spring 2011).
 
 __Other Teaching__
+
 ___[Jekyll lesson](http://programminghistorian.org/lessons/building-static-sites-with-jekyll-github-pages)___
 * [DH at Guelph Minimal Computing class](https://twitter.com/antimony27/status/730808295410311169) (Spring 2016).
 * Scott Weingart graduate teaching (Spring 2016)
