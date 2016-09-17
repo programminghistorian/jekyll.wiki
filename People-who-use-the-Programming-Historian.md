@@ -29,6 +29,7 @@ __Mentions__
 __University Syllabi__
 
 ___2016___
+* Simon Dixon, University of Leicester
 * Aur&eacute;lien Berra, 'Classiques et numériquesLes humanités numériques dans un master d’antiquisants', Université Paris Ouest (http://classnum.hypotheses.org/)
 * Shawn Graham, '[Digital History Methods as Public History Performance](http://grad.craftingdigitalhistory.ca/weekly.html)', Carleton University, Canada (Spring 2016).
 * Adam Crymble, 'Intro to Digital History', University of Hertfordshire, UK (Spring 2016).
