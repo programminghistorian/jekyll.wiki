@@ -19,10 +19,10 @@ ALLISON, JERI
 FRED
 
 ### intermediate to advanced lessons
-IAN
+IAN, MATT
 
 ### network analysis
-IAN, JERI
+IAN, JERI, MATT
 
 ### text analysis and data mining
 IAN, ALLISON, JERI
@@ -43,7 +43,7 @@ EVAN
 ADAM, AMANDA
 
 ### Github
-CALEB
+CALEB, MATT
 
 ### lesson pipeline monitoring
 IAN
