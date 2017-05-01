@@ -7,13 +7,13 @@
 JERI
 
 ### core skills
-MIRIAM, ADAM
+ADAM
 
 ### data management and manipulation
-MIRIAM, ADAM, FRED
+ADAM, FRED
 
 ### data visualization
-ALLISON, MIRIAM, JERI
+ALLISON, JERI
 
 ### GIS
 FRED
@@ -40,7 +40,7 @@ possible other categories: APIs, webscraping, tools(too broad?)
 EVAN
 
 ### community engagement
-MIRIAM, ADAM
+ADAM, AMANDA
 
 ### Github
 CALEB
@@ -58,4 +58,4 @@ CALEB, FRED
 ADAM, FRED
 
 ### web design
-ALLISON, FRED
+ALLISON, FRED, AMANDA
