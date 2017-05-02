@@ -22,7 +22,7 @@ FRED
 IAN, MATT
 
 ### network analysis
-IAN, JERI, MATT
+IAN, MATT
 
 ### text analysis and data mining
 IAN, ALLISON, JERI
@@ -46,7 +46,7 @@ ADAM, AMANDA
 CALEB, MATT
 
 ### lesson pipeline monitoring
-IAN
+IAN, JERI
 
 ### ombudspeople
 IAN, AMANDA
