@@ -1,3 +1,5 @@
+# PARTIALLY DEPRECATED
+
 !!! Some of this has been moved to the main about page on the main site !!!
 
 This is not a comprehensive bibliography. It is intended to be illustrative of some of the ways people are using or mentioning the Programming Historian.
