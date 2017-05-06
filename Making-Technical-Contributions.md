@@ -54,9 +54,18 @@ When submitting your pull request, be sure to remove the `baseurl` line from `_c
 
 ### Filenames with special characters
 
-Some files in this repository have non-ASCII characters such as `ñ`. If you are working in some earlier versions of OS X, 
+Some files in this repository have non-ASCII characters such as `ñ`. Some earlier versions of Git and OS X get confused by these Unicode characters, and will register that a file has changed when, in fact, none has. These errors can be addressed by running the following command:
+
+```sh
+git config --global core.precomposeunicode true
+```
+
+When in doubt, do not `git add` files with special characters unless you are certain that you have created or modified them.
 
 ### Check your PR status
 
-We use Travis CI and htmlproofer to check that the site builds properly, and that none of the internal or external links on the site are broken. When you make a pull request (and, as a collaborator, if you push any commit), Travis will automatically try to build the site and check for problems. This usually takes a minute or two after you push your work online, and the results will appear as a green check mark, or a red X.
-If your build has an error, you can click on the status to go to the build logs. If you scroll to the bottom, you'll see an error report. If you can see how to fix it, then do! Otherwise, one of the PH editors will help resolve the problem. All errors must be fixed before any changes can be merged in to the site.
+We use [Travis CI](https://travis-ci.org/) and [htmlproofer](https://github.com/gjtorikian/html-proofer) to check that the site builds properly, and that none of the internal or external links on the site are broken. When you make a pull request (and, as a collaborator, if you push any commit), Travis will automatically try to build the site and check for problems. This usually takes a minute or two after you push your work online, and the results will appear as a green check mark, or a red X.
+
+If your build has an error, you can click on the "Details" button to view the build logs. If you scroll to the bottom, you'll see an error report that may list URLs that led to unresponsive pages. If you can see how to fix it, then do! Otherwise, one of the PH editors will help resolve the problem. All build and broken-link errors must be fixed before any changes can be merged in to the site.
+
+
