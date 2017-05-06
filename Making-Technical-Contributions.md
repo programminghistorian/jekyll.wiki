@@ -66,7 +66,7 @@ When in doubt, do not `git add` files with special characters unless you are cer
 
 We use [Travis CI](https://travis-ci.org/) and [htmlproofer](https://github.com/gjtorikian/html-proofer) to check that the site builds properly, and that none of the internal or external links on the site are broken. When you make a pull request (and, as a collaborator, if you push any commit), Travis will automatically try to build the site and check for problems. This usually takes a minute or two after you push your work online, and the results will appear as a green check mark, or a red X.
 
-![travis build results screenshot](/images/travis_build_error.png)
+![travis build results screenshot](images/travis_build_error.png)
 
 If your build has an error, you can click on the "Details" button to view the build logs. If you scroll to the bottom, you'll see an error report that may list URLs that led to unresponsive pages. If you can see how to fix it, then do! Otherwise, one of the PH editors will help resolve the problem. All build and broken-link errors must be fixed before any changes can be merged in to the site.
 
