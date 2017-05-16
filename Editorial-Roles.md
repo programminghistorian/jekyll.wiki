@@ -40,7 +40,7 @@ possible other categories: APIs, webscraping, tools(too broad?)
 EVAN
 
 ### community engagement
-ADAM, AMANDA
+ADAM
 
 ### Github
 CALEB, MATT
@@ -49,7 +49,7 @@ CALEB, MATT
 IAN, JERI
 
 ### ombudspeople
-IAN, AMANDA
+IAN (on sabbatical?), AMANDA
 
 ### site documentation
 CALEB, FRED
@@ -58,4 +58,4 @@ CALEB, FRED
 ADAM, FRED
 
 ### web design
-ALLISON, FRED, AMANDA
+ALLISON, FRED
