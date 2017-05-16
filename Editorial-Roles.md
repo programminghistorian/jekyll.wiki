@@ -40,7 +40,7 @@ possible other categories: APIs, webscraping, tools(too broad?)
 EVAN
 
 ### community engagement
-ADAM
+ADAM, AMANDA
 
 ### Github
 CALEB, MATT
