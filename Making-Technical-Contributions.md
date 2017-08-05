@@ -1,3 +1,7 @@
+**Preface FOR CURRENT EDITORS**: If you are already added as collaborators to this repository and are able to push commits directly, please feel free to commit minor changes (typo fixes etc.) directly to this repo. However, major additions involving moving or erasing files, editing core Jekyll files like `_layouts` or `_includes`, or making structural (as opposed to content) changes to any YAML files, should be done via PR, so that another member of the team can review them before merging.
+
+**Any substantial text changes to pages both in English and Spanish must be followed immediately by opening an issue describing the change and indicating the file for the Spanish editorial team.**
+
 # Developing this site locally
 
 If you intend to make a technical contribution to the underlying templates for this site, please make sure you follow the best practices outlined here.
@@ -14,8 +18,6 @@ If you have any questions about this guide, or about a potential technical contr
 ## 1. Forking the repository
 
 We welcome contributions from everyone via Pull Request. To start that process, fork the repository so you can begin coding in your own copy of it.
-
-**NOTE FOR CURRENT EDITORS**: If you are already added as collaborators to this repository and are able to push commits directly, please feel free to commit minor changes (typo fixes etc.) directly to this repo. However, major additions involving moving or erasing files, editing Jekyll `_layouts` or `_includes`, or making structural changes to any YAML files, should be done via PR, so that another member of the team can review them before merging.
 
 ## 2. Setting up a GitHub pages development environment
 
