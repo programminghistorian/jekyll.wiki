@@ -60,24 +60,6 @@ You don't need to memorize this pattern, however. If you open a new pull request
 
 ## Best practices
 
-### Modifying `baseurl` in `_config.yml`
-
-If you only need to preview your modifications on your own local machine, then you do _not_ need to make any edits to `_config.yml`
-
-However, you may want to push changes on to your online fork of the repository in order to create a live preview of your site shareable with others.
-If so, you will need to temporarily add a `baseurl` value to `_config.yml` that matches the name of your forked repository. By default, your fork will be named `jekyll`. (If you changed that fork name in your own repo settings, you will need to put that name in `baseurl` instead.) Add the following line:
-
-``` yaml
-...
-url: http://programminghistorian.org
-basurl: jekyll
-...
-```
-
-This will allow image links and redirect links to correctly point to your own published fork at http://_username_.github.io/jekyll
-
-When submitting your pull request, be sure to remove the `baseurl` line from `_config.yml`
-
 ### Filenames with special characters
 
 Some files in this repository have non-ASCII characters such as `ñ`. Some earlier versions of Git and OS X get confused by these Unicode characters, and will register that a file has changed when, in fact, none has. These errors can be addressed by running the following command:
