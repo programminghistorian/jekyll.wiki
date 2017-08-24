@@ -1,4 +1,3 @@
 - [[Making Technical Contributions]]
-- [[Previewing site changes on Netlify]]
 - [[Website Usability Testing]]
 - [[Editorial Roles]]
