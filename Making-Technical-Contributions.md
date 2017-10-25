@@ -1,6 +1,82 @@
-**Preface FOR CURRENT EDITORS**: If you are already added as collaborators to this repository and are able to push commits directly, please feel free to commit minor changes (typo fixes etc.) directly to this repo. However, major additions involving moving or erasing files, editing core Jekyll files like `_layouts` or `_includes`, or making structural (as opposed to content) changes to any YAML files, should be done via PR, so that another member of the team can review them before merging.
+**Preface FOR CURRENT EDITORS**: All changes to the site, from editing core Jekyll files like `_layouts` or `_includes` and making structural edits, to minor typo fixes, need to be done via a Pull Request (PR). This guide walks users through the process. This is essential to both reduce errors, but also to make sure the Spanish editorial team is aware of any needed changes. 
 
-**Any substantial text changes to pages both in English and Spanish must be followed immediately by opening an issue describing the change and indicating the file for the Spanish editorial team.**
+This Wiki has two main components. The first walks users through the process of fixing site content with the GitHub GUI interface. The second walks users through making more in-depth technical contributions.
+
+# Fixing Content on the Site
+
+In this section, I will walk through a minor change. 
+
+## The Issue
+
+A user opens up an issue, noting a bit of confusion about part of our [Project Scholarship](https://programminghistorian.org/research) page. 
+
+![fig1](https://user-images.githubusercontent.com/3834704/32020691-0acd90be-b99f-11e7-91ea-b7d2d8121ba5.png)
+
+I visit the [issue](https://github.com/programminghistorian/jekyll/issues/637) and the process begins. I'm the editor who is going to fix this! First, I assign myself to the ticket. I do so by clicking on the "gear" icon next to Assignees, and clicking my own name. This is important because as I work on this, I don't want anybody else to do so - otherwise we'll duplicate work, and possibly have to fix conflicts between our edits!
+
+## The Branch
+
+Now that there is an issue that you are working on, I need to open up a new branch. On the [main repository page for the Programming Historian](https://github.com/programminghistorian/jekyll), I open up a new branch. I do so by using the drop-down menu from the current branch and typing in a new name.
+
+An ideal name is the name of the issue. In my case, the issue was #637, so the branch should be called Issue-637.
+
+![fig2](https://user-images.githubusercontent.com/3834704/32020692-0adae1b0-b99f-11e7-8807-5e090318fb72.png)
+
+You will now notice that the drop-down menu reads "Issue-637," not gh-pages. It now currently says that "This branch is even with gh-pages." That's because I haven't made any changes yet.
+
+## The Change
+
+Let's make the change. In this case, I open up the markdown file: `research.md` at <https://github.com/programminghistorian/jekyll/blob/Issue-637/research.md>. Notice that on the page, I am still on the Issue-637 branch.
+
+![fig3](https://user-images.githubusercontent.com/3834704/32020693-0ae7ebe4-b99f-11e7-8592-7b11132b844b.png)
+
+Now I click the "edit" button to make my edits. In this case, I am adding in the coordinates for our managing editor's e-mail address. 
+
+I then scroll down, and I can put information on the changes. Note that my title refers to the Issue #, and my extended description provides further detail.
+
+![fig4](https://user-images.githubusercontent.com/3834704/32020695-0affbd82-b99f-11e7-861c-4558f7821774.png)
+
+Make sure that the "Commit directly to the Issue-637 branch" radio icon is selected.
+
+## The Pull Request
+
+Now I go back to the [main repository page](https://github.com/programminghistorian/jekyll). You can see that Issue-637 was recently pushed, and is now "1 commit ahead of gh-pages." Our next step is to open up a pull request, so we can incorporate these changes into the main repository.
+
+Click on "Pull Request" as seen in the image below.
+
+![fig5](https://user-images.githubusercontent.com/3834704/32020696-0b415ada-b99f-11e7-9746-7487cc43ef14.png)
+
+I then fill out the template. For title, I decide to put: "Updating contact information on research page, closes #637." This both describes the pull request, and will close the issue when it is merged.
+
+In the text, I describe what the change does. I then add a "reviewer" as a Spanish-language editor, so that they are notified and update their version accordingly.
+
+![fig6](https://user-images.githubusercontent.com/3834704/32020698-0b56055c-b99f-11e7-95c1-46d60e515547.png)
+
+I now click "Create pull request."
+
+## Merging
+
+We now have a pull request! The next steps will be standardized:
+
+* Checks will complete. Travis-CI will build the site, to check for broken links or any other errors that might have happened. 
+* Reviews will be carried out. A Spanish-language editor will make note of this and begin to stage their own change.
+* Other team members might weigh in and ask for further changes.
+
+Let's imagine a change request comes in:
+
+>Change requested: let's mention Jessica's name in the text, rather than just a nebulous "managing editor."
+
+I agree, so I decide to go back and edit the branch. I go back to the [main repository page](https://github.com/programminghistorian/jekyll), and now have to re-select the branch. I repeat the steps as above: select the branch, find the file, edit the file, and then commit the change on branch Issue-637 again.
+
+![fig7](https://user-images.githubusercontent.com/3834704/32020700-0b7a7ec8-b99f-11e7-8596-a9bc8fba9f02.png)
+
+When I go back to the pull request, it has been automatically updated!
+
+![fig8](https://user-images.githubusercontent.com/3834704/32020778-4653095c-b99f-11e7-92bc-acdf9f387f55.png)
+
+We are now ready for the merge. Our cardinal rule is **NEVER MERGE YOUR OWN PULL REQUEST**. Once the Spanish team has noted the change and checks has passed, another editor can hit the big green button.
+
+Your change will now be live.
 
 # Developing this site locally
 
