@@ -1,0 +1,30 @@
+While the content of _The Programming Historian_ is tracked and hosted on GitHub, we do use several non-GiHub services to aid our editorial and publishing process.
+
+## Travis CI
+- purpose: Dead link and YAML checking
+- maintained by: @mdlincoln
+- notes for transfer: No password needed. New admin would need to authorize Travis CI to access their GitHub account.
+
+## Netlify
+- purpose: live web previews of pull requests
+- maintained by: @mdlincoln
+- notes for transfer: No password needed. New admin would need to authorize Travis CI to access their GitHub account, and current maintainer would add new maintainer as an admit for the Netlify app.
+
+## Twitter bot
+- purpose: Pre-compose tweets
+- maintained by: @walshbr (with @mdlincoln and @jerielizabeth as collaborators on Heroku account(
+- notes for transfer: App is hosted at Heroku, uses Twitter credentials as well as Google Sheets keychain that exists only on @walshbr machine. New admin would need to generate new custom keychain for Google Sheets, and ensure they have push privileges to Heroku.
+
+## Google Analytics
+- purpose: Monitor site traffic
+- maintained by: @acrymble
+- notes for transfer: New admin would need to be granted ownership of the account by @acrymble / owner of the niche.uwo.ca GA account, of which the Programming Historian project is one member.
+
+## Domain Name
+- purpose: Gives us the custom url `programminghistorian.org`
+- maintained by: webmaster@chnm.org
+
+## Cloudflare
+- purpose: Provides HTTPS
+- maintained by: @mdlincoln
+- notes for transfer: Current admin removes `programminghistorian.org` from their Cloudflare account, allowing a new admin to add it to _their_ Cloudflare account.
