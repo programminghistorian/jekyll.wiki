@@ -1,4 +1,4 @@
-While the content of _The Programming Historian_ is tracked and hosted on GitHub, we do use several non-GiHub services to aid our editorial and publishing process.
+While the content of _The Programming Historian_ is tracked and hosted on GitHub, we do use several non-GitHub services to aid our editorial and publishing process.
 
 ## Travis CI
 - purpose: Dead link and YAML checking
