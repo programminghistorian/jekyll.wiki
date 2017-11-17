@@ -30,6 +30,6 @@ While the content of _The Programming Historian_ is tracked and hosted on GitHub
 - notes for transfer: Current admin removes `programminghistorian.org` from their Cloudflare account, allowing a new admin to add it to _their_ Cloudflare account.
 
 ## Zenodo
-- purpose: deposit location
+- purpose: deposit location for project citation.
 - maintained by: @drjwbaker
 - notes: annual (each November). Use process at https://guides.github.com/activities/citable-code/ to create a deposit from https://github.com/programminghistorian/jekyll. Latest deposit at https://doi.org/10.5281/zenodo.1046738.
