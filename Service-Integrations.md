@@ -28,3 +28,8 @@ While the content of _The Programming Historian_ is tracked and hosted on GitHub
 - purpose: Provides HTTPS
 - maintained by: @mdlincoln
 - notes for transfer: Current admin removes `programminghistorian.org` from their Cloudflare account, allowing a new admin to add it to _their_ Cloudflare account.
+
+## Zenodo
+- purpose: deposit location
+- maintained by: @drjwbaker
+- notes: use process at https://guides.github.com/activities/citable-code/ to create a deposit from https://github.com/programminghistorian/jekyll. Latest deposit at https://doi.org/10.5281/zenodo.1046738.
