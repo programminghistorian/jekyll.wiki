@@ -59,8 +59,17 @@ I now click "Create pull request."
 We now have a pull request! The next steps will be standardized:
 
 * Checks will complete. Travis-CI will build the site, to check for broken links or any other errors that might have happened. 
+* A live preview of the website incorporating your pull request will be generated on Netlify.
 * Reviews will be carried out. A Spanish-language editor will make note of this and begin to stage their own change.
 * Other team members might weigh in and ask for further changes.
+
+To look at your changes online, scroll to the bottom of the pull request page and click the "Show all checks" link. In the list of checks, you should see one called **deploy/netlify**.
+
+![netlify check link](https://user-images.githubusercontent.com/4392604/36358190-c3d15de6-14be-11e8-9485-683d161e0e97.png)
+
+Clicking on this link will open up a temporary version of the _Programming Historian_ site hosted on <netlify.com> based on your pull request. Note that the URL will show the number of the pull request:
+
+![netlify url screenshot](https://user-images.githubusercontent.com/4392604/36358170-726cb126-14be-11e8-992f-45f3a55af27d.png)
 
 Let's imagine a change request comes in:
 
