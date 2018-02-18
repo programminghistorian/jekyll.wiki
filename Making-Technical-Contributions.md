@@ -71,6 +71,18 @@ Clicking on this link will open up a temporary version of the _Programming Histo
 
 ![netlify url screenshot](https://user-images.githubusercontent.com/4392604/36358170-726cb126-14be-11e8-992f-45f3a55af27d.png)
 
+### Adding a PR review
+
+If you're asked to review a PR, you can start the process by scrolling to the bottom of the pull request page and clicking the "Add your review" link. This will open up a page showing all of the changes in the pull request. Clicking the button "Review changes" will open a menu where you can add comments and choose the review type.
+
+![Pull request review page](https://user-images.githubusercontent.com/4392604/36358235-bc043466-14bf-11e8-9d98-8473da2e5f56.png)
+
+If the PR is complete without any additional changes, then select "Approve" and click "Submit Review". If the author needs to make changes, then instead you can select "Request Changes" and explain your choice.
+
+If you want to make changes to the PR yourself, then follow the instructions below on "Responding to a PR review". Don't forget to come back to the review and add your final approval once the PR is ready with your edits.
+
+### Responding to a PR review
+
 Let's imagine a change request comes in:
 
 >Change requested: let's mention Jessica's name in the text, rather than just a nebulous "managing editor."
