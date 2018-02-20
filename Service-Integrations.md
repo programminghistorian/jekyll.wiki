@@ -1,5 +1,10 @@
 While the content of _The Programming Historian_ is tracked and hosted on GitHub, we do use several non-GitHub services to aid our editorial and publishing process.
 
+## Directory of Open Access Journals (DOAJ)
+- purpose: to provide catalogue entries of lessons that can be added easily to library catalogues.
+- maintained by: @acrymble
+- notes for transfer: linked to @acrymble email: a.crymble@herts.ac.uk
+
 ## Travis CI
 - purpose: Dead link and YAML checking
 - maintained by: @mdlincoln
