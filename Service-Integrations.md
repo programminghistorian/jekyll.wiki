@@ -3,7 +3,7 @@ While the content of _The Programming Historian_ is tracked and hosted on GitHub
 ## Directory of Open Access Journals (DOAJ)
 - purpose: to provide catalogue entries of lessons that can be added easily to library catalogues.
 - maintained by: @drjwbaker
-- notes for transfer: login in at [https://doaj.org/publisher/](https://doaj.org/publisher/) (linked to James Baker's email: drjameswbaker@gmail.com), sort existing entries by date at [https://doaj.org/toc/2397-2068](https://doaj.org/toc/2397-2068), identify new lessons at [https://programminghistorian.org/lessons/?sortType=date&sortOrder=desc](https://programminghistorian.org/lessons/?sortType=date&sortOrder=desc), manually enter at [https://doaj.org/publisher/metadata](https://doaj.org/publisher/metadata). For abstract, use a logical combination of header abstract and introduction.
+- notes for transfer: March and September each year. Login in at [https://doaj.org/publisher/](https://doaj.org/publisher/) (linked to James Baker's email: drjameswbaker@gmail.com), sort existing entries by date at [https://doaj.org/toc/2397-2068](https://doaj.org/toc/2397-2068), identify new lessons at [https://programminghistorian.org/lessons/?sortType=date&sortOrder=desc](https://programminghistorian.org/lessons/?sortType=date&sortOrder=desc), manually enter at [https://doaj.org/publisher/metadata](https://doaj.org/publisher/metadata). For abstract, use a logical combination of header abstract and introduction.
 
 ## Travis CI
 - purpose: Dead link and YAML checking
