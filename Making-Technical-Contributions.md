@@ -38,9 +38,23 @@ I then scroll down, and I can put information on the changes. Note that my title
 
 Make sure that the "Commit directly to the Issue-637 branch" radio icon is selected.
 
+## The Additional Change
+
+Imagine that we've committed our changes to the Issue-637 branch, we go away from our system, but then suddenly realize later on that we need to add to the Pull Request. Alternatively, during the next stage, changes might be requested.
+
+The first thing we need to do is to go back to the repository on GitHub.com and make sure we are still on issue-637.
+
+In the case below, we see that we are back on gh-pages. We need to manually select Issue-637 again from the drop down menu.
+
+![](https://user-images.githubusercontent.com/3834704/37658541-28cdece2-2c24-11e8-899b-24e9ad8f2db5.png)
+
+I can tell that it is working, because after selecting that I now see "This branch is 1 commit ahead of gh-pages." Now I can go and make my additional change, making sure to also continue pushing it to the Issue-637 branch.
+
+![](https://user-images.githubusercontent.com/3834704/37658618-5a9abb60-2c24-11e8-90f7-2d0532966a65.png)
+
 ## The Pull Request
 
-Now I go back to the [main repository page](https://github.com/programminghistorian/jekyll). You can see that Issue-637 was recently pushed, and is now "1 commit ahead of gh-pages." Our next step is to open up a pull request, so we can incorporate these changes into the main repository.
+Now I go back to the [main repository page](https://github.com/programminghistorian/jekyll). You can see that Issue-637 was recently pushed, and is now "1 commit ahead of gh-pages." Or more if we've done more than one change. Our next step is to open up a pull request, so we can incorporate these changes into the main repository.
 
 Click on "Pull Request" as seen in the image below.
 
