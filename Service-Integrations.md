@@ -15,6 +15,12 @@ While the content of _The Programming Historian_ is tracked and hosted on GitHub
 - maintained by: @mdlincoln
 - notes for transfer: No password needed. New admin would need to authorize Travis CI to access their GitHub account, and current maintainer would add new maintainer as an admit for the Netlify app.
 
+## Twitter
+
+- purpose: to tweet about news and content
+- maintained by @acrymble, @walshbr, @mdlincoln (administrators)
+- The account is linked to the following email: jeri.elizabeth+proghist@gmail.com. This address is not monitored or accessible.
+
 ## Twitter bot
 - purpose: Pre-compose tweets
 - maintained by: @walshbr (with @mdlincoln and @jerielizabeth as collaborators on Heroku account(
