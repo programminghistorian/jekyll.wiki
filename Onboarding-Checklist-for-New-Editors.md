@@ -32,7 +32,7 @@ We rely heavily on Github for communicating and conducting our editorial process
 
 - [ ] contribute to one open ticket on our github repository (mandatory)
 - [ ] create and assign to yourself a new ticket on the github repository to ensure you know how to do this. Add a relevant label. (mandatory)
-- [ ] make a technical contribution on your own. This will normally be adding your bio to the /data/ph_authors.yml file, and uploading a square black and white avagar (.png) of yourself to /avatars). You will then submit a pull request for approval so that this bio information can be added to the Project Team page (mandatory)
+- [ ] make a technical contribution on your own. This will normally be adding your bio to the /data/ph_authors.yml file, and uploading a square black and white avatar (.png) of yourself to /avatars). You will then submit a pull request for approval so that this bio information can be added to the Project Team page (mandatory)
 - [ ] Read all sections of the /contribute pages of the website, including author, reviewer, and editor guidelines
 - [ ] Bookmark the /jekyll and /submissions github sites so you can find them easily
 - [ ] Read the 'Making Technical Contributions' wiki page: https://github.com/programminghistorian/jekyll/wiki/Making-Technical-Contributions
