@@ -24,7 +24,7 @@ While the content of _The Programming Historian_ is tracked and hosted on GitHub
 ## Twitter bot
 - purpose: Pre-compose tweets
 - maintained by: @walshbr (with @mdlincoln and @jerielizabeth as collaborators on Heroku account)
-- notes for transfer: App is hosted at Heroku, which requires a Heroku account (currently Brandon's). The app uses Twitter credentials as well as a Google Sheets keychain that exists only on @walshbr machine. New admin would need to generate new custom keychain for Google Sheets, and ensure they have push privileges to Heroku.
+- notes for transfer: App is hosted at Heroku, which requires a Heroku account (currently Brandon's). The app uses Twitter credentials (the ProgHist Twitter account) as well as a Google Sheets keychain that exists only on @walshbr machine. New admin would need to generate new custom keychain for Google Sheets, and ensure they have push privileges to Heroku.
 
 ## Google Analytics
 - purpose: Monitor site traffic
