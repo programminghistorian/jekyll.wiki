@@ -4,7 +4,7 @@ This wiki contains instructions about best practices for developing the backend 
 
 # Technical Guidance
 
-* [Making Technical Contributions] to the website. This includes adding new pages, files, or otherwise adapting site content.
+* [[Making Technical Contributions]] to the website. This includes adding new pages, files, or otherwise adapting site content.
 * [Creating Blog Posts]
 
 
