@@ -1,8 +1,8 @@
-Welcome to the Programming Historian wiki!
+# Welcome to the Programming Historian wiki!
 
 This wiki contains instructions about best practices for developing the backend of _The Programming Historian_, as well as pages concerning policies agreed by the Editorial Board, and generally of use only to the project team. These documents are currently only available in English.
 
-# Technical Guidance
+## Technical Guidance
 
 * [[Making Technical Contributions]] to the website. This includes adding new pages, files, or otherwise adapting site content.
 * [[Creating Blog Posts]]
@@ -10,7 +10,7 @@ This wiki contains instructions about best practices for developing the backend 
 
 * [[Service Integrations]] - a list of external services used in the running of the project, as well as details about those services and who administers them on behalf of the team.
 
-# Social Guidance
+## Social Guidance
 
 * [[Onboarding-Checklist-for-New-Editors]] - if you are new to the project, please read this checklist and perform the tasks.
 * [[Additional Language Sub Teams Policy]] - information for anyone seeking to put together a new team focused on another language.
