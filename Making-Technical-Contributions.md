@@ -109,7 +109,7 @@ When I go back to the pull request, it has been automatically updated!
 
 ![fig8](https://user-images.githubusercontent.com/3834704/32020778-4653095c-b99f-11e7-92bc-acdf9f387f55.png)
 
-We are now ready for the merge. Our cardinal rule is **NEVER MERGE YOUR OWN PULL REQUEST**. Once the Spanish team has noted the change and checks has passed, another editor can hit the big green button. Once it is merged, the Pull Request will have an option to delete your branch. It is generally worth doing this.
+We are now ready for the merge. Our cardinal rule is **NEVER MERGE YOUR OWN PULL REQUEST**. Once the Spanish team has noted the change and checks has passed, another editor can hit the big green button. Once it is merged, the Pull Request will have an option to delete your branch. Please do so.
 
 Your change will now be live.
 
