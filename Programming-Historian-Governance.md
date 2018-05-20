@@ -17,6 +17,7 @@ The [Apache Community guidelines][apache] explain the goals behind this approach
 >
 >Lazy consensus means we can avoid waiting for a community based decision before proceeding. However, it does require everyone who cares for the health of the project to watch what is happening, as it is happening. Objecting too far down the road will cause upset, but objecting (or asking for clarification of intent) early is likely to be greeted with relief that someone is watching and cares.
 
+Although we seek to streamline discussion with this method, we recognize the importance of consensus building on foundational policy decisions.
 Because our project team is global, and volunteers their extra time to support _The Programming Historian_, we are mindful that enough time be allotted for all members to be able to read proposals and register their opinions if they choose.
 **If there is some actionable item that will have a significant impact on editorial processes, such as adding new text to the editorial guidelines for example, then a formal deadline for feedback will be announced on all venues, and the issue tag `policy` will be added to the ticket.**
 It is preferable that this deadline should be set to fall after the next editorial call, so that all team members have an opportunity to register their opinions in the venue of their choosing.
