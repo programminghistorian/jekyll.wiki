@@ -7,3 +7,4 @@ Social Guidance
 - [[Onboarding-Checklist-for-New-Editors]]
 - [[Checklist-for-Sabbaticals]]
 - [[Additional Language Sub Teams Policy]]
+- [[Things we pay for (and need budget for)]]
