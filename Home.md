@@ -15,6 +15,7 @@ This wiki contains instructions about best practices for developing the backend 
 * [[Onboarding-Checklist-for-New-Editors]] - if you are new to the project, please read this checklist and perform the tasks.
 * [[Additional Language Sub Teams Policy]] - information for anyone seeking to put together a new team focused on another language.
 * [[Checklist-for-Sabbaticals]] - for members of the editorial board considering a sabbatical from the project.
+* [[Things we pay for (and need budget for)]] - information on things we pay for at present (to consider when bidding for project funds that will link to the Programming Historian) and how we do so, e.g. mechanisms for purchasing promotional stickers.
 
 # Up for Deprecation
 pages that no longer serve an active purpose and that are being discussed for deletion
