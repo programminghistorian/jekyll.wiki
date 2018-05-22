@@ -2,6 +2,7 @@ While the content of _The Programming Historian_ is tracked and hosted on GitHub
 
 
 ## Gmail
+- programminghistorian@gmail.com (please do not email this box as it is not monintored)
 - purpose: to provide a shared email box that these service integrations can be linked to.
 - maintained by @acrymble and linked to his phone number. Recovery email address is adam.crymble@gmail.com
 
