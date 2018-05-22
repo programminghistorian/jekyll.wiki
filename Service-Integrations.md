@@ -19,6 +19,7 @@ While the content of _The Programming Historian_ is tracked and hosted on GitHub
 
 - purpose: to tweet about news and content
 - maintained by @acrymble, @walshbr, @mdlincoln (administrators)
+- All members of the editorial board should have tweeting access. contact @acrymble if you don't.
 - The account is linked to the following email: jeri.elizabeth+proghist@gmail.com. This address is not monitored or accessible.
 
 ## Twitter bot
