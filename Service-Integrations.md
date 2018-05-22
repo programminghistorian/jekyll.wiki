@@ -1,5 +1,11 @@
 While the content of _The Programming Historian_ is tracked and hosted on GitHub, we do use several non-GitHub services to aid our editorial and publishing process.
 
+
+## Gmail
+- purpose: to provide a shared email box that these service integrations can be linked to.
+- maintained by @acrymble and linked to his phone number. Recovery email address is adam.crymble@gmail.com
+
+
 ## Directory of Open Access Journals (DOAJ)
 - purpose: to provide catalogue entries of lessons that can be added easily to library catalogues.
 - maintained by: @drjwbaker
