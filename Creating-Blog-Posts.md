@@ -19,7 +19,8 @@ The metadata front matter for a post should look like this:
 ```yaml
 ---
 title: New Navigation
-author: Miriam Posner
+authors:
+- Name of the author
 layout: post
 categories: posts
 ---
