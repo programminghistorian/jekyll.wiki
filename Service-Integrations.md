@@ -36,8 +36,8 @@ While the content of _The Programming Historian_ is tracked and hosted on GitHub
 
 ## Google Analytics
 - purpose: Monitor site traffic
-- maintained by: @acrymble
-- notes for transfer: New admin would need to be granted ownership of the account by @acrymble / owner of the niche.uwo.ca GA account, of which the Programming Historian project is one member.
+- maintained by: @acrymble, also linked to programminghistorian@gmail.com account
+- notes for transfer: New administrative access and user management accessible via the above email account.
 
 ## Domain Name
 - purpose: Gives us the custom url `programminghistorian.org`
