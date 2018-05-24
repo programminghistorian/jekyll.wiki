@@ -27,6 +27,6 @@ pages that no longer serve an active purpose and that are being discussed for de
 * [[New Lesson Workflow for Authors]]
 * [[New Lesson Workflow for Editors]]
 * [[Scholarly Activities]]
-* [[People who use the Programming Historian]] - to be moved to a blog post or /research page
+* [[People who use the Programming Historian]] - this has been moved to a blog post
 
 For more on wikis see the GitHub Guide on [Mastering Wikis](https://guides.github.com/features/wikis/).
