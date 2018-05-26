@@ -20,13 +20,8 @@ This wiki contains instructions about best practices for developing the backend 
 # Up for Deprecation
 pages that no longer serve an active purpose and that are being discussed for deletion
 
-* [[Website Usability Testing]]
 * [[Lesson Images]]
 * [[Markdown Style Guide]]
 * [[Editing Lessons on GitHub]] - we can't do this any longer
-* [[New Lesson Workflow for Authors]]
-* [[New Lesson Workflow for Editors]]
-* [[Scholarly Activities]]
-* [[People who use the Programming Historian]] - this has been moved to a blog post
 
 For more on wikis see the GitHub Guide on [Mastering Wikis](https://guides.github.com/features/wikis/).
