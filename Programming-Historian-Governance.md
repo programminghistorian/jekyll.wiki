@@ -19,7 +19,7 @@ Although we seek to streamline discussion with this method, we recognize the imp
 Because our project team is global, and volunteers their extra time to support _The Programming Historian_, we are mindful that enough time be allotted for all members to be able to read proposals and register their opinions if they choose.
 **If there is some actionable item that will have a significant impact on editorial processes, such as adding new text to the editorial guidelines for example, then a formal deadline for feedback will be announced on all venues, and the issue tag `policy` will be added to the ticket.**
 It is preferable that this deadline should be set to fall after the next editorial call, so that all team members have an opportunity to register their opinions in the venue of their choosing.
-If no members voice objections to the proposal before the deadline, then we'll proceed with work on the issue.
+If no members voice objections to the proposal before the deadline, then we'll proceed with work on the issue (at the point, we remove the `policy` tag from the issue).
 If it is clear that continued discussion is warranted, however, then we will hold off on implementation until we can achieve consensus.
 
 ## Venues for discussion
