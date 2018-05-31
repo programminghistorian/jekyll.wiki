@@ -1,5 +1,3 @@
-**_THIS IS A DRAFT DOCUMENT PENDING REVIEW BY THE PROGRAMMING HISTORIAN BOARD_**
-
 ## Lazy Consensus
 
 The editorial board of _The Programming Historian_ strives to arrive at decisions via a gradual, [lazy consensus-like][apache] model.
