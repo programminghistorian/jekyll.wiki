@@ -16,6 +16,7 @@ This wiki contains instructions about best practices for developing the backend 
 * [[Additional Language Sub Teams Policy]] - information for anyone seeking to put together a new team focused on another language.
 * [[Checklist-for-Sabbaticals]] - for members of the editorial board considering a sabbatical from the project.
 * [[Things we pay for (and need budget for)]] - information on things we pay for at present (to consider when bidding for project funds that will link to the Programming Historian) and how we do so, e.g. mechanisms for purchasing promotional stickers.
+* [[Brand Guidelines]] - information on logos, fonts, titles, etc.
 
 # Up for Deprecation
 pages that no longer serve an active purpose and that are being discussed for deletion
