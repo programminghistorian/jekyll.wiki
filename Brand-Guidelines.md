@@ -6,7 +6,7 @@ The title of the project is "Programming Historian". It was formerly known as "T
 
 The title of the Spanish project is "Programming Historian en espanol".
 
-The title of the French project is currently being discussed.
+The title of the French project is "Programming Historian en francais".
 
 ## Logos
 
