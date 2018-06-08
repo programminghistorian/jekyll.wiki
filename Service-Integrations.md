@@ -16,7 +16,11 @@ While the content of _The Programming Historian_ is tracked and hosted on GitHub
 ## Directory of Open Access Journals (DOAJ)
 - purpose: to provide catalogue entries of lessons that can be added easily to library catalogues.
 - maintained by: @drjwbaker
-- notes for transfer: March and September each year. Login in at [https://doaj.org/publisher/](https://doaj.org/publisher/) (linked to programminghistorian@gmail.com), sort existing entries by date at [https://doaj.org/toc/2397-2068](https://doaj.org/toc/2397-2068), identify new lessons at [https://programminghistorian.org/lessons/?sortType=date&sortOrder=desc](https://programminghistorian.org/lessons/?sortType=date&sortOrder=desc), manually enter at [https://doaj.org/publisher/metadata](https://doaj.org/publisher/metadata). For abstract, use a logical combination of header abstract and introduction.
+- notes for transfer
+1. March and September each year.
+2. Login in at [https://doaj.org/publisher/](https://doaj.org/publisher/) (linked to programminghistorian@gmail.com)
+3. Sort existing entries by date at DOAJ (e.g. [https://doaj.org/toc/2397-2068](https://doaj.org/toc/2397-2068)) and identify new lessons: for EN [https://programminghistorian.org/en/lessons/?sortType=date&sortOrder=desc](https://programminghistorian.org/en/lessons/?sortType=date&sortOrder=desc), for ES [https://programminghistorian.org/es/lecciones/?sortType=date&sortOrder=desc](https://programminghistorian.org/es/lecciones/?sortType=date&sortOrder=desc)
+4. Manually enter at [https://doaj.org/publisher/metadata](https://doaj.org/publisher/metadata). For abstract, use a logical combination of header abstract and introduction.
 
 ## Travis CI
 - purpose: Dead link and YAML checking
