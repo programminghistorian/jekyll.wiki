@@ -63,3 +63,8 @@ While the content of _The Programming Historian_ is tracked and hosted on GitHub
 - purpose: deposit location for project citation.
 - maintained by: @drjwbaker
 - notes: annual (each November). Use process at https://guides.github.com/activities/citable-code/ to create a deposit from https://github.com/programminghistorian/jekyll. Latest deposit at https://doi.org/10.5281/zenodo.1046738.
+
+## Patreon
+- purpose: accepting donations
+- maintained by: @drjwbaker, linked to programminghistorian@gmail.com account
+- notes: password same as DOAJ (@acrymble knows this as well). Not yet linked to any bank account. 
