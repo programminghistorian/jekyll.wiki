@@ -10,7 +10,7 @@ The title of the French project is "Programming Historian en français".
 
 ## Logos
 
-Logos are available for download in the https://github.com/programminghistorian/jekyll/tree/gh-pages/_promo folder. These are the agreed logos for stickers.
+Logos are available for download in the https://github.com/programminghistorian/jekyll/tree/gh-pages/images/logos folder. These are the agreed logos for stickers.
 
 ## Fonts
 
