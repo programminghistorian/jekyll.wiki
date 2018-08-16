@@ -6,6 +6,7 @@ Technical Guidance
 Social Guidance
 - [[Neutral-Political-Policy]]
 - [[Onboarding-Checklist-for-New-Editors]]
+- [[Managing-Editor-Handover]]
 - [[Checklist-for-Sabbaticals]]
 - [[Additional Language Sub Teams Policy]]
 - [[Things we pay for (and need budget for)]]
