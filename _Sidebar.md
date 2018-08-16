@@ -4,6 +4,7 @@ Technical Guidance
 - [[Service Integrations]]
 
 Social Guidance
+- [[Neutral-Political-Policy]]
 - [[Onboarding-Checklist-for-New-Editors]]
 - [[Checklist-for-Sabbaticals]]
 - [[Additional Language Sub Teams Policy]]
