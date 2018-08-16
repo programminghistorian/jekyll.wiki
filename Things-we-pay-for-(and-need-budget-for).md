@@ -4,4 +4,6 @@ Team members print promotional stickers to distribute these at event. We have [a
 
 - to reorder ES stickers from [Stickermule](https://www.stickermule.com) contact [James](https://github.com/drjwbaker/).
 
+# Travel 
+
 * Travel costs for meetings or to attend events to present about or on behalf of the Programming Historian
