@@ -15,6 +15,7 @@ Spanish:
 
 The Managing Editor's name and contact information are available on the following pages:
 
+* https://github.com/programminghistorian/jekyll/blob/gh-pages/_data/ph_authors.yml
 * https://programminghistorian.org/en/project-team
 * https://programminghistorian.org/es/equipo-de-proyecto
 * (the french equivalent of the above)
