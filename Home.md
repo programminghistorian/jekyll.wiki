@@ -20,6 +20,15 @@ This wiki contains instructions about best practices for developing the backend 
 * [[Things we pay for (and need budget for)]] - information on things we pay for at present (to consider when bidding for project funds that will link to the Programming Historian) and how we do so, e.g. mechanisms for purchasing promotional stickers.
 * [[Brand Guidelines]] - information on logos, fonts, titles, etc.
 
+## Temporary Posts Held by Team Members
+
+Some of our roles are filled on a September-September basis by members of the Editorial Team. The current team (2018-2019) filling these roles are:
+
+- Maria José Afanador Llach - Spanish Managing Editor
+- Anandi Silva Knuppel - English Managing Editor
+- Anna-Maria Sichani - Meeting Chair
+- Jennifer Isasi - Spanish Technical Review Editor
+
 # Up for Deprecation
 pages that no longer serve an active purpose and that are being discussed for deletion
 
