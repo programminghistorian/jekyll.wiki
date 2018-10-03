@@ -68,3 +68,8 @@ While the content of _The Programming Historian_ is tracked and hosted on GitHub
 - purpose: accepting donations
 - maintained by: @drjwbaker, linked to programminghistorian@gmail.com account
 - notes: password same as DOAJ (@acrymble knows this as well). Not yet linked to any bank account. 
+
+##YouTube 
+- purpose: publishing PH workshop video materials
+- maintained by: @mariajoafana, linked to programminghistorian@gmail.com account
+- notes: password same as gmail account
