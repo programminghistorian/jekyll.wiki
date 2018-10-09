@@ -31,7 +31,7 @@ While the content of _The Programming Historian_ is tracked and hosted on GitHub
 ## Netlify
 - purpose: live web previews of pull requests
 - maintained by: @mdlincoln
-- notes for transfer: No password needed. New admin would need to authorize Travis CI to access their GitHub account, and current maintainer would add new maintainer as an admit for the Netlify app.
+- PH email added as administrator as well
 
 ## Twitter
 
