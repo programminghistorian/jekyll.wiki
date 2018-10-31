@@ -28,6 +28,10 @@ We actively encourage editors to participate in activities outside of the daily 
 
 If a change in your contributions to the project would help you get "credit" at your home institution, please raise these at the next monthly meeting so that the team can support you to make changes to your roles within the project. We want this to work for you.
 
+## Don't just say you are an editor
+
+The Programming Historian is not like other journals. Make that clear by stating your role/roles when you describe your work on the project. If there is a role you take on that we don't formally recognise, then suggest that we do (see 'Make the project work for you).
+
 ---
 
 If you have any other ideas, please edit this page and add them to the list.
