@@ -10,7 +10,7 @@ You aren't the first person to go looking for "credit" for their work on the pro
 
 Chances are your manager is not familiar with the _Programming Historian_ or your role within it. Ask for a meeting so that you can explain the project, its achievements, and how you are contributing to it. Use the opportunity to have a discussion with your manager about how your work with the Programming Historian can help your organization achieve its goals.
 
-You might find that your institution is looking to build bridges or looking to support open access scholarly publications. Or perhaps they are interested in expanding their teaching capacity in digital humanities. Maybe they're interested in projects with a global agenda. It's up to you to work with your organization to find areas of common ground. It is these areas where you are most likely to find pathways to "credit".
+You might find that members of your institution are looking to build bridges. They might be looking to support open access scholarly publications (librarians). Or perhaps they are interested in expanding their teaching capacity in digital humanities (directors of teaching/learning). Maybe they're interested in projects with a global agenda (marketing/communications). It's up to you to work with your organization to find areas of common ground. It is these areas where you are most likely to find pathways to "credit".
 
 ## Practice "selling" the project's achievements
 
