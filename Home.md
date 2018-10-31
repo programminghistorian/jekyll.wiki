@@ -14,6 +14,7 @@ This wiki contains instructions about best practices for developing the backend 
 
 * [[Neutral-Political-Policy]] - guidance on our policies regarding political or cultural statements.
 * [[Onboarding-Checklist-for-New-Editors]] - if you are new to the project, please read this checklist and perform the tasks.
+* [[Institutional Credit for Editorial Work]] - a page dedicated to helping Editors on the project get "credit" for their work.
 * [[Managing-Editor-Handover]] - guidance for the transition between Managing Editors.
 * [[Additional Language Sub Teams Policy]] - information for anyone seeking to put together a new team focused on another language.
 * [[Checklist-for-Sabbaticals]] - for members of the editorial board considering a sabbatical from the project.
