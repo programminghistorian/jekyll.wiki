@@ -10,7 +10,7 @@ Within 2 weeks of your joining, our current team will ensure that you have been 
 - [ ] Our Google Analytics account for monitoring web traffic (@acrymble)
 - [ ] Our Twitter team (@acrymble)
 - [ ] Our Github Repository so you can upload materials to the site (@mdlincoln)
-- [ ] Our Skype group so that you can participate in our monthly calls (@walshbr)
+- [ ] Our Skype group so that you can participate in our monthly calls (@amsichani)
 - [ ] We will also write a blog post welcoming you publicly to the team.
 - [ ] partner you with an existing editor to 'shadow' the editing process so you can get a feel for it.
 
@@ -22,7 +22,7 @@ There are a few tasks you will need to perform to make sure you know how to use 
 
 - [ ] set up a GitHub account and inform @mdlincoln of your username (mandatory)
 - [ ] set up a twitter account (optional)
-- [ ] set up a Skype account and inform @walshbr (mandatory)
+- [ ] set up a Skype account and inform @amsichani (mandatory)
 - [ ] inform @acrymble of your Google-activated email (mandatory)
 - [ ] write an email to the other editors using the Google group (say hello!) (mandatory)
 
