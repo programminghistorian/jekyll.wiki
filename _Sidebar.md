@@ -12,3 +12,6 @@ Social Guidance
 - [[Additional Language Sub Teams Policy]]
 - [[Things we pay for (and need budget for)]]
 - [[Brand Guidelines]]
+
+Project Management
+- [[Team Funding Capabilities]]
