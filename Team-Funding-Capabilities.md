@@ -5,7 +5,7 @@ Based on the above consultation, the following team members are possibly able / 
 
 1) Are you able and willing to apply for grants related to PH activity in your current role?
 
-@acrymble, @arojascastro, @jenniferisasi, @amsichani, @drjwbaker and @JMParr
+@acrymble, @arojascastro, @jenniferisasi, @amsichani, @drjwbaker, @walshbr and @JMParr
 
 2) Are you able and willing to have some of your time paid for (and therefore you would DO things related to the grant) by any current or future grant applications related to PH?
 
