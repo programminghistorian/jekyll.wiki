@@ -8,7 +8,7 @@ Within 2 weeks of your joining, our current team will ensure that you have been 
 
 - [ ] Our Google Group email so you can communicate with other editors (@acrymble)
 - [ ] Our Google Analytics account for monitoring web traffic (@acrymble)
-- [ ] Our Twitter team (@acrymble)
+- [ ] Our Twitter team (@jenniferisasi)
 - [ ] Our Github Repository so you can upload materials to the site (@mdlincoln)
 - [ ] Our Skype group so that you can participate in our monthly calls (@amsichani)
 - [ ] We will also write a blog post welcoming you publicly to the team.
