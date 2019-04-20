@@ -20,6 +20,7 @@ This wiki contains instructions about best practices for developing the backend 
 * [[Checklist-for-Sabbaticals]] - for members of the editorial board considering a sabbatical from the project.
 * [[Things we pay for (and need budget for)]] - information on things we pay for at present (to consider when bidding for project funds that will link to the Programming Historian) and how we do so, e.g. mechanisms for purchasing promotional stickers.
 * [[Brand Guidelines]] - information on logos, fonts, titles, etc.
+* [[Communication Strategies]] - information on the role of the Communication Manager and outreach strategies for the team
 
 ## Temporary Posts Held by Team Members
 
