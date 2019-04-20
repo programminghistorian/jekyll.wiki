@@ -15,7 +15,7 @@ The Communication Manager is in charge of:
   * publish a post with updates every three months 
   * improve its usability
 * Ensure the multilingual setup of the communication strategies 
-
+* Edit The Programming Historian Wikipedia page
 
 We have traditionally made this a 1-year role, from April to April. The following people have acted as Communication Manager and may be consulted for advice:
 * Jennifer Isasi (2019- ) 
