@@ -16,3 +16,8 @@ Social Guidance
 
 Project Management
 - [[Team Funding Capabilities]]
+
+Project Structure
+- [[Editorial Team]]
+- [[Technical Team]]
+- [[Communication Team]]
