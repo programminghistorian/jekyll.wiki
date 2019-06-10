@@ -8,8 +8,7 @@ The technical team holds monthly Skype calls organized by the team leads, who ar
 ## Team members
 - Jennifer Isasi
 - Zoe LeBlanc
-- Sofa Papastamkou
+- Sofia Papastamkou
 - Brandon Walsh
 - James Baker
-- Antonio Rojas Castro
 - Anna-Maria Sichani
