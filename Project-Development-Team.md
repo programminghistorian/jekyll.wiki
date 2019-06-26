@@ -20,27 +20,3 @@ They will also be responsible for managing sabbatical checklists, re-integration
 ## Project Manager at Large
 
 The role of the Project Manager at Large is to keep the team focused on achieving its goals. In practical terms this involves keeping a close eye on Github tickets (https://github.com/programminghistorian/jekyll/issues) and ensuring open tickets are actioned efficiently and in a reasonable time span. Their job includes identifying a need for extra support or assigning unassigned tickets to someone on the team for actioning. This vital role ensures that we continue to meet our objectives and work efficiently as a team.
-
-In order to improve the communication strategies of The Programming Historian a new role was created in April 2019. The Communication Manager's role is defined as "Responsible for managing and developing communication channels".
-
-In order to ensure that the Communication Manager process is smooth and organized, this page provides details that the team should consult each time a new communication or outreach process is incorporated or a handover is due to take place.
-
-The Communication Manager is in charge of:
-
-    The @ProgHist Twitter account
-    Adding new editorial members as team members in the Twitter account
-    Thinking about ways to do outreach beyond Twitter
-    Sending an informational email to DH mailing lists twice a year
-    Helping the team understand how to promote the project better
-    Finding funds to have stickers and other things for conferences
-    Having ownership of the blog to:
-        decide how regularly we publish
-        publish a post with updates every three months
-        improve its usability
-    Ensure the multilingual setup of the communication strategies
-    Edit The Programming Historian Wikipedia page
-
-As of 1 July 2019, the following people hold roles on this team:
-
-- James Baker (finance mangager) - team leader
-- Adam Crymble (team development manager)
