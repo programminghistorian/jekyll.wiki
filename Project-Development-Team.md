@@ -9,7 +9,7 @@ It consists of the following roles:
 
 ## Finance Manager
 
-The Finance Manager is responsible for establishing the mechanisms through which the project can raise funds to fulfill its mission. This person is also responsible for the dissemination of those funds in line with the law and the will of the project team.
+The Finance Manager is responsible for establishing and managing the mechanisms through which the project can raise funds to fulfill its mission. This person is also responsible for the dissemination of those funds in line with the law and the will of the project team.
 
 ## Team Development Manager
 
