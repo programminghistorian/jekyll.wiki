@@ -1,5 +1,7 @@
 In order to improve the communication strategies of The Programming Historian the Communications Team was created in June 2019. 
 
+## Communication Manager
+
 The Communication Manager's role is defined as "Responsible for managing and developing communication channels". 
 
 In order to ensure that the Communication Manager process is smooth and organized, this page provides details that the team should consult each time a new communication or outreach process is incorporated or a handover is due to take place.
@@ -18,10 +20,21 @@ The Communications Manager is in charge of:
 * Ensure the multilingual setup of the communication strategies 
 * Edit The Programming Historian Wikipedia page
 
-We have traditionally made this a 1-year role, from June to June. The following people have acted in the signaled capacity in the Communications Team and may be consulted for advice:
+## Twitter Developer
+
+The Twitter developer is responsible for maintaining the automated presence of The Programming Historian on Twitter. This includes:
+
+* Maintaining the codebase
+* Monitoring the logs for errors
+* Troubleshooting problems
+* Adapting the code for new features, such as the inclusion of future translations
+
+***
+
+We have traditionally made these 1-year roles, from June to June. The following people have acted in the signaled capacity in the Communications Team and may be consulted for advice:
 * Communications Manager
   * Jennifer Isasi (April 2019- ) 
-* Twitter Bot Developer 
+* Twitter Developer 
   * Brandon Walsh (June 2019- )
 * Education Manager 
   * Anna-Maria Sichani (June 2019- ) 
