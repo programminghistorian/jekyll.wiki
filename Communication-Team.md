@@ -6,7 +6,7 @@ The Communication Manager's role is defined as "Responsible for managing and dev
 
 In order to ensure that the Communication Manager process is smooth and organized, this page provides details that the team should consult each time a new communication or outreach process is incorporated or a handover is due to take place.
 
-The Communications Manager is in charge of: 
+The Communication Manager is in charge of: 
 * The @ProgHist Twitter account
 * Adding new editorial members as team members in the Twitter account 
 * Thinking about ways to do outreach beyond Twitter 
@@ -32,7 +32,7 @@ The Twitter developer is responsible for maintaining the automated presence of T
 ***
 
 We have traditionally made these 1-year roles, from June to June. The following people have acted in the signaled capacity in the Communications Team and may be consulted for advice:
-* Communications Manager
+* Communication Manager
   * Jennifer Isasi (April 2019- ) 
 * Twitter Developer 
   * Brandon Walsh (June 2019- )
