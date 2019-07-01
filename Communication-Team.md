@@ -29,6 +29,18 @@ The Twitter developer is responsible for maintaining the automated presence of T
 * Troubleshooting problems
 * Adapting the code for new features, such as the inclusion of future translations
 
+
+## Education Manager
+
+The Education Manager is responsible for the overall educational aspects of The Programming Historian. This includes:
+
+* ensuring the educational character of the project
+* assessing and addressing the educational needs of diverse users and communities of practice
+* ensuring a creative, supportive, diverse and inclusive educational environment
+* enhancing the integration of its lessons into existing curricula
+* network The Programming Historian with other open educational initiatives
+
+
 ***
 
 We have traditionally made these 1-year roles, from June to June. The following people have acted in the signaled capacity in the Communications Team and may be consulted for advice:
@@ -38,5 +50,5 @@ We have traditionally made these 1-year roles, from June to June. The following 
   * Brandon Walsh (June 2019- )
 * Education Manager 
   * Anna-Maria Sichani (June 2019- ) 
-Research Impact Manager
+* Research Impact Manager
   * vacant as of June 2019
