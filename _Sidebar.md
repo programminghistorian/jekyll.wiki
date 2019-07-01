@@ -20,4 +20,4 @@ Project Structure
 - [[Editorial Team]]
 - [[Technical Team]]
 - [[Project Development Team]]
-- [[Communications Team]]
+- [[Communication Team]]
