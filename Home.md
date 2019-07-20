@@ -37,11 +37,4 @@ Some of our roles are filled on a September-September basis by members of the Ed
 - Anna-Maria Sichani - Meeting Chair
 - Jennifer Isasi - Spanish Technical Review Editor
 
-# Up for Deprecation
-pages that no longer serve an active purpose and that are being discussed for deletion
-
-* [[Lesson Images]]
-* [[Markdown Style Guide]]
-* [[Editing Lessons on GitHub]] - we can't do this any longer
-
 For more on wikis see the GitHub Guide on [Mastering Wikis](https://guides.github.com/features/wikis/).
