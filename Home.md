@@ -26,6 +26,7 @@ This wiki contains instructions about best practices for developing the backend 
 
 * [[Technical Team]] - information on the Technical Team and its functions and responsibilities
 * [[Editorial Team]] - information on the Editorial Team and its functions and responsibilities
+* [[Project Development Team]] - information on the Project Development Team and its functions and responsibilities
 * [[Communication Team]] - information on the role of the Communication Manager and outreach strategies for the team
 ## Temporary Posts Held by Team Members
 
