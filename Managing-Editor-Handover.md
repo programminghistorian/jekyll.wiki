@@ -18,16 +18,16 @@ The Managing Editor's name and contact information are available on the followin
 * https://github.com/programminghistorian/jekyll/blob/gh-pages/_data/ph_authors.yml
 * https://programminghistorian.org/en/project-team
 * https://programminghistorian.org/es/equipo-de-proyecto
-* (the french equivalent of the above)
+* https://programminghistorian.org/fr/equipe-projet
 * https://programminghistorian.org/en/feedback
 * https://programminghistorian.org/es/retroalimentacion
-* (the french equivalent of the above)
+* https://programminghistorian.org/fr/reaction
 * https://programminghistorian.org/en/contribute
 * https://programminghistorian.org/es/contribuciones
-* (the french equivalent of the above)
+* (https://programminghistorian.org/fr/contribuer
 * https://programminghistorian.org/en/author-guidelines
 * https://programminghistorian.org/es/guia-para-autores
-* (the french equivalent of the above)
+* https://programminghistorian.org/fr/consignes-auteurs
 
 And Wikipedia:
 
