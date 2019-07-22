@@ -24,11 +24,13 @@ The Managing Editor's name and contact information are available on the followin
 * https://programminghistorian.org/fr/reaction
 * https://programminghistorian.org/en/contribute
 * https://programminghistorian.org/es/contribuciones
-* (https://programminghistorian.org/fr/contribuer
+* https://programminghistorian.org/fr/contribuer
 * https://programminghistorian.org/en/author-guidelines
 * https://programminghistorian.org/es/guia-para-autores
 * https://programminghistorian.org/fr/consignes-auteurs
 
 And Wikipedia:
 
-* https://en.wikipedia.org/wiki/Programming_Historian (English only)
+* https://en.wikipedia.org/wiki/Programming_Historian (English)
+* https://es.wikipedia.org/wiki/Programming_Historian (Spaninsh)
+* https://fr.wikipedia.org/wiki/Programming_Historian (French)
