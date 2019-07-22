@@ -32,5 +32,5 @@ The Managing Editor's name and contact information are available on the followin
 And Wikipedia:
 
 * https://en.wikipedia.org/wiki/Programming_Historian (English)
-* https://es.wikipedia.org/wiki/Programming_Historian (Spaninsh)
+* https://es.wikipedia.org/wiki/Programming_Historian (Spanish)
 * https://fr.wikipedia.org/wiki/Programming_Historian (French)
