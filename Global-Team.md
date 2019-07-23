@@ -1,0 +1,18 @@
+The Global Team is responsible for managing new global DH initiatives for The Programming Historian, as well as trying to improve the cultural and linguistic diversity of the team, our lessons, and of participation in DH more generally.
+
+It consists of the following roles:
+ - Team Lead (Jessica Parr) 
+ - Member (Adam Crymble)
+ - Member (Anna-Maria Sichani)
+ - Member (Sofia Papastamkou)
+ - Member (Riva Quiroga)
+
+# Role Descriptions:
+
+## Team Lead
+
+The Team Lead is responsible for helping to coordinate team goals and initiatives related to increasing cultural and linguistic diversity, as well as facilitating communication between the Global Team and other _Programming Historian_ teams.
+
+## Team Member
+
+Team members facilitate networking initiatives, and help to secure funding for workshops and other initiatives.
