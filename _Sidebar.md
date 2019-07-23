@@ -21,3 +21,4 @@ Project Structure
 - [[Technical Team]]
 - [[Project Development Team]]
 - [[Communication Team]]
+- [[Global Team]]
