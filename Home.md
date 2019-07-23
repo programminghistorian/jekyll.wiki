@@ -1,4 +1,4 @@
-# Welcome to the Programming Historian wiki!
+# Welcome to the Programming Historian wiki
 
 This wiki contains instructions about best practices for developing the backend of _The Programming Historian_, as well as pages concerning policies agreed by the Editorial Board, and generally of use only to the project team. These documents are currently only available in English.
 
@@ -27,7 +27,9 @@ This wiki contains instructions about best practices for developing the backend 
 * [[Technical Team]] - information on the Technical Team and its functions and responsibilities
 * [[Editorial Team]] - information on the Editorial Team and its functions and responsibilities
 * [[Project Development Team]] - information on the Project Development Team and its functions and responsibilities
-* [[Communication Team]] - information on the role of the Communication Manager and outreach strategies for the team
+* [[Communication Team]] - information on the role of the Communication Manager and its functions and responsibilities
+* [[Global Team]] - information on the Global Team and its functions and responsibilities
+
 ## Temporary Posts Held by Team Members
 
 Some of our roles are filled on a September-September basis by members of the Editorial Team. The current team (2018-2019) filling these roles are:
