@@ -3,7 +3,6 @@ The Global Team is responsible for managing new global DH initiatives for The Pr
 It consists of the following roles:
  - Team Lead (Jessica Parr) 
  - Member (Adam Crymble)
- - Member (Anna-Maria Sichani)
  - Member (Sofia Papastamkou)
  - Member (Riva Quiroga)
 
