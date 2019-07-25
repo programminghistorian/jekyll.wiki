@@ -12,6 +12,10 @@ English:
 Spanish:
 * Antonio Rojas (2017-2018)
 * Maria José Afanador (2018-2019)
+* Riva Quiroga (2019-2020)
+
+French
+* Sofia Papastamkou (2018-2020)
 
 The Managing Editor's name and contact information are available on the following pages:
 
