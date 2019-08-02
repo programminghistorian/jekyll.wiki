@@ -2,6 +2,16 @@
 
 This Wiki has two main components. The first walks users through the process of fixing site content with the GitHub GUI interface. The second walks users through making more in-depth technical contributions.
 
+# Managing Git/GitHub
+
+Both [Atom](https://atom.io/) and [VSCode](https://code.visualstudio.com/) integrate with Git, so it's easy to both edit the files locally as well as branch, commit, push, and pull code.
+
+Visualizing the branch structure can sometimes be useful, and  [GitKraken](https://www.gitkraken.com/) does this ok.
+
+# Liquid Markup
+
+All of the curly-braces in our site code are part of the [Liquid templating system](https://shopify.github.io/liquid/). Jekyll also [provides a few additional Liquid commands](https://jekyllrb.com/docs/liquid/filters/).
+
 # Fixing Content on the Site
 
 In this section, I will walk through a minor change. 
