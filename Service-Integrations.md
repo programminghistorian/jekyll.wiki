@@ -12,6 +12,7 @@ While the content of _The Programming Historian_ is tracked and hosted on GitHub
 - purpose: for internal emails only for members of the editorial board
 - Connected to programminghistorian@gmail.com account.
 - maintained by @acrymble.
+
 Additional Google Groups for teams:
 - PH-dev@googlegroups.com
 - purpose: for internal emails of Project Development Team
