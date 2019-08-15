@@ -14,10 +14,13 @@ While the content of _The Programming Historian_ is tracked and hosted on GitHub
 - maintained by @acrymble.
 
 Additional Google Groups for teams:
-- PH-dev@googlegroups.com
+- PH-development-team@googlegroups.com
 - purpose: for internal emails of Project Development Team
 - maintained by @acrymble.
 
+- PH-English@googlegroups.com
+- purpose: for internal emails of English Publication
+- maintained by @acrymble.
 
 ## Directory of Open Access Journals (DOAJ)
 - purpose: to provide catalogue entries of lessons that can be added easily to library catalogues.
