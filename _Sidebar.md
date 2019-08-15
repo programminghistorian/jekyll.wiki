@@ -15,7 +15,7 @@ Project Management
 - [[Onboarding-Checklist-for-New-Editors]]
 - [[Managing-Editor-Handover]]
 - [[Checklist-for-Sabbaticals]]
-- [[Privileges-and-Responsibilities]]
+- [[Privileges-and-Responsibilities-of-Membership]]
 
 Project Structure
 - [[Editorial Team]]
