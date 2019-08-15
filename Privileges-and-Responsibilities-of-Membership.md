@@ -19,5 +19,6 @@ Membership  of the *Programming Historian* project comes with the following expl
 * Average response times to direct @ requests on Github of one week or less.
 * All responses when editing a lesson of one week or less (even if just to say I will respond in X days).
 * Regular attendance at meetings, or apologies sent in advance.
+* A duty to inform the team of any absences that will exceed two weeks (eg, planned vacations)
 
 Members who are unable to meet the above requirements are asked to consider stepping down. Members who are found not to meet the above responsibilities may be asked to step down. This allows the team to work efficiently and maintain its strength
