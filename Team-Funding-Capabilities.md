@@ -16,3 +16,9 @@ Based on the above consultation, the following team members are possibly able / 
 @acrymble, @arojascastro, @drjwbaker, @JoshuaGOB, @rivaquiroga
 
 Last update: 25 March 2019. Please update as and when needed.
+
+---
+
+Possible Fundraising Platforms:
+
+Github Sponsors: https://help.github.com/en/articles/about-github-sponsors
