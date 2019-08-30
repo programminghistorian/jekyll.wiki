@@ -72,7 +72,15 @@ Click on "Pull Request" as seen in the image below.
 
 I then fill out the template. For title, I decide to put: "Updating contact information on research page, closes #637." This both describes the pull request, and will close the issue when it is merged.
 
-In the text, I describe what the change does. I then add a "reviewer" as a Spanish-language editor, so that they are notified and update their version accordingly.
+In the text, I describe what the change does. I then add a "reviewer" as a Spanish-language editor, so that they are notified and update their version accordingly. If the change is an edit that requires some member of a team, but not a specific person, to review and add a translation, you may do so by setting the reviewer to:
+
+- programminghistorian/spanish-team
+- programminghistorian/english-team
+- programminghistorian/french-team
+- programminghistorian/technical-team
+
+This will send a notification to all members of that team, and any one of them may then sign off on the review.
+
 
 ![fig6](https://user-images.githubusercontent.com/3834704/32020698-0b56055c-b99f-11e7-95c1-46d60e515547.png)
 
