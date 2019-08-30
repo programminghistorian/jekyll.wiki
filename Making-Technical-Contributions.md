@@ -1,4 +1,4 @@
-**Preface FOR CURRENT EDITORS**: All changes to the site, from editing core Jekyll files like `_layouts` or `_includes` and making structural edits, to minor typo fixes, need to be done via a Pull Request (PR). This guide walks users through the process. This is essential to both reduce errors, but also to make sure the Spanish editorial team is aware of any needed changes. 
+**Preface FOR CURRENT EDITORS**: All changes to the site, from editing core Jekyll files like `_layouts` or `_includes` and making structural edits, to minor typo fixes, need to be done via a Pull Request (PR). This guide walks users through the process. This is essential to both reduce errors, and to ensure that translated pages stay in sync. 
 
 This Wiki has two main components. The first walks users through the process of fixing site content with the GitHub GUI interface. The second walks users through making more in-depth technical contributions.
 
@@ -92,7 +92,7 @@ We now have a pull request! The next steps will be standardized:
 
 * Checks will complete. Travis-CI will build the site, to check for broken links or any other errors that might have happened. 
 * A live preview of the website incorporating your pull request will be generated on Netlify.
-* Reviews will be carried out. A Spanish-language editor will make note of this and begin to stage their own change.
+* Reviews will be carried out. A language-team member will make note of the changes and begin to stage their own changes.
 * Other team members might weigh in and ask for further changes.
 
 To look at your changes online, scroll to the bottom of the pull request page and click the "Show all checks" link. In the list of checks, you should see one called **deploy/netlify**.
@@ -127,7 +127,7 @@ When I go back to the pull request, it has been automatically updated!
 
 ![fig8](https://user-images.githubusercontent.com/3834704/32020778-4653095c-b99f-11e7-92bc-acdf9f387f55.png)
 
-We are now ready for the merge. Our cardinal rule is **NEVER MERGE YOUR OWN PULL REQUEST**. Once the Spanish team has noted the change and checks has passed, another editor can hit the big green button. Once it is merged, the Pull Request will have an option to delete your branch. Please do so.
+We are now ready for the merge. Once a representative from all the relevant teams has noted the change and the checks have passed, hit the big green button. Once it is merged, the Pull Request will have an option to delete your branch. Please do so.
 
 Your change will now be live.
 
@@ -142,7 +142,7 @@ This brief guide assumes that you are generally familiar with git, GitHub, and J
 - [GitHub lesson](http://programminghistorian.org/lessons/getting-started-with-github-desktop)
 - [Jekyll lesson](http://programminghistorian.org/lessons/building-static-sites-with-jekyll-github-pages)
 
-If you have any questions about this guide, or about a potential technical contribution, create an issue and tag the technical development coordinator for _PH_, @mdlincoln.
+If you have any questions about this guide, or about a potential technical contribution, create an issue and tag the technical team lead for _PH_, @mdlincoln.
 
 ## 1. Forking the repository
 
