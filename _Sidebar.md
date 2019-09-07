@@ -16,6 +16,7 @@ Project Management
 - [[Managing-Editor-Handover]]
 - [[Checklist-for-Sabbaticals]]
 - [[Privileges-and-Responsibilities-of-Membership]]
+- [[Meeting Report Template]]
 
 Project Structure
 - [[Editorial Team]]
