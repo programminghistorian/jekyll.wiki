@@ -30,13 +30,4 @@ This wiki contains instructions about best practices for developing the backend 
 * [[Communication Team]] - information on the role of the Communication Manager and its functions and responsibilities
 * [[Global Team]] - information on the Global Team and its functions and responsibilities
 
-## Temporary Posts Held by Team Members
-
-Some of our roles are filled on a September-September basis by members of the Editorial Team. The current team (2018-2019) filling these roles are:
-
-- Maria José Afanador Llach - Spanish Managing Editor
-- Anandi Silva Knuppel - English Managing Editor
-- Anna-Maria Sichani - Meeting Chair
-- Jennifer Isasi - Spanish Technical Review Editor
-
 For more on wikis see the GitHub Guide on [Mastering Wikis](https://guides.github.com/features/wikis/).
