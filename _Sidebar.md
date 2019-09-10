@@ -13,6 +13,7 @@ Social Guidance
 Project Management
 - [[Team Funding Capabilities]]
 - [[Onboarding-Checklist-for-New-Editors]]
+- [[Admin-when-team-members-step-down]]
 - [[Managing-Editor-Handover]]
 - [[Checklist-for-Sabbaticals]]
 - [[Privileges-and-Responsibilities-of-Membership]]
