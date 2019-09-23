@@ -15,4 +15,4 @@ The review process is an integral component of a **collaborative, productive, an
 
 ---
 
-Once you receive the translations, it is most efficient for you to add these to the appropriate files, as it is your pull request. This simple approach makes it less time consuming for translators to help us with pull requests.
+Please discuss explicitly with the translator if you would like to incorporate the translations, or if you want them to do it. Both parties should be clear and provide enough context to the other to enable efficient publication. This simple approach makes it less time consuming for translators to help us with pull requests.
