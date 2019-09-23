@@ -1,5 +1,6 @@
 Technical Guidance
 - [[Making Technical Contributions]]
+- [[Requesting Translation Guidelines]]
 - [[Creating Blog Posts]]
 - [[Service Integrations]]
 
