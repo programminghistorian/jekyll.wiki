@@ -12,6 +12,10 @@ Chances are your manager is not familiar with the _Programming Historian_ or you
 
 You might find that members of your institution are looking to build bridges. They might be looking to support open access scholarly publications (e.g. librarians). Or perhaps they are interested in expanding their teaching capacity in digital humanities (e.g. a director of teaching/learning). Maybe they're interested in projects with a global agenda (e.g. colleagues in marketing/communications). It's up to you to work with your organization to find areas of common ground. It is these areas where you are most likely to find pathways to "credit".
 
+## Ask for a letter of achievement to be sent to your manager
+
+If you think you would benefit from a formal letter sent to your manager outlining your achievements and the value of your support to the project, please contact the Team Development Manager with details and context of your employment situation.
+
 ## Practice "selling" the project's achievements
 
 It's always helpful to have a good sales pitch for the _Programming Historian_ so that you can give tangible evidence of its impact when the moment comes. Familiarize yourself with our key statistics - annual traffic reports, number of lessons in each language, size and make up of our team and contributors, list of awards or publicity. Find a way to tell a good-news story about the _Programming Historian_ that is backed up by evidence. 
