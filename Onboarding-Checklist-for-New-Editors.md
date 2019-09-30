@@ -12,7 +12,7 @@ Within 2 weeks of your joining, our current team will ensure that you have been 
 - [ ] Our Github Repository so you can upload materials to the site (@mdlincoln)
 - [ ] Our Skype group so that you can participate in our monthly calls (@amsichani)
 - [ ] We will also write a blog post welcoming you publicly to the team.
-- [ ] partner you with an existing editor to 'shadow' the editing process so you can get a feel for it.
+- [ ] partner you with an existing editor to develop a 3 month plan so that you can acclimatise to the project.
 
 ## What you should do
 
