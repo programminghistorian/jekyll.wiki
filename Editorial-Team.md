@@ -1,7 +1,7 @@
 The Editorial Team is responsible for managing the respective publications of the project.
 
 It consists of the following roles:
- - Managing Editor, English (Anandi Silva Knuppel)
+ - Managing Editor, English (Sarah Melton)
  - Managing Editor, Spanish (Riva Quiroga)
  - Managing Editor, French (Sofia Papastamkou)
  - Editors (many and various)
