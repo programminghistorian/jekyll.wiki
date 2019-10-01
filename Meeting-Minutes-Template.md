@@ -2,7 +2,7 @@ We ask that the meeting Secretary (currently Adam Crymble) fills in and files a 
 
 ---
 
-General Meeting Minutes
+Editorial Board Minutes
 
 DATE (DD-MM-YYYY)
 
