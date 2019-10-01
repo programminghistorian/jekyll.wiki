@@ -1,27 +1,37 @@
 # Welcome to the Programming Historian wiki
 
-This wiki contains instructions about best practices for developing the backend of _The Programming Historian_, as well as pages concerning policies agreed by the Editorial Board, and generally of use only to the project team. These documents are currently only available in English.
+This wiki contains Project Documentation for _The Programming Historian_, as well as pages concerning policies agreed by the Editorial Board, and generally of use only to the project team. These documents are currently only available in English.
 
 ## Technical Guidance
 
 * [[Making Technical Contributions]] to the website. This includes adding new pages, files, or otherwise adapting site content.
 * [[Requesting Translation Guidelines]]. Information on how to most efficiently and colleagially ask for help with translation of core site content.
 * [[Creating Blog Posts]]
-
-
 * [[Service Integrations]] - a list of external services used in the running of the project, as well as details about those services and who administers them on behalf of the team.
+* [[Brand Guidelines]] - information on logos, fonts, titles, etc.
 
 ## Social Guidance
 
 * [[Neutral-Political-Policy]] - guidance on our policies regarding political or cultural statements.
-* [[Onboarding-Checklist-for-New-Editors]] - if you are new to the project, please read this checklist and perform the tasks.
 * [[Institutional Credit for Editorial Work]] - a page dedicated to helping Editors on the project get "credit" for their work.
-* [[Managing-Editor-Handover]] - guidance for the transition between Managing Editors.
-* [[Additional Language Sub Teams Policy]] - information for anyone seeking to put together a new team focused on another language.
-* [[Checklist-for-Sabbaticals]] - for members of the editorial board considering a sabbatical from the project.
-* [[Things we pay for (and need budget for)]] - information on things we pay for at present (to consider when bidding for project funds that will link to the Programming Historian) and how we do so, e.g. mechanisms for purchasing promotional stickers.
-* [[Brand Guidelines]] - information on logos, fonts, titles, etc.
 
+## Finances
+* [[Things we pay for (and need budget for)]] - information on things we pay for at present (to consider when bidding for project funds that will link to the Programming Historian) and how we do so, e.g. mechanisms for purchasing promotional stickers.
+* [[Team Funding Capabilities]]
+
+## Human Resources
+
+* [[Privileges-and-Responsibilities-of-Membership]]
+* [[Onboarding-Checklist-for-New-Editors]] - if you are new to the project, please read this checklist and perform the tasks.
+* [[Admin-when-team-members-step-down]]
+* [[Managing-Editor-Handover]] - guidance for the transition between Managing Editors.
+* [[Checklist-for-Sabbaticals]] - for members of the editorial board considering a sabbatical from the project.
+* [[Additional Language Sub Teams Policy]] - information for anyone seeking to put together a new team focused on another language.
+
+## Project Management
+
+* [[Meeting Report Template]] - for team leaders prior to Editorial Board meetings
+* [[Meeting Minutes Template]] - for Editorial Board secretary for Editorial Board meetings
 
 ## Project Structure
 
