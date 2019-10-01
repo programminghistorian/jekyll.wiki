@@ -5,13 +5,13 @@ Textual changes to our core website pages generally involve translation into at 
 
 > Dear Team: can you please help translate the following phrases into Spanish and French?:
 
-> - about.md
+> `about.md`
 
-> The review process is an integral component of a collaborative and productive effort for scholars to teach and learn from each other. 
-
+>> The review process is an integral component of a collaborative and productive effort for scholars to teach and learn from each other.
+ 
 > TO:
 
-> The review process is an integral component of a **collaborative, productive, and sustainable effort** for scholars to teach and learn from each other. 
+>> The review process is an integral component of a **collaborative, productive, and sustainable effort** for scholars to teach and learn from each other. 
 
 ---
 
