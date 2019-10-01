@@ -3,8 +3,11 @@ We ask that the meeting Secretary (currently Adam Crymble) fills in and files a 
 ---
 
 General Meeting Minutes
+
 DATE (DD-MM-YYYY)
+
 PRESENT: ABC, Chair, (Initials), DEF (Initials), etc… 
+
 APOLOGIES: XYZ (Initials)
 
 
