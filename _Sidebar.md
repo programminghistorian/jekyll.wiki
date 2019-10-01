@@ -3,22 +3,27 @@ Technical Guidance
 - [[Requesting Translation Guidelines]]
 - [[Creating Blog Posts]]
 - [[Service Integrations]]
+- [[Brand Guidelines]]
 
 Social Guidance
 - [[Neutral-Political-Policy]]
 - [[Institutional Credit for Editorial Work]]
-- [[Additional Language Sub Teams Policy]]
-- [[Things we pay for (and need budget for)]]
-- [[Brand Guidelines]]
 
-Project Management
+Finances
+- [[Things we pay for (and need budget for)]]
 - [[Team Funding Capabilities]]
+
+Human Resources
+- [[Privileges-and-Responsibilities-of-Membership]]
 - [[Onboarding-Checklist-for-New-Editors]]
 - [[Admin-when-team-members-step-down]]
 - [[Managing-Editor-Handover]]
 - [[Checklist-for-Sabbaticals]]
-- [[Privileges-and-Responsibilities-of-Membership]]
+- [[Additional Language Sub Teams Policy]]
+
+Project Management
 - [[Meeting Report Template]]
+- [[Meeting Minutes Template]]
 
 Project Structure
 - [[Editorial Team]]
