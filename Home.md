@@ -46,5 +46,7 @@ This wiki contains Project Documentation for _The Programming Historian_, as wel
 ## Board of Directors
 
 * [[Board of Directors Responsibilities]] - rules to follow for all Directors of ProgHist Ltd.
+
+
 For more on wikis see the GitHub Guide on [Mastering Wikis](https://guides.github.com/features/wikis/).
 
