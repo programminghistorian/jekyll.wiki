@@ -32,3 +32,6 @@ Project Structure
 - [[Project Development Team]]
 - [[Communication Team]]
 - [[Global Team]]
+
+Board of Directors
+- [[Board of Directors Responsibilities]]
