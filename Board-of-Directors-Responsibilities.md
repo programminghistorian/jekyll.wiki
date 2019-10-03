@@ -1,4 +1,4 @@
-Members of the Board of Directors of Proghist ltd should adhere to the following:
+Members of the Board of Directors of Proghist Ltd should adhere to the following:
 
 1)  Directors of ProgHist Ltd should ensure that when communicating in the capacity of a Director they include the Incorporated Name and Company Number in correspondence. For example:  
 
