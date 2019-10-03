@@ -18,6 +18,7 @@ This wiki contains Project Documentation for _The Programming Historian_, as wel
 ## Finances
 * [[Things we pay for (and need budget for)]] - information on things we pay for at present (to consider when bidding for project funds that will link to the Programming Historian) and how we do so, e.g. mechanisms for purchasing promotional stickers.
 * [[Team Funding Capabilities]]
+* [[Funding Opportunities]] - a list of grant calls and funds we might approach.
 
 ## Human Resources
 
