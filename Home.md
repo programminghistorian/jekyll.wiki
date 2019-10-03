@@ -42,4 +42,9 @@ This wiki contains Project Documentation for _The Programming Historian_, as wel
 * [[Communication Team]] - information on the role of the Communication Manager and its functions and responsibilities
 * [[Global Team]] - information on the Global Team and its functions and responsibilities
 
+
+## Board of Directors
+
+* [[Board of Directors Responsibilities]] - rules to follow for all Directors of ProgHist Ltd.
 For more on wikis see the GitHub Guide on [Mastering Wikis](https://guides.github.com/features/wikis/).
+
