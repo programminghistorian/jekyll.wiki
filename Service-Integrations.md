@@ -81,3 +81,8 @@ Additional Google Groups for teams:
 - purpose: publishing PH workshop video materials
 - maintained by: @mariajoafana, linked to programminghistorian@gmail.com account
 - notes: password same as gmail account
+
+## Offline Archive
+- purpose: archive of documents (e.g. bids or internal surveys) that we deem necessary to keep offline but to which the Editorial Board need periodic access (e.g. when writing bids, talks, or papers)
+- maintained by: @drjwbaker
+- note: listing of documents is at /archive/ and access requests can be made by contacting @drjwbaker.
