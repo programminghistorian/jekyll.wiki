@@ -12,6 +12,7 @@ Social Guidance
 Finances
 - [[Things we pay for (and need budget for)]]
 - [[Team Funding Capabilities]]
+- [[Funding Opportunities]]
 
 Human Resources
 - [[Privileges-and-Responsibilities-of-Membership]]
