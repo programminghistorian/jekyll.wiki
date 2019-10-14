@@ -77,6 +77,11 @@ Additional Google Groups for teams:
 - maintained by: @drjwbaker, linked to programminghistorian@gmail.com account
 - notes: password same as DOAJ (@acrymble knows this as well). Not yet linked to any bank account. 
 
+## Patreon
+- purpose: accepting donations and processing Patreon
+- maintained by: @drjwbaker, linked to programminghistorian@gmail.com account
+- notes: password held by @drjwbaker. If you need to get in, do a password reset via programminghistorian@gmail.com.
+
 ## YouTube 
 - purpose: publishing PH workshop video materials
 - maintained by: @mariajoafana, linked to programminghistorian@gmail.com account
