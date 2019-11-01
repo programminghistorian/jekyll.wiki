@@ -70,7 +70,7 @@ Additional Google Groups for teams:
 ## Zenodo
 - purpose: deposit location for project citation.
 - maintained by: @drjwbaker
-- notes: annual (each November). Use process at https://guides.github.com/activities/citable-code/ to create a deposit from https://github.com/programminghistorian/jekyll. Latest deposit at https://doi.org/10.5281/zenodo.1046738.
+- notes: annual (each November). Use process at https://guides.github.com/activities/citable-code/ to create a deposit from https://github.com/programminghistorian/jekyll. Latest deposit at https://doi.org/10.5281/zenodo.3525082.
 
 ## Patreon
 - purpose: accepting donations
