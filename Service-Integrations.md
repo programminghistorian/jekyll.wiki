@@ -75,9 +75,9 @@ Additional Google Groups for teams:
 ## Patreon
 - purpose: accepting donations
 - maintained by: @drjwbaker, linked to programminghistorian@gmail.com account
-- notes: password same as DOAJ (@acrymble knows this as well). Not yet linked to any bank account. 
+- notes: password same as DOAJ (@acrymble knows this as well). Linked to Paypal for scheduled check out 5th of each month. 
 
-## Patreon
+## Paypal
 - purpose: accepting donations and processing Patreon
 - maintained by: @drjwbaker, linked to programminghistorian@gmail.com account
 - notes: password held by @drjwbaker. If you need to get in, do a password reset via programminghistorian@gmail.com.
