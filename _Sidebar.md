@@ -10,7 +10,7 @@ Social Guidance
 - [[Institutional Credit for Editorial Work]]
 
 Finances
-- [[Things we pay for (and need budget for)]]
+- [[Project Costs]]
 - [[Team Funding Capabilities]]
 - [[Funding Opportunities]]
 
