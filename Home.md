@@ -16,7 +16,7 @@ This wiki contains Project Documentation for _The Programming Historian_, as wel
 * [[Institutional Credit for Editorial Work]] - a page dedicated to helping Editors on the project get "credit" for their work.
 
 ## Finances
-* [[Things we pay for (and need budget for)]] - information on things we pay for at present (to consider when bidding for project funds that will link to the Programming Historian) and how we do so, e.g. mechanisms for purchasing promotional stickers.
+* [[Project Costs]] - information on things we pay for at present or would like to pay for.
 * [[Team Funding Capabilities]]
 * [[Funding Opportunities]] - a list of grant calls and funds we might approach.
 
