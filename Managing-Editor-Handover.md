@@ -1,6 +1,6 @@
 In order to ensure that the Managing Editor handover process is smooth, this page provides details that the team should consult each time a handover is due to take place.
 
-We have traditionally made this a 1-year role, from September to September. The following people have acted as Managing Editor in the past and may be consulted for advice:
+The following people have acted as Managing Editor in the past and may be consulted for advice:
 
 English:
 * Adam Crymble (2012-2015)
@@ -8,14 +8,15 @@ English:
 * Jeri Wieringa (2016-2017)
 * Jessica Parr (2017-2018)
 * Anandi Silva Knuppel (2018-2019)
+* Sarah Melton (2019-Present)
 
 Spanish:
 * Antonio Rojas (2017-2018)
 * Maria José Afanador (2018-2019)
-* Riva Quiroga (2019-2020)
+* Riva Quiroga (2019-Present)
 
 French
-* Sofia Papastamkou (2018-2020)
+* Sofia Papastamkou (2018-Present)
 
 The Managing Editor's name and contact information are available on the following pages:
 
