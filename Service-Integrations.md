@@ -76,7 +76,10 @@ Additional Google Groups for teams:
 - purpose: accepting donations
 - maintained by: @drjwbaker, linked to programminghistorian@gmail.com account
 - notes: password same as DOAJ (@acrymble knows this as well). Linked to Paypal for scheduled check out 5th of each month.
-- activities: @drjwbaker emails @jenniferisasi a list of supporters every Monday morning London time, @jenniferisasi then tweets the list Monday morning US central time; @drjwbaker curates a list of supporters and shares it with @jenniferisasi on the ticket for the newsletters; @amsichani to request list of 'Patron' tier supporters who can suggest lesson topics.
+- activities:
+	- @drjwbaker emails @jenniferisasi a list of supporters every Monday morning London time, @jenniferisasi then tweets the list Monday morning US central time
+	- @drjwbaker curates a list of supporters and shares it with @jenniferisasi on the ticket for the newsletters
+	- @amsichani to request list of 'Patron' tier supporters who can suggest lesson topics.
 
 ## Paypal
 - purpose: accepting donations and processing Patreon
