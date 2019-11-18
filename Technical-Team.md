@@ -12,3 +12,7 @@ The technical team holds monthly Skype calls organized by the team leads, who ar
 - Brandon Walsh
 - James Baker
 - Anna-Maria Sichani
+
+## Issue triage workflow
+
+*currently in review by tech team*
