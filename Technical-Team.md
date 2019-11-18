@@ -16,3 +16,5 @@ The technical team holds monthly Skype calls organized by the team leads, who ar
 ## Issue triage workflow
 
 *currently in review by tech team*
+
+## New feature backlog
