@@ -18,3 +18,5 @@ The technical team holds monthly Skype calls organized by the team leads, who ar
 *currently in review by tech team*
 
 ## New feature backlog
+
+1. Lower contrast CSS option [#1524](https://github.com/programminghistorian/jekyll/issues/1524)
