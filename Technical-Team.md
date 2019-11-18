@@ -20,3 +20,4 @@ The technical team holds monthly Skype calls organized by the team leads, who ar
 ## New feature backlog
 
 1. Lower contrast CSS option [#1524](https://github.com/programminghistorian/jekyll/issues/1524)
+2. strict liquid filtering [#1116](https://github.com/programminghistorian/jekyll/issues/1116)
