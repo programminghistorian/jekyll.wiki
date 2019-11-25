@@ -40,7 +40,7 @@ The technical lead will take responsibility for assessing the issue with the res
 
 The technical team can allocate its limited bandwidth to approximately one high complexity site enhancement every four months. This current 4-month priority will be listed on this page. Other high-complexity feature requests will be closed and added to the backlog list on this page, to be reopened when there is capacity to manage them. Prioritizing these feature requests during 6-month sprints will be done in consultation with the full editorial team.
 
-## Spring 2020 priority
+## Winter 2020 priority
 
 Lesson full-text search [#1018](https://github.com/programminghistorian/jekyll/issues/1018)
 
