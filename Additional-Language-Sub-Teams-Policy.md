@@ -22,4 +22,4 @@ Translation is not purely a matter of converting lessons from English into anoth
 8.     Project Team
 9.     Research Outputs
 
-Anyone interested in proposing a new translation initiative is invited to contact our Managing Editor https://programminghistorian.org/en/project-team in the first instance to discuss the idea informally. We look forward to hearing from you.
+Anyone interested in proposing a new translation initiative is invited to contact our Global Lead https://programminghistorian.org/en/project-team in the first instance to discuss the idea informally. We look forward to hearing from you.
