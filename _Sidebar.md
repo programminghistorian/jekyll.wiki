@@ -4,6 +4,7 @@ Technical Guidance
 - [[Creating Blog Posts]]
 - [[Service Integrations]]
 - [[Brand Guidelines]]
+- [[French Translation Documentation]]
 
 Social Guidance
 - [[Neutral-Political-Policy]]
