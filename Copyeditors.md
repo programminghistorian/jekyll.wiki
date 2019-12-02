@@ -1,3 +1,5 @@
+The Styleguide is available in English: https://programminghistorian.org/en/author-guidelines
+
 1 - That until such time as our finances can fully and reliably cover the cost of copyediting, ProgHist ltd funds will only be used for copyediting, and professional fees / services needed to fulfill our legal requirements as a company.
 
 2 - That copyeditors will be hired as sole traders for individual pieces of work, and will not be employees of ProgHist ltd.
