@@ -1,0 +1,13 @@
+1 - That until such time as our finances can fully and reliably cover the cost of copyediting, ProgHist ltd funds will only be used for copyediting, and professional fees / services needed to fulfill our legal requirements as a company.
+
+2 - That copyeditors will be hired as sole traders for individual pieces of work, and will not be employees of ProgHist ltd.
+
+3 - That the Development Team will produce and maintain a list of approved copyeditors (in progress) that Managing Editors can use to choose and engage a copyeditor for original lessons (translations are currently handled through a peer review process instead). ProgHist Directors and Members are encouraged to put themselves forward for inclusion on this list if they posess the relevant skills.
+
+4 - That rates for copyeditors must be agreed by the Finance Manager or their assignee in advance of agreeing to any work, and will need to be based on availability of funds. That this should not vary substantially from agreed rates set by the Society for Editors and Proofreaders (https://www.sfep.org.uk/resources/suggested-minimum-rates/). Local cost of living should be considered when setting rates, with an aim towards fairness.
+
+5 - That the contact for the copyeditor will be the Managing Editor or their assignee.
+
+6 - That invoices are sent to the Finance Manager or their assignee.
+
+7 - That this policy be revisited once per year, or once item 1 above has been satisfied.
