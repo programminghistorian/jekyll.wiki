@@ -6,6 +6,9 @@ Technical Guidance
 - [[Brand Guidelines]]
 - [[French Translation Documentation]]
 
+Editorial Guidance
+- [[Copyeditors]]
+
 Social Guidance
 - [[Neutral-Political-Policy]]
 - [[Institutional Credit for Editorial Work]]
