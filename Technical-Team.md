@@ -48,3 +48,4 @@ Lesson full-text search [#1018](https://github.com/programminghistorian/jekyll/i
 
 1. Lower contrast CSS option [#1524](https://github.com/programminghistorian/jekyll/issues/1524)
 2. strict liquid filtering [#1116](https://github.com/programminghistorian/jekyll/issues/1116)
+3. In-lesson navigation [#1023](https://github.com/programminghistorian/jekyll/issues/1023)
