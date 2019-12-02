@@ -10,6 +10,9 @@ This wiki contains Project Documentation for _The Programming Historian_, as wel
 * [[Service Integrations]] - a list of external services used in the running of the project, as well as details about those services and who administers them on behalf of the team.
 * [[Brand Guidelines]] - information on logos, fonts, titles, etc.
 
+## Editorial Guidance
+* [[Copyeditors]] - information on hiring copyeditors for lessons (managing editors only).
+
 ## Social Guidance
 
 * [[Neutral-Political-Policy]] - guidance on our policies regarding political or cultural statements.
