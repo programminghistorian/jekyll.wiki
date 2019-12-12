@@ -34,6 +34,7 @@ This wiki contains Project Documentation for _The Programming Historian_, as wel
 
 ## Project Management
 
+* [[Programming Historian Governance]] - information on how we make decisions.
 * [[Meeting Report Template]] - for team leaders prior to Editorial Board meetings
 * [[Meeting Minutes Template]] - for Editorial Board secretary for Editorial Board meetings
 
