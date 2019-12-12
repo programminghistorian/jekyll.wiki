@@ -46,9 +46,9 @@ This wiki contains Project Documentation for _The Programming Historian_, as wel
 * [[Global Team]] - information on the Global Team and its functions and responsibilities
 
 
-## ProgHist Ltd Board of Directors
+## ProgHist Ltd
 
-* [[Board of Directors Responsibilities]] - rules to follow for all Directors of ProgHist Ltd.
+* [[ProgHist Ltd]] - information on the scope of ProgHist Ltd, who does what, and rules to follow.
 
 
 For more on wikis see the GitHub Guide on [Mastering Wikis](https://guides.github.com/features/wikis/).
