@@ -61,7 +61,7 @@ Additional Google Groups for teams:
 
 ## Domain Name
 - purpose: Gives us the custom url `programminghistorian.org`
-- maintained by: webmaster@chnm.org
+- maintained by: Jessica Otis jotis2@gmu.edu. If contact required, email Jessica cc'ing chnm@gmu.edu (center administrator) or webmaster@chnm.gmu.edu (systems administrator).
 
 ## Cloudflare
 - purpose: Provides HTTPS
