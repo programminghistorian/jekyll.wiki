@@ -39,7 +39,8 @@ Additional Google Groups for teams:
 ## Netlify
 - purpose: live web previews of pull requests
 - maintained by: @mdlincoln
-- PH email added as administrator as well
+- Login is limited to the technical team lead (for maintenance) and the finance manager (for paying occasional charges for build minutes, etc.)
+
 
 ## Twitter
 
