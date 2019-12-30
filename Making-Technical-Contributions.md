@@ -103,6 +103,27 @@ Clicking on this link will open up a temporary version of the _Programming Histo
 
 ![netlify url screenshot](https://user-images.githubusercontent.com/4392604/36358170-726cb126-14be-11e8-992f-45f3a55af27d.png)
 
+### Common Travis errors
+
+Most of the checks have self-explanatory error messages, but there are a few more confusing Jekyll errors that occur when you have errors in your YAML formatting:
+
+`YAML Exception reading ...: could not find expected ':' while scanning a simple key at line 10 column 1 `
+
+You probably forgot to put a colon `:` correctly in one of the lines in your YAML header.
+
+`YAML Exception reading ...: mapping values are not allowed in this context at line...`
+
+You have improperly indented one or more lines in the YAML header.
+
+`YAML Exception reading ...: (<unknown>): did not find expected key while parsing a block mapping at line...`
+
+You have incorrectly nested single and/or double quotes (`"`, `'`) in one of your YAML lines. This most often happens in the `title` or `abstract` sections. To avoid this, use the "pipe" syntax for adding in blocks of text that might contain double or single quotes:
+
+```
+abstract: |
+  Here's text with "quote marks anywhere we want
+```
+
 ### Adding a PR review
 
 If you're asked to review a PR, you can start the process by scrolling to the bottom of the pull request page and clicking the "Add your review" link. This will open up a page showing all of the changes in the pull request. Clicking the button "Review changes" will open a menu where you can add comments and choose the review type.
@@ -176,25 +197,6 @@ We use [Travis CI](https://travis-ci.org/) and [htmlproofer](https://github.com/
 ![travis build results screenshot](images/travis_build_error.png)
 
 If your build has an error, you can click on the "Details" button to view the build logs. If you scroll to the bottom, you'll see an error report that may list URLs that led to unresponsive pages. If you can see how to fix it, then do! Otherwise, one of the PH editors will help resolve the problem. All build and broken-link errors must be fixed before any changes can be merged in to the site.
-
-Most of the checks have self-explanatory error messages, but there are a few more confusing Jekyll errors that occur when you have errors in your YAML formatting:
-
-`YAML Exception reading ...: could not find expected ':' while scanning a simple key at line 10 column 1 `
-
-You probably forgot to put a colon `:` correctly in the YAML header
-
-`YAML Exception reading ...: mapping values are not allowed in this context at line...`
-
-You have improperly indented one or more lines in the YAML header
-
-`YAML Exception reading ...: (<unknown>): did not find expected key while parsing a block mapping at line...`
-
-You have incorrectly nested single and/or double quotes (`"`, `'`) in one of your YAML lines. This most often happens in the `title` or `abstract` sections. To avoid this, use the "pipe" syntax for adding in blocks of text that might contain double or single quotes:
-
-```
-abstract: |
-  Here's text with "quote marks anywhere we want
-```
 
 ### 5. Preview how your PR looks when built into HTML
 
