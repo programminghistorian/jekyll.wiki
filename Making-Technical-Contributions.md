@@ -177,6 +177,25 @@ We use [Travis CI](https://travis-ci.org/) and [htmlproofer](https://github.com/
 
 If your build has an error, you can click on the "Details" button to view the build logs. If you scroll to the bottom, you'll see an error report that may list URLs that led to unresponsive pages. If you can see how to fix it, then do! Otherwise, one of the PH editors will help resolve the problem. All build and broken-link errors must be fixed before any changes can be merged in to the site.
 
+Most of the checks have self-explanatory error messages, but there are a few more confusing Jekyll errors that occur when you have errors in your YAML formatting:
+
+`YAML Exception reading ...: could not find expected ':' while scanning a simple key at line 10 column 1 `
+
+You probably forgot to put a colon `:` correctly in the YAML header
+
+`YAML Exception reading ...: mapping values are not allowed in this context at line...`
+
+You have improperly indented one or more lines in the YAML header
+
+`YAML Exception reading ...: (<unknown>): did not find expected key while parsing a block mapping at line...`
+
+You have incorrectly nested single and/or double quotes (`"`, `'`) in one of your YAML lines. This most often happens in the `title` or `abstract` sections. To avoid this, use the "pipe" syntax for adding in blocks of text that might contain double or single quotes:
+
+```
+abstract: |
+  Here's text with "quote marks anywhere we want
+```
+
 ### 5. Preview how your PR looks when built into HTML
 
 _The Programming Historian_ repository is currently integrated with the static site building service [Netlify](https://www.netlify.com/). Much like the [Travis CI integration](https://programminghistorian.org/posts/infrastructure-at-ph) tests the internal and external linking structure of our site every time a new commit is pushed to the repository, Netlify offers a live web preview of pull requests and branches.
