@@ -46,6 +46,7 @@ This wiki contains Project Documentation for _The Programming Historian_, as wel
 * [[Communication Team]] - information on the role of the Communication Manager and its functions and responsibilities
 * [[Global Team]] - information on the Global Team and its functions and responsibilities
 
+@ handles for each team and the most up-to-date list of members can be found at [https://github.com/orgs/programminghistorian/teams/project-team/teams](https://github.com/orgs/programminghistorian/teams/project-team/teams).
 
 ## ProgHist Ltd
 
