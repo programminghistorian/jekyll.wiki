@@ -13,3 +13,12 @@ The Styleguide is available in English: https://programminghistorian.org/en/auth
 6 - That invoices are sent to the Finance Manager or their assignee.
 
 7 - That this policy be revisited once per year, or once item 1 above has been satisfied.
+
+---
+List of approved copyeditors. Email Adam Crymble for contact details (Managing Editors only)
+
+English
+
+- Anandi Silva Knuppel
+- Emma Battell Lowman
+- Adam Crymble
