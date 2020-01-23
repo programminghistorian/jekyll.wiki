@@ -10,7 +10,7 @@ The Styleguide is available in English: https://programminghistorian.org/en/auth
 
 5 - That the contact for the copyeditor will be the Managing Editor or their assignee.
 
-6 - That invoices are sent to the Finance Manager or their assignee.
+6 - That invoices are sent to the Finance Manager or their assignee using the programminghistorian.gmail.com email address.
 
 7 - That this policy be revisited once per year, or once item 1 above has been satisfied.
 
