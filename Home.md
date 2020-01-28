@@ -19,6 +19,7 @@ This wiki contains Project Documentation for _The Programming Historian_, as wel
 * [[Institutional Credit for Editorial Work]] - a page dedicated to helping Editors on the project get "credit" for their work.
 
 ## Finances
+* [[Spending-Requests]] - our policy on how to make a request to spend ProgHist Ltd funds.
 * [[Project Costs]] - information on things we pay for at present or would like to pay for.
 * [[Team Funding Capabilities]]
 * [[Funding Opportunities]] - a list of grant calls and funds we might approach.
