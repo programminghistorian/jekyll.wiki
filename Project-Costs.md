@@ -8,6 +8,10 @@
 
 * For year end account checking. A once-per-year cost.
 
+## Continuous development support
+
+* Netlify, projected between £0 and £6 per month, see [Service Integrations](https://github.com/programminghistorian/jekyll/wiki/Service-Integrations).
+
 # Nice to Have
 
 ## Stickers
