@@ -3,8 +3,7 @@
 The editorial board of _The Programming Historian_ strives to arrive at decisions via a gradual, [lazy consensus-like][apache] model.
 Under this governance approach, we do not hold formal votes.
 Rather, potential policy or work suggestions are welcomed on any one of our [venues for team discussion](#venues-for-discussion).
-Members who have a specific interest in an issue (whether in approval or in dissent) are expected to make their voice heard on one of these venues.
-If any team members object to a course of action, we will not move forward without addressing those objections.
+Members who have a specific interest in an issue (whether in approval or in dissent) are expected to make their voice heard on one of these venues. [Sub-teams](https://github.com/programminghistorian/jekyll/wiki#project-structure) are empowered to make decisions on behalf of the project (with the exception of policy level changes, see below), but must do so in a sufficiently transparent way that if any team members object to a course of action, we will not move forward without addressing those objections.
 Silence on a given issue is treated as assent.
 
 [apache]: https://community.apache.org/committers/lazyConsensus.html
