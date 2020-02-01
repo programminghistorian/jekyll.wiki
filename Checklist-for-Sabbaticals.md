@@ -4,4 +4,6 @@ The Programming Historian is pleased to offer the option of sabbaticals for edit
 - [ ] Indicate whether your sabbatical will mean you will be completely away from the project, or if you plan to participate in board meetings, or otherwise continue certain tasks.
 - [ ] Close out all open reviews and issues before you start your sabbatical, or (where possible) find someone to cover for you.
 - [ ] Set a reminder for yourself to check in with the rest of the editing team as your sabbatical comes to a close. 
-- [ ] If you decide to leave the editorial board completely, please let the rest of the team know in a timely manner.
+- [ ] If you decide to leave the proect team completely, please let the rest of the team know in a timely manner.
+
+Sabbaticals must be agreed in advance with the relevant Team Leaders, and must have defined beginning and end dates. Sabbaticals cannot be taken retrospectively. Members are reminded of the [[Privileges and Responsibilities of Membership]].
