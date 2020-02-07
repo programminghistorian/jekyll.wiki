@@ -80,7 +80,7 @@ Additional Google Groups for teams:
 - activities:
 	- @drjwbaker emails @jenniferisasi a list of supporters every Monday morning London time, @jenniferisasi then tweets the list Monday morning US central time
 	- @drjwbaker curates a list of supporters and shares it with @jenniferisasi on the ticket for the newsletters
-	- @amsichani to request list of 'Patron' tier supporters who can suggest lesson topics.
+	- @acrymble to request list of 'Patron' tier supporters who can suggest lesson topics.
 
 ## Paypal
 - purpose: accepting donations and processing Patreon
