@@ -11,7 +11,6 @@ Within 2 weeks of your joining, our current team will ensure that you have been 
 - [ ] Our Twitter team (@jenniferisasi)
 - [ ] Our Github Repository so you can upload materials to the site (@mdlincoln)
 - [ ] Our Skype group so that you can participate in our monthly calls (@amsichani)
-- [ ] We will also write a blog post welcoming you publicly to the team.
 - [ ] partner you with an existing editor to develop a 3 month plan so that you can acclimatise to the project.
 - [ ] invite you to become a 'member' of ProgHist Ltd, our not-for-profit company that administers the business end of the project.
 
