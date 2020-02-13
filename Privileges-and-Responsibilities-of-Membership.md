@@ -7,6 +7,8 @@ Membership of the *Programming Historian* project comes with the following expli
 * The right to participate in all decisions made by the Project Team, through Github or meetings
 * The right to publicly declare yourself a member of the project team, and to use that association in any job applications, grant applications, social media, public facing profiles, etc, as long as it is done in a manner that does not put the reputation of the project at risk or that has not specifically been requested by the team to cease.
 * The right to a sabbatical as per our Sabbatical guidelines
+* The support of ProgHist Ltd for publishing and maintaining the systems that support our journals.
+* The right to be treated fairly and with respect in all matters related to the project.
 
 # Responsibilities
 
