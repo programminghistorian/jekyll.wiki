@@ -31,7 +31,7 @@ This wiki contains Project Documentation for _The Programming Historian_, as wel
 * [[Admin-when-team-members-step-down]]
 * [[Managing-Editor-Handover]] - guidance for the transition between Managing Editors.
 * [[Checklist-for-Sabbaticals]] - for members of the editorial board considering a sabbatical from the project.
-* [[Additional Language Sub Teams Policy]] - information for anyone seeking to put together a new team focused on another language.
+* [[New Publications Policy]] - information for anyone seeking to put together a new team focused on another language.
 
 ## Project Management
 
