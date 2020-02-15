@@ -24,7 +24,7 @@ Human Resources
 - [[Admin-when-team-members-step-down]]
 - [[Managing-Editor-Handover]]
 - [[Checklist-for-Sabbaticals]]
-- [[Additional Language Sub Teams Policy]]
+- [[New Publications Policy]]
 
 Project Management
 - [[Meeting Report Template]]
