@@ -5,6 +5,7 @@ Technical Guidance
 - [[Service Integrations]]
 - [[Brand Guidelines]]
 - [[French Translation Documentation]]
+- [[Technical Tutorial on Translation Links]]
 
 Editorial Guidance
 - [[Copyeditors]]
