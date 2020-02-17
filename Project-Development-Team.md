@@ -3,7 +3,7 @@ The Project Development Team is responsible for project finances and team manage
 It consists of the following roles:
  - Finance Manager (James Baker) team lead
  - Team Development Manager (Adam Crymble)
- - Project Manager at Large (Anna-Maria Sichani)
+ - Project Manager at Large (Maria Jose Afanador Llach)
 
 # Role Descriptions:
 
