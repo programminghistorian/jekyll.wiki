@@ -9,6 +9,7 @@ This wiki contains Project Documentation for _The Programming Historian_, as wel
 * [[Creating Blog Posts]]
 * [[Service Integrations]] - a list of external services used in the running of the project, as well as details about those services and who administers them on behalf of the team.
 * [[Brand Guidelines]] - information on logos, fonts, titles, etc.
+* [[Retiring a Lesson from the Twitter Bot]] - Instructions for removing a lesson from the Twitter bot when a lesson must be retired. 
 
 ## Editorial Guidance
 * [[Copyeditors]] - information on hiring copyeditors for lessons (managing editors only).
