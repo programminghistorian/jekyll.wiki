@@ -1,4 +1,4 @@
-When a lesson is retired, its associated tweets must also be removed from the [spreadsheet](https://docs.google.com/spreadsheets/d/1o-C-3WwfcEYWipIFb112tkuM-XOI8pVVpA9_sag9Ph8/edit?usp=asogm&ouid=102286693470201049283). These edits should be made by the editor who merges the pull request to retire the lesson. Once the pull request is merged, the process for removing them is pretty straightforward:
+When a lesson is retired, its associated tweets must also be removed from the spreadsheet. These edits should be made by the editor who merges the pull request to retire the lesson. Once the pull request is merged, the process for removing them is pretty straightforward:
 
 1. On the spreadsheet, go to the tab for language of the publication from which the lesson is being retired. 
 2. Select the entire row of the lesson tweet that needs to be removed and copy it to your clipboard.
