@@ -6,6 +6,7 @@ Technical Guidance
 - [[Brand Guidelines]]
 - [[French Translation Documentation]]
 - [[Technical Tutorial on Translation Links]]
+- [[Retiring a Lesson from the Twitter Bot]]
 
 Editorial Guidance
 - [[Copyeditors]]
