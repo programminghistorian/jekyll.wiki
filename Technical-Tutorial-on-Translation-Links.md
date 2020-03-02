@@ -1,3 +1,4 @@
+_The intended audience of this guide is the technical team of *The Programming Historian*, so it assumes that you are already moderately familiar with Jekyll and understand our editorial & translation workflows. It may still be useful to outside readers._
 
 ## Setting Page Languages
 
