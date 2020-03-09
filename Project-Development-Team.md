@@ -13,7 +13,7 @@ The Finance Manager is responsible for establishing and managing the mechanisms 
 
 ## Team Development Manager
 
-The Team Development Manager is the human resources wing of the project, responsible for ensuring that everyone on the team is well supported and able to contribute actively in a way that works for them. This person will be responsible for "onboarding" new members of the team, and for helping them find tasks that let them build their autonomy and contribute to the project.
+The Team Development Manager is the human resources wing of the project, responsible for ensuring that everyone on the team is well supported and able to contribute actively in a way that works for them. This person will be responsible for "onboarding" new members of the team, and for helping them find tasks that let them build their autonomy and contribute to the project. They are also responsible for ensuring no member has more than three "roles" within the project.
 
 They will also be responsible for managing sabbatical checklists, re-integration after sabbaticals, and transitioning people off of the project due to retirement.
 
