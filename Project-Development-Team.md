@@ -11,6 +11,8 @@ It consists of the following roles:
 
 The Finance Manager is responsible for establishing and managing the mechanisms through which the project can raise funds to fulfill its mission. This person is also responsible for the dissemination of those funds in line with the law and the will of the project team.
 
+The Finance Manager also manages relationships with members of the [Institutional Partner Programme](https://programminghistorian.org/en/support-us#institutional-partner-programme), including requests for expert advice.
+
 ## Team Development Manager
 
 The Team Development Manager is the human resources wing of the project, responsible for ensuring that everyone on the team is well supported and able to contribute actively in a way that works for them. This person will be responsible for "onboarding" new members of the team, and for helping them find tasks that let them build their autonomy and contribute to the project. They are also responsible for ensuring no member has more than three "roles" within the project.
