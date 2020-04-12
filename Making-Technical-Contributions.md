@@ -103,6 +103,20 @@ Clicking on this link will open up a temporary version of the _Programming Histo
 
 ![netlify url screenshot](https://user-images.githubusercontent.com/4392604/36358170-726cb126-14be-11e8-992f-45f3a55af27d.png)
 
+### Checking Travis for errors
+
+When you create a pull request, [Travis CI](https://travis-ci.com) will build the code and check for errors in metadata or broken links. If your site passes, you will see the following in the status checks near the bottom of the PR page:
+
+![](https://user-images.githubusercontent.com/4392604/79075411-aa3e5c00-7cc0-11ea-818e-113a9cbeb2ac.png)
+
+However, if there is a problem, this check will show up as Failed. Click on "Details", and then click on "This build" on the following page:
+
+![](https://user-images.githubusercontent.com/4392604/79075415-af031000-7cc0-11ea-8487-ee41417bc0d9.png)
+
+Scroll to the bottom of the Travis report to see the listed errors:
+
+![](https://user-images.githubusercontent.com/4392604/79075418-b2969700-7cc0-11ea-8204-4194ab12f1d8.png)
+
 ### Common Travis errors
 
 Most of the checks have self-explanatory error messages, but there are a few more confusing Jekyll errors that occur when you have errors in your YAML formatting:
