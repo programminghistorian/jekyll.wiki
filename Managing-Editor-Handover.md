@@ -33,6 +33,9 @@ The Managing Editor's name and contact information are available on the followin
 * https://programminghistorian.org/en/author-guidelines
 * https://programminghistorian.org/es/guia-para-autores
 * https://programminghistorian.org/fr/consignes-auteurs
+* https://github.com/programminghistorian/jekyll/blob/gh-pages/assets/forms/Lesson.Query.Form.txt
+* https://github.com/programminghistorian/jekyll/blob/gh-pages/assets/forms/Formulario.Consulta.Leccion.txt
+* https://github.com/programminghistorian/jekyll/blob/gh-pages/assets/forms/Formulaire.Tutoriel.txt
 
 And Wikipedia:
 
