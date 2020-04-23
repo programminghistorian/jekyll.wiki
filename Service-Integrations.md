@@ -92,7 +92,7 @@ Additional Google Groups for teams:
 - maintained by: @mariajoafana, linked to programminghistorian@gmail.com account
 - notes: password same as gmail account
 
-## Offline Archive
-- purpose: archive of documents (e.g. bids or internal surveys) that we deem necessary to keep offline but to which the Editorial Board need periodic access (e.g. when writing bids, talks, or papers)
-- maintained by: @drjwbaker
-- note: listing of documents is at /archive/ and access requests can be made by contacting @drjwbaker.
+## Private repo for management of project and business documentation
+- purpose: archive of project (e.g. bids or internal surveys) and business (e.g. incorporation) documents that we deem necessary to keep private from the public but to which the Editorial Board need periodic access (e.g. when writing bids, talks, or papers) https://github.com/programminghistorian/project-and-business-archive
+- maintained by: @drjwbaker 
+- note: document containing sensitive and private financial information are held offline, a listing for which is at /project-and-business-archive/business/Finances/. Access requests can be made by contacting @drjwbaker.
