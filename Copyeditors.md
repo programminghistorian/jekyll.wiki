@@ -6,7 +6,7 @@ The Styleguide is available in English: https://programminghistorian.org/en/auth
 
 3 - That the Development Team will produce and maintain a list of approved copyeditors that Managing Editors can use to choose and engage a copyeditor for original lessons (translations are currently handled through a peer review process instead). ProgHist Directors and Members are encouraged to put themselves forward for inclusion on this list if they posess the relevant skills.
 
-4 - That rates for copyeditors must be agreed by the Finance Manager or their assignee in advance of agreeing to any work, and will need to be based on availability of funds. That this should not vary substantially from agreed rates set by the Society for Editors and Proofreaders (https://www.sfep.org.uk/resources/suggested-minimum-rates/). Local cost of living should be considered when setting rates, with an aim towards fairness. All quotes must be in GBP and payments will be made in GBP regardless of the local currency of the copyeditor.
+4 - That rates for copyeditors must be agreed by the Finance Manager or their assignee in advance of agreeing to any work, and will need to be based on availability of funds. That this should not vary substantially from agreed rates set by the Society for Editors and Proofreaders (https://www.sfep.org.uk/resources/suggested-minimum-rates/; https://www.the-efa.org/rates/). Local cost of living should be considered when setting rates, with an aim towards fairness. All quotes must be in GBP and payments will be made in GBP regardless of the local currency of the copyeditor.
 
 5 - That the contact for the copyeditor will be the Managing Editor or their assignee.
 
