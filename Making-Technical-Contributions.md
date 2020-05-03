@@ -138,6 +138,12 @@ abstract: |
   Here's text with "quote marks anywhere we want
 ```
 
+Also check to see that you are properly escaping quote marks when you use them in figure captions:
+
+```
+{% include figure.html caption="This caption contains \"quote\" marks" %}
+```
+
 ### Adding a PR review
 
 If you're asked to review a PR, you can start the process by scrolling to the bottom of the pull request page and clicking the "Add your review" link. This will open up a page showing all of the changes in the pull request. Clicking the button "Review changes" will open a menu where you can add comments and choose the review type.
