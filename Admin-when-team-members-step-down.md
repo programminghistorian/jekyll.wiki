@@ -1,6 +1,6 @@
 The following is a list of actions that need to be taken when a team member steps down from the project
 
-* Remove Google Groups access (@acrymble)
+* Remove Google Groups access (@jenniferisasi)
 * Remove Google Analytics access (@acrymble)
 * Remove Github Jekyll access (@mdlincoln)
 * Remove from ProgHist Ltd register of members (@drjwbaker)
