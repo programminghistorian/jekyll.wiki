@@ -7,9 +7,11 @@ _DATE_
 _YOUR REFERENCE, IF RELEVANT_
 
 ## TO
-  Attn: Dr James Baker
-  Director of Finance
-  ProgHist Ltd
+>   Attn: Dr James Baker
+
+>   Director of Finance
+
+>   ProgHist Ltd
 
 ## FROM
 _YOUR NAME AND ADDRESS_
