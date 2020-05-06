@@ -3,8 +3,8 @@ Anyone who needs to send an invoice to ProgHist Ltd for agreed services rendered
 ---
 
 # INVOICE
-_DATE_
-_YOUR REFERENCE, IF RELEVANT_
+> _DATE_
+> _YOUR REFERENCE, IF RELEVANT_
 
 ## TO
 >   Attn: Dr James Baker
