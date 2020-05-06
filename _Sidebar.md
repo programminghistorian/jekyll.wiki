@@ -19,6 +19,7 @@ Finances
 - [[Project Costs]]
 - [[Team Funding Capabilities]]
 - [[Funding Opportunities]]
+- [[Invoice Template]]
 
 Human Resources
 - [[Privileges-and-Responsibilities-of-Membership]]
