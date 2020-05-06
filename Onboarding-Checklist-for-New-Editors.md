@@ -6,7 +6,7 @@ Welcome to the Programming Historian Editorial Board. We're very pleased to have
 
 Within 2 weeks of your joining, our current team will ensure that you have been granted access to the following services used by the Project Team:
 
-- [ ] Our Google Group email so you can communicate with other editors (@acrymble)
+- [ ] Our Google Group email so you can communicate with other editors (@jenniferisasi)
 - [ ] Our Google Analytics account for monitoring web traffic (@acrymble)
 - [ ] Our Twitter team (@jenniferisasi)
 - [ ] Our Github Repository so you can upload materials to the site (@mdlincoln)
