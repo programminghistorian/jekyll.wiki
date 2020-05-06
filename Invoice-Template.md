@@ -6,16 +6,16 @@ Anyone who needs to send an invoice to ProgHist Ltd for agreed services rendered
 _DATE_
 _YOUR REFERENCE, IF RELEVANT_
 
-## TO:
+## TO
 Attn: Dr James Baker
 Director of Finance
 ProgHist Ltd
 
-## FROM:
+## FROM
 _YOUR NAME AND ADDRESS_
 
-## FOR:
+## FOR
 _DESCRIPTION OF AGREED SERVICE_
 
-## PAYMENT DETAILS:
+## PAYMENT DETAILS
 _YOUR BANK / PAYPAL / PAYMENT DETAILS_
