@@ -1,5 +1,7 @@
 1. Ensure that the only remaining Travis CI error is the missing DOI. All author, editor, reviewer, and translator information MUST be complete before requesting the DOI.
-2. The managing editor responsible for the Pull Request should send the following email to `library.cataloguing@sussex.ac.uk` cc-ing `Tim Haillay <t.haillay@sussex.ac.uk>` and `Annette Moore <a.moore@sussex.ac.uk>`:
+2. The managing editor responsible for the Pull Request should send the following email to `library.cataloguing@sussex.ac.uk` cc-ing `Tim Haillay <t.haillay@sussex.ac.uk>` and `Annette Moore <a.moore@sussex.ac.uk>` 
+
+   Using the subject line `Programming Historian DOI request`:
 
     >To Sussex Library Cataloging,
     >
@@ -19,7 +21,7 @@
     ```
 
 4. Once all checks have passed and the PR has been approved by relevant reviewers, merge the PR.
-5. Wait 5-10 minutes until you are able to load the new lesson at its public URL
+5. **VERY IMPORTANT**: _Wait 5-10 minutes_ until you are able to load the new lesson at its public URL. 
 6. Respond to Sussex's email:
 
     > The article with DOI 10.46430/phen0089 is now published. Please resubmit our publication XML to CrossRef:
