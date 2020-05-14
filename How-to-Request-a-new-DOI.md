@@ -24,7 +24,7 @@
 5. **VERY IMPORTANT**: _Wait 5-10 minutes_ until you are able to load the new lesson at its public URL. The XML is generated and published at the same time, and we need to make sure it's been updated publicly before moving on to the next step.
 6. Respond to Sussex's email:
 
-    > The article with DOI 10.46430/phen0089 is now published. Please resubmit our publication XML to CrossRef:
+    > The article with DOI [NEW DOI HERE] is now published. Please resubmit our publication XML to CrossRef:
     > - [PICK APPROPRIATE LANGUAGE LINK]
     > - https://programminghistorian.org/en/crossref.xml
     > - https://programminghistorian.org/es/crossref.xml
