@@ -1,4 +1,5 @@
 Technical Guidance
+- [[How to Request a New DOI]]
 - [[Making Technical Contributions]]
 - [[Requesting Translation Guidelines]]
 - [[Creating Blog Posts]]
