@@ -4,6 +4,7 @@ This wiki contains Project Documentation for _The Programming Historian_, as wel
 
 ## Technical Guidance
 
+* [[How to Request a new DOI]]
 * [[Making Technical Contributions]] to the website. This includes adding new pages, files, or otherwise adapting site content.
 * [[Requesting Translation Guidelines]]. Information on how to most efficiently and colleagially ask for help with translation of core site content.
 * [[Creating Blog Posts]]
