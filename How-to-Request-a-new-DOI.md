@@ -21,7 +21,7 @@
     ```
 
 4. Once all checks have passed and the PR has been approved by relevant reviewers, merge the PR.
-5. **VERY IMPORTANT**: _Wait 5-10 minutes_ until you are able to load the new lesson at its public URL. 
+5. **VERY IMPORTANT**: _Wait 5-10 minutes_ until you are able to load the new lesson at its public URL. The XML is generated and published at the same time, and we need to make sure it's been updated publicly before moving on to the next step.
 6. Respond to Sussex's email:
 
     > The article with DOI 10.46430/phen0089 is now published. Please resubmit our publication XML to CrossRef:
