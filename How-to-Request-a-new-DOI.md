@@ -1,5 +1,4 @@
-1. Ensure that the only remaining Travis CI error is the missing DOI. All author, editor, reviewer, and translator information MUST be complete before requesting the DOI.
-2. The managing editor responsible for the Pull Request should send the following email to `library.cataloguing@sussex.ac.uk` cc-ing `Tim Haillay <t.haillay@sussex.ac.uk>` and `Annette Moore <a.moore@sussex.ac.uk>` 
+1. The managing editor responsible for the Pull Request should send the following email to `library.cataloguing@sussex.ac.uk` cc-ing `Tim Haillay <t.haillay@sussex.ac.uk>` and `Annette Moore <a.moore@sussex.ac.uk>` 
 
    Using the subject line `Programming Historian DOI request`:
 
