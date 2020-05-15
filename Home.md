@@ -14,6 +14,7 @@ This wiki contains Project Documentation for _The Programming Historian_, as wel
 
 ## Editorial Guidance
 * [[Copyeditors]] - information on hiring copyeditors for lessons (managing editors only).
+* [[The Programming Historian Digital Object Identifier Policy (April 2020)]] - information on what DOIs are and our approach to them, including guidance on minor/major edits and in what cases they trigger new versions of articles, and in turn new DOIs.
 
 ## Social Guidance
 
