@@ -24,4 +24,4 @@
 - Changes to the arrangement or order of an article.
 - Replacement of datasets used in an article.
  
-*agreed with our DOI partner - [University of Sussex Library](https://www.sussex.ac.uk/library/) - in May 2020*
+*Agreed with our DOI partner - [University of Sussex Library](https://www.sussex.ac.uk/library/) - in May 2020*
