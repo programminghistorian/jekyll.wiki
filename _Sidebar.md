@@ -21,6 +21,7 @@ Finances
 - [[Team Funding Capabilities]]
 - [[Funding Opportunities]]
 - [[Invoice Template]]
+- [[ProgHist-services-to-Publications]]
 
 Human Resources
 - [[Privileges-and-Responsibilities-of-Membership]]
