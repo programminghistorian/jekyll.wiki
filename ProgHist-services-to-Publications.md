@@ -1,0 +1,19 @@
+This page is a record of the services provided by ProgHist Ltd to the various _Programming Historian_ publications. It is used to keep track of the status of any services already active or in the process of being implemented, to ensure all publications are offered all services, while recognizing that they may not all be able to accept them at the same time, for various valid reasons.
+
+# Services
+
+A services can be:
+* (declined) - refused by a publication team, with the right to revisit in future.
+* (in setup phase) - in the process of being established, pending work by the publication team
+* (waiting) - in the process of being established, pending work by the ProgHist team
+* (in testing) - currently functional but in a trial phase to work out any problelms
+* (operational) - fully functional and part of the normal workflows
+* (under review) - being considered for changes or possible retirement
+* (retired) - formerly used, but no longer part of the publication's services.
+
+
+## Paid Copyediting
+
+* English (operational)
+* Spanish (in setup phase)
+* French (in setup phase)
