@@ -14,8 +14,6 @@ The technical team holds monthly Skype calls organized by the team leads, who ar
 
 ## Issue triage workflow
 
-*draft policy to be presented to the full team 25 November 2019*
-
 ### General issue workflow
 
 1. If any member of the full editorial team opens an issue that has a technical component relating to the site's Jekyll code (particularly code in the _layouts or _includes folders), they must add the technical label to the lesson, and notify the technical team by including @programminghistorian/technical-team in the issue description. This does not mean that technical issues must be solved only by the technical team - if a member of the full editorial team is able to draft a PR to fix an issue, we will gladly review it!
