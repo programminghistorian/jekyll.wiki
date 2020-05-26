@@ -25,3 +25,9 @@ Translation is not purely a matter of converting lessons from English into anoth
 Some pages, text snippets, and messaging (particularly on the blog or social media channels) may include original messaging pertinent to a given language publication. These will be decided on a case-by-case basis, and will be used to encourage engagement with one's language community in appropriate ways, such as through marketing strategies tailored for different audiences.
 
 Anyone interested in proposing a new translation initiative is invited to contact our Global Lead https://programminghistorian.org/en/project-team in the first instance to discuss the idea informally. We look forward to hearing from you.
+
+--
+
+Information for the Project Team board upon deciding whether or not to take on a new publication:
+
+Agreed that new publications are great for the project but require a huge effort across all teams. Agreed that the remit for new publications falls with the Global Team but that all team leaders must sign off that their team can commit the necessary resources before any new publications are approved. This does not affect the Portuguese publication but will affect all future publications. Decision taken May 2020.
