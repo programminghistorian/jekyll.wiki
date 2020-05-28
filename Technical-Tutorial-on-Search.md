@@ -2,7 +2,7 @@
 
 *The intended audience of this guide is the technical team of The Programming Historian, so it assumes that you are already moderately familiar with Jekyll and understand our editorial & translation workflows. It may still be useful to outside readers.*
 
-**Initial Goals for Search Architecture**
+### Initial Goals for Search Architecture
 
 - Optimize for fast results and page loads
 - Functional for multiple languages
@@ -10,7 +10,7 @@
 - Not add considerably to site building times
 - Add as little JavaScript bloat as possible
 
-**Overview of Original Filter Architecture**
+### Overview of Original Filter Architecture
 
 Prior to building the search feature, all filtering on the `lesson-index.html` was handled by [List.js](https://listjs.com/), a Javascript package for sorting and filtering html lists. Much of this original architecture was built by Fred Gibbs, Brandon Walsh, and Matthew Lincoln (you can view the history of the file here [https://github.com/programminghistorian/jekyll/commits/gh-pages/js/lessonfilter.js](https://github.com/programminghistorian/jekyll/commits/gh-pages/js/lessonfilter.js)).
 
@@ -18,7 +18,7 @@ Using the class `list` on the lessons `ul` element, enabled the leveraging of Li
 
 List.JS does include the ability to do searching, and an example of implementing search with List.JS is available on this closed PR [https://github.com/programminghistorian/jekyll/pull/1720](https://github.com/programminghistorian/jekyll/pull/1720). However, this solution did not work well for fuzzy searching and did not allow us to display search results instead of abstracts. For that reason, we have decided to continue to keep the initial List.JS architecture, while building from it using [Lunr.JS](https://lunrjs.com/), a JavaScript library for full-text search in static sites. Lunr has extensive documentation and has been well maintained for a number of years. Nonetheless, hopefully this documentation will assist when inevitability in a few years we need to update the filter and search architecture. 
 
-**Generating Search Corpora**
+### Generating Search Corpora
 
 Lunr requires access to the initial documents (or in our case lessons) to build a search corpus. This currently happens in `search.json` in the layouts folder, which is used in each of the language folders in a second `search.json` file that contains:
 
@@ -50,13 +50,13 @@ In the layout search file, we currently generate the search corpus, using liquid
 ]
 ```
 
-*One thing to note is that we are currently saving the absolute url as our url value. If we change the formatting of URLs we may need to revisit some of the existing logic in `lessonfilter.js` .*
+*One thing to note is that we are currently saving the absolute url as our url value. If we change the formatting of URLs we may need to revisit some of the existing logic in `lessonfilter.js`.*
 
 If in the future we want to allow search by authors, all that would require is including the `page.authors` into our JSON. The output of this `search.json` is that on site build, we now have JSON files for lessons in each language, which are accessible at `[https://programminghistorian.org/{language}/search.json](https://programminghistorian.org/{language}/search.json)` . For an example, see [https://programminghistorian.org/fr/search.json](https://programminghistorian.org/fr/search.json). Once a new language is added to PH, a new `search.json` file must be added for the relevant corpus to be generated.
 
-**Generating Search Indices**
+### Generating Search Indices
 
-Once the corpora are generated, we can now start creating search indices. Most static sites using Lunr, generate the search index on site build. For a few reasons, we did not adopt that approach, including not wanting to add the necessary node modules and Rakefile to the main repository, and wanting to limit site build times (which are already quite long due to the translation looping logic). As an alternative, the code for building search indexes is housed in a separate repository, available here [search-index](https://github.com/programminghistorian/search-index). 
+Once the corpora are generated, we can now start creating search indices. Most static sites using Lunr generate their search index on site build. For a few reasons, we did not want to adopt that approach, including avoiding adding node modules and Rakefile to the main repository, and wanting to limit site build times (which are already quite long due to the translation looping logic). As an alternative, the code for building search indexes is housed in a separate repository, available here [search-index](https://github.com/programminghistorian/search-index). 
 
 This repository contains a small NodeJS application that uses the pre-built corpora to create separate index files for each language. The entirety of the code is in `index.js` and clocks in at 41 lines of code. Essentially the application reads in the required dependencies, and then loops through the corpora to create the index. If a new language is added, the new link to the corpora should be added to the `searchCorpora` variable.
 
@@ -69,20 +69,20 @@ In the loop, we use axios to get the json files, and then build the search index
 ```jsx
 let language = searchFile.split('/').reverse()[1];
 const idx = lunr((builder) => {
-            language != 'en' ? builder.use(lunr[language]) : null;
-            builder.ref('id');
-            builder.ref('url');
-            builder.field('title');
-            builder.field('body');
-            builder.metadataWhitelist = ['position']
+  language != 'en' ? builder.use(lunr[language]) : null;
+  builder.ref('id');
+  builder.ref('url');
+  builder.field('title');
+  builder.field('body');
+  builder.metadataWhitelist = ['position']
 
-            searchBuilder.forEach(function (doc) {
-                builder.add(doc)
-            }, builder)
-        });
+  searchBuilder.forEach(function (doc) {
+      builder.add(doc)
+  }, builder)
+});
 ```
 
-If the corpora is *not* in English, then we use lunr languages module for stemming and stop words. While Lunr does contain a multi-lingual module, we use the individual language module (so French or Spanish currently) specified by the corpora because our lessons are not mixed in their use of languages. For more information about how Lunr provides language support, see this documentation [https://lunrjs.com/guides/language_support.html](https://lunrjs.com/guides/language_support.html). Once the indices are created, we write them to file in the `indices/` folder as JSON files. 
+If the corpora is *not* in English, then we use Lunr languages module for stemming and stop words. While Lunr does contain a multi-lingual module, we use the individual language module (so French or Spanish currently) specified by the corpora because our lessons are not mixed in their use of languages. For more information about how Lunr provides language support, see this documentation [https://lunrjs.com/guides/language_support.html](https://lunrjs.com/guides/language_support.html). Once the indices are created, we write them to file in the `indices/` folder as JSON files. 
 
 To run this file locally, you can simply clone the repo, and run:
 
@@ -93,7 +93,7 @@ npm start
 
 Currently, we use TravisCI to run the app every night to regenerate the indices and store the Travis token in the Github repo.
 
-**Control Flow for Search Results and Filtering Lessons**
+### Control Flow for Search Results and Filtering Lessons
 
 Once the corpora and indices are generated, the remaining logic is used to control how lessons are displayed on the main page. This primarily involves three files: `lesson-index.html`, `lesson-describe.html`, and `lessonfilter.js`.
 
@@ -113,48 +113,48 @@ If the former is clicked, then the `'.filter'` code runs, checking if the button
 
 ```jsx
 if (filterType === 'activities') {
-      uri.removeSearch("topic")
-      uri.setSearch("activity", type)
-    } else {
-      uri.removeSearch("activity")
-      uri.setSearch("topic", type)
-    }
+  uri.removeSearch("topic")
+  uri.setSearch("activity", type)
+} else {
+  uri.removeSearch("activity")
+  uri.setSearch("topic", type)
+}
 
-    // returns the URI instance for chaining
-    history.pushState(stateObj, "", uri.toString());
-    // Use search to perform filtering
-    $("#search-button").click();
+// returns the URI instance for chaining
+history.pushState(stateObj, "", uri.toString());
+// Use search to perform filtering
+$("#search-button").click();
 ```
 
 Alternatively, if start searching is clicked, it loads in the corpus and index with the async `loadSearchData()` function, which also controls displaying the search input and button. It is crucial that this function be async for slower connections and for the pre-loader animation that runs if search is loaded from URI parameters.
 
 ```jsx
 // If search is true, load pre-loading graph to allow search results time to load
-    preloader.css('visibility', 'visible');
-    $('#search').val(search);
-    loadSearchData().then(() => {
-      preloader.fadeOut(1500);
-      $('#search-button').click();
-    });
+preloader.css('visibility', 'visible');
+$('#search').val(search);
+loadSearchData().then(() => {
+  preloader.fadeOut(1500);
+  $('#search-button').click();
+});
 ```
 
 Once the search data is loaded, the search input updates so that users can enter their terms, using either the enter key or the search button.
 
 Once a search term is entered or a filter button click, the `search-button` code block runs. First, it checks if the search string is empty or not.
 
-**If empty**, it removes search from the URI params and checks if filters are clicked or not (which is crucial for users pressing enter key with a empty search input). If the filters are clicked, the code filters `featureList` to display lessons that match the topic or activity, while also reseting search score to zero. Finally it calls the `applySortFromURI()` function to apply any sorting.
+*If empty*, it removes search from the URI params and checks if filters are clicked or not (which is crucial for users pressing enter key with a empty search input). If the filters are clicked, the code filters `featureList` to display lessons that match the topic or activity, while also reseting search score to zero. Finally it calls the `applySortFromURI()` function to apply any sorting.
 
 ```jsx
 featureList.filter((item) => {
-          item.values().score = 0;
+  item.values().score = 0;
 
-          let topicsArray = item.values().topics.split(/\s/);
-          let condition = params.topic ? topicsArray.includes(type) : item.values().activity == type;
-          return condition
+  let topicsArray = item.values().topics.split(/\s/);
+  let condition = params.topic ? topicsArray.includes(type) : item.values().activity == type;
+  return condition
 
-        });
+});
 
-        applySortFromURI(uri, featureList);
+applySortFromURI(uri, featureList);
 ```
 
 If no filters are clicked (along with an empty search input), then it simulates a reset filters button click. The `'#filter-none'` resets the search inputs, resets the URI parameters to default, resets featureList items' score to zero, and resets sorting to default by date.
