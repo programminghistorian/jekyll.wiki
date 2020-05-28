@@ -161,7 +161,7 @@ If no filters are clicked (along with an empty search input), then it simulates 
 
 Because we updating the html to display no search results and instead display original abstracts, we have to call `resetSearch()` twice to force the html refresh.
 
-However, **if the search string is entered**, then  ****`search-button` updates the URI to include the search string and calls `lunrSearch()` function (passing in the search string, index, corpus, featureList, and URI).  lunrSearch first passes the search string to the index to get lessons, and then combines the data from corpus and index, joining them on url (which is what we set as reference for Lunr when we generate the search index).
+However, *if the search string is entered*, then `search-button` updates the URI to include the search string and calls `lunrSearch()` function (passing in the search string, index, corpus, featureList, and URI).  lunrSearch first passes the search string to the index to get lessons, and then combines the data from corpus and index, joining them on url (which is what we set as reference for Lunr when we generate the search index).
 
 ```jsx
 // Get lessons that contain search string using lunr index
@@ -206,7 +206,7 @@ featureList.filter((item) => {
   });
 });
 ```
-The double return statements are crucial here because of the nature of filter (which won't update the results without a return). We use the `find()` method since we know that there will be only one match for each search result and item. We then check if the URI contains a filter parameter, and if it does we ensure that the search result and featureList item *also match* the filter condition. Any new filters added to our filtering logic will need to be included in `['topic', 'activity'].some()`. If there are no filters, we simply return the matches.
+The double return statements are crucial because of the nature of filter (which won't update the results without a return). We use the `find()` method since we know that there will be only one match for each search result and item. We then check if the URI contains a filter parameter, and if it does we ensure that the search result and featureList item *also match* the filter condition. Any new filters added to our filtering logic will need to be included in `['topic', 'activity'].some()`. If there are no filters, we simply return the matches.
 
 Finally, we update our sort to indicate we are sorting by search score and resort the featureList by search scores. We then hide the original abstracts and display the search result snippets.
 
