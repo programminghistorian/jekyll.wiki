@@ -182,16 +182,67 @@ However, **if the search string is entered**, then  ****`search-button` updates 
 ```jsx
 // Saves element name and results to array to be displayed once featureList is updated.
 elements.push({ 'elementName': elementName, 'innerResults': inner_results });
-    // Updates score element for search results
-    $(`span[id="${elementName}-score"]`).html(doc.score);
+// Updates score element for search results
+$(`span[id="${elementName}-score"]`).html(doc.score);
+```
+Next we filter featureList, checking if a filter has been checked and matching items in featureList to those in our search results (`docs`).
+
+```jsx
+// Filter featureList to only show items from search results and active filters
+const params = uri.search(true);
+let type = params.activity ? params.activity : params.topic;
+featureList.filter((item) => {
+  let topicsArray = item.values().topics.split(/\s/);
+  let condition = params.topic ? topicsArray.includes(type) : item.values().activity == type;
+  // return items in list that are in search results and filter if clicked
+  return docs.find((doc) => {
+    if (doc.title === item.values().title) {
+      // update score values for item
+      item.values().score = doc.score;
+      // Could simply to just do Object.keys(params) > 1 here but in case we add more URI values this will explicitly check for filters along with search
+      return ['topic', 'activity'].some(key => Object.keys(params).includes(key)) ? ((doc.title === item.values().title) && condition) : (doc.title === item.values().title);
+    }
+
+  });
+});
+```
+The double return statements are crucial here because of the nature of filter (which won't update the results without a return). We use the `find()` method since we know that there will be only one match for each search result and item. We then check if the URI contains a filter parameter, and if it does we ensure that the search result and featureList item *also match* the filter condition. Any new filters added to our filtering logic will need to be included in `['topic', 'activity'].some()`. If there are no filters, we simply return the matches.
+
+Finally, we update our sort to indicate we are sorting by search score and resort the featureList by search scores. We then hide the original abstracts and display the search result snippets.
+
+```jsx
+// Sort featureList by score
+featureList.sort('score', { order: "desc" });
+
+// Hide original abstracts and update Filtering to show number of results
+$('.abstract').css('display', 'none');
+$('#results-value').text($(this).text().split(' ')[0] + '(' + featureList.update().matchingItems.length + ')' + " ");
+$('#results-value').css('textTransform', 'uppercase');
+
+// Display updated search results
+elements.map((elm) => {
+  $(`p[id="${elm.elementName}-search_results"]`).css('display', '');
+  $(`p[id="${elm.elementName}-search_results"]`).html(elm.innerResults);
+});
 ```
 
-**Updated Guidelines for JavaScript Syntax**
+Overall, this control flow allows us to leverage the best aspects of Lunr (namely extensive search functionality) with the best of List.JS (seamlessly updating HTML lists).
 
-LongTerm Issues
+### Long-Term Maintenance
 
-[https://github.com/javve/list.js](https://github.com/javve/list.js)
+*Updated JavaScript Syntax Guidelines*
 
-build on commit vs build every night
+For future updates to this code base, use the following best practices:
 
-[https://github.com/weixsong/elasticlunr.js](https://github.com/weixsong/elasticlunr.js)
+- For variables, use either `let` or `const`
+- For event listeners on clicks, use `click` (rather than `on.('click')`) for `this` binding
+- For named functions, use `function NAME()` syntax
+- For JavaScript methods, use fat arrows (`=>`)
+
+These guidelines are intended for code consistency and are not firm rules.
+
+*Longer Term Issues*
+
+- List.JS is not actively maintained and may need to be replaced at some point [https://github.com/javve/list.js](https://github.com/javve/list.js)
+- Currently we rebuild search indices once a day, but we could use webhooks and a small app to push changes on commit
+- Instead of using Lunr, we could use ElasticLunr [https://github.com/weixsong/elasticlunr.js](https://github.com/weixsong/elasticlunr.js). The differences seem negligible given our uses and it's unclear if ElasticLunr is still being actively maintained. However, it would easily integrate with our current infrastructure.
