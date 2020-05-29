@@ -1,6 +1,13 @@
+## Purpose of this checklist
+
+This checklist is a GUIDELINES for use by anyone responsible for welcoming a new team member onto the project. It was originally written with lesson editors in mind. It therefore may need to be adjusted for people entering non-editing roles to ensure they have the training and support they need to become effective team members. Please use this in the spirit in which it was created rather than viewing it as a rigid set of rules.
+
+---
+
+
 ## Welcome
 
-Welcome to the Programming Historian Editorial Board. We're very pleased to have you on our team. We know that joining a new project and getting up to speed can be a challenge. So we've put together this information to help you get up to speed. It includes details of what we will do and a checklist of tasks you should complete, to make sure you know how to perform key tasks. We hope it won't take you very long and that this process will enable you to contribute your ideas and energy to their fullest.
+Welcome to the Programming Historian Project Team. We're very pleased to have you on our team. We know that joining a new project and getting up to speed can be a challenge. So we've put together this information to help you get up to speed. It includes details of what we will do and a checklist of tasks you should complete, to make sure you know how to perform key tasks. We hope it won't take you very long and that this process will enable you to contribute your ideas and energy to their fullest.
 
 ## What we will do
 
@@ -22,8 +29,8 @@ There are a few tasks you will need to perform to make sure you know how to use 
 
 - [ ] set up a GitHub account and inform @mdlincoln of your username (mandatory)
 - [ ] set up a twitter account (optional)
-- [ ] set up a Skype account and inform @amsichani (mandatory)
-- [ ] inform @acrymble of your Google-activated email (mandatory)
+- [ ] set up a Skype account and inform @mariajoafana (mandatory)
+- [ ] inform @acrymble and @jenniferisasi of your Google-activated email (mandatory)
 - [ ] write an email to the other editors using the Google group (say hello!) (mandatory)
 
 ### technical
