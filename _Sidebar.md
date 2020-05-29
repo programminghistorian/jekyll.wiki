@@ -11,6 +11,7 @@ Technical Guidance
 
 Editorial Guidance
 - [[Copyeditors]]
+- [[Training and Support for Editorial Work]]
 
 Social Guidance
 - [[Neutral-Political-Policy]]
