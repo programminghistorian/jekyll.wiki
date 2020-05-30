@@ -92,6 +92,25 @@ Create a directory for lessons and retired lessons, and add an empty file in the
 
 ## Create language logo and set theme color
 
+Once the language team has settled on a logo variant and a theme color, add the hexadecimal color code to `snippets.yml` under `background_color`
+
+Using that same color, go to the "ProgrammingHistorian logos" folder on the programminghistorian@gmail.com Google drive and make new copies of the source files, the logo with and without the URL.
+
+1. Adjust the filenames to match the naming convention of the other files
+2. Adjust the color, URL, and logo typography as needed
+3. Download the new files as SVG and save them in `/images/logos`
+
+## Add the new language to the RSS feed XML
+
+Edit `/feed.xml` and add ensure the new languages are included:
+
+```
+{% assign pages = site.pages | where:'layout','lesson'|  where:'lang', 'pt' | sort:'translation_date' | reverse %}
+{% for page in pages limit:10 %}
+    {% include feed-item.html %}
+{% endfor %}
+```
+
 ## Make pages public
 
 1. Add the language abbreviation to `available_languages`
