@@ -7,6 +7,7 @@ Technical Guidance
 - [[Brand Guidelines]]
 - [[French Translation Documentation]]
 - [[Technical Tutorial on Translation Links]]
+- [[Technical Tutorial on Setting Up a New Language]]
 - [[Retiring a Lesson from the Twitter Bot]]
 
 Editorial Guidance
