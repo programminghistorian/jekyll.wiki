@@ -90,6 +90,14 @@ Make the following edits to each file:
 
 Create a directory for lessons and retired lessons, and add an empty file in the retired folder called `.keep` which will make sure the new folders get commited. For PT, we created the directory structure: `/pt/licoes/retirado/.keep`. (If the PT team decides to change those directory names, make sure to change the entries in `_config.yml` to match their decisions.
 
+## Push core pages to `gh-pages` branch so language team can begin translation
+
+Once the previous changes are done, the translation team can begin to work on translating and renaming pages to their language.
+
+---
+
+The following changes can happen while translation is going on:
+
 ## Create language logo and set theme color
 
 Once the language team has settled on a logo variant and a theme color, add the hexadecimal color code to `snippets.yml` under `background_color`
@@ -115,8 +123,10 @@ Edit `/feed.xml` and add ensure the new languages are included:
 
 A dedicated lunr language stemmer needs to be added to the `/js/vendor` directory. Work with the technical team and consult the [[Technical Tutorial on Search]] for this step.
 
-## Make pages public
+---
+
+## FINALLY: Make pages public
 
 1. Add the language abbreviation to `available_languages`
 2. Edit `_config.yml` to remove the new language directory from the "excluded" paths. This means Jekyll will now attempt to build it.
-3. Ensure that all checks pass.
+3. Ensure that all checks pass. The first full build you try will probably have errors! Be patient 
