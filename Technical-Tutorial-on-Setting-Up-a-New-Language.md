@@ -111,6 +111,10 @@ Edit `/feed.xml` and add ensure the new languages are included:
 {% endfor %}
 ```
 
+## Enable full text search stemming support
+
+A dedicated lunr language stemmer needs to be added to the `/js/vendor` directory. Work with the technical team and consult the [[Technical Tutorial on Search]] for this step.
+
 ## Make pages public
 
 1. Add the language abbreviation to `available_languages`
