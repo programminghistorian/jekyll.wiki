@@ -8,6 +8,7 @@ Technical Guidance
 - [[French Translation Documentation]]
 - [[Technical Tutorial on Translation Links]]
 - [[Technical Tutorial on Setting Up a New Language]]
+- [[Technical Tutorial on Search]]
 - [[Retiring a Lesson from the Twitter Bot]]
 
 Editorial Guidance
