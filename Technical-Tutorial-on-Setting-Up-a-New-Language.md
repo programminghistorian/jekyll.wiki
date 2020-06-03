@@ -1,5 +1,20 @@
 For the purposes of this tutorial, we assume the new language is Portuguese, with the [ISO 639-1 2-letter language code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) `PT`
 
+## Create a tracking issue for technical tasks related to starting the language team:
+
+```
+This is a tracking ticket for [technical tasks related to starting the $$$ team](https://github.com/programminghistorian/jekyll/wiki/Technical-Tutorial-on-Setting-Up-a-New-Language).
+
+- [ ] Create new defaults in _config.yml 
+- [ ] Add new language line to all snippets
+- [ ] Copy core pages to the new language directory
+- [ ] Push core pages to gh-pages branch so language team can begin translation
+- [ ] Create language logo and set theme color
+- [ ] Add the new language to the RSS feed XML
+- [ ] Enable full text search stemming support
+- [ ] Make pages public
+```
+
 ## Create new defaults in `_config.yml`
 
 You must add three new scope entries:
