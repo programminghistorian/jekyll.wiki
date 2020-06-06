@@ -107,7 +107,7 @@ Create a directory for lessons and retired lessons, and add an empty file in the
 
 ## Push core pages to `gh-pages` branch so language team can begin translation
 
-Once the previous changes are done, the translation team can begin to work on translating and renaming pages to their language.
+Once the previous changes are done, the translation team can begin to work on translating and renaming pages to their language. They may submit PRs and merge them to `gh-pages` during this phase without affecting the public site, so not every single page needs to be translated and added in a single PR. All pages must be translated and merged to `gh-pages` before the final step where the pages are made public, however.
 
 ---
 
@@ -144,4 +144,4 @@ A dedicated lunr language stemmer needs to be added to the `/js/vendor` director
 
 1. Add the language abbreviation to `available_languages`
 2. Edit `_config.yml` to remove the new language directory from the "excluded" paths. This means Jekyll will now attempt to build it.
-3. Ensure that all checks pass. The first full build you try will probably have errors! Be patient and read the errors carefully. Recommend to do this step locally to clean up most major errors before opening up the pull request.
+3. Ensure that all checks pass. The first full build you try will probably have errors, particularly with incorrect links between the core pages! Be patient and read the errors carefully. Try to do this step locally first to clean up most major errors before opening up the pull request.
