@@ -37,9 +37,9 @@ The technical lead will take responsibility for assessing the issue with the res
 
 The technical team can allocate its limited bandwidth to approximately one high complexity site enhancement every four months. This current 4-month priority will be listed on this page. Other high-complexity feature requests will be closed and added to the backlog list on this page, to be reopened when there is capacity to manage them. Prioritizing these feature requests during 6-month sprints will be done in consultation with the full editorial team.
 
-## Winter 2020 priority
+## Fall 2020 Priority
 
-Lesson full-text search [#1018](https://github.com/programminghistorian/jekyll/issues/1018)
+TBD
 
 ## New feature backlog
 
@@ -47,3 +47,4 @@ Lesson full-text search [#1018](https://github.com/programminghistorian/jekyll/i
 2. strict liquid filtering [#1116](https://github.com/programminghistorian/jekyll/issues/1116)
 3. In-lesson navigation [#1023](https://github.com/programminghistorian/jekyll/issues/1023)
 4. Twitter bot and new languages [#1167](https://github.com/programminghistorian/jekyll/issues/1167)
+5. Integrated translation tracking software [#1571](https://github.com/programminghistorian/jekyll/issues/1571)
