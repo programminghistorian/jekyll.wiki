@@ -3,11 +3,10 @@ The technical team is responsible for maintaining and extending the technical in
 The technical team holds monthly Skype calls organized by the team leads, who are also responsible for tracking all tech team assignments and training other team members.
 
 ## Team Leads
-- Matthew Lincoln
+- Zoe LeBlanc
 
 ## Team members
 - Jennifer Isasi
-- Zoe LeBlanc
 - Sofia Papastamkou
 - Brandon Walsh
 - Anna-Maria Sichani
