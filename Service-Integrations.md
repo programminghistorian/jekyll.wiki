@@ -33,19 +33,19 @@ Additional Google Groups for teams:
 
 ## Travis CI
 - purpose: Dead link and YAML checking
-- maintained by: @mdlincoln
+- maintained by: @ZoeLeblanc
 - notes for transfer: No password needed. New admin would need to authorize Travis CI to access their GitHub account.
 
 ## Netlify
 - purpose: live web previews of pull requests
-- maintained by: @mdlincoln
+- maintained by: @ZoeLeblanc
 - Login is limited to the technical team lead (for maintenance) and the finance manager (for paying occasional charges for build minutes, etc.)
 
 
 ## Twitter
 
 - purpose: to tweet about news and content
-- maintained by @acrymble, @walshbr, @mdlincoln (administrators)
+- maintained by @acrymble, @walshbr (administrators)
 - All members of the editorial board should have tweeting access. contact @acrymble if you don't.
 - The account is linked to the following email: programminghistorian@gmail.com
 
