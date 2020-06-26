@@ -25,6 +25,7 @@ Additional Google Groups for teams:
 ## Directory of Open Access Journals (DOAJ)
 - purpose: to provide catalogue entries of lessons that can be added easily to library catalogues.
 - maintained by: @drjwbaker
+- notes: password held by @drjwbaker (@acrymble knows this as well). If you need to get in, do a password reset via programminghistorian@gmail.com.
 - notes for transfer
 1. March and September each year.
 2. Login in at [https://doaj.org/publisher/](https://doaj.org/publisher/) (linked to programminghistorian@gmail.com)
@@ -41,9 +42,7 @@ Additional Google Groups for teams:
 - maintained by: @ZoeLeblanc
 - Login is limited to the technical team lead (for maintenance) and the finance manager (for paying occasional charges for build minutes, etc.)
 
-
 ## Twitter
-
 - purpose: to tweet about news and content
 - maintained by @acrymble, @walshbr (administrators)
 - All members of the editorial board should have tweeting access. contact @acrymble if you don't.
@@ -76,7 +75,7 @@ Additional Google Groups for teams:
 ## Patreon
 - purpose: accepting donations
 - maintained by: @drjwbaker, linked to programminghistorian@gmail.com account
-- notes: password same as DOAJ (@acrymble knows this as well). Linked to Paypal for scheduled check out 5th of each month.
+- notes: password held by @drjwbaker (@acrymble knows this as well). If you need to get in, do a password reset via programminghistorian@gmail.com. Linked to Paypal for scheduled check out 5th of each month.
 - activities:
 	- @drjwbaker emails @jenniferisasi a list of supporters every Monday morning London time, @jenniferisasi then tweets the list Monday morning US central time
 	- @drjwbaker curates a list of supporters and shares it with @jenniferisasi on the ticket for the newsletters
@@ -85,7 +84,7 @@ Additional Google Groups for teams:
 ## Paypal
 - purpose: accepting donations and processing Patreon
 - maintained by: @drjwbaker, linked to programminghistorian@gmail.com account
-- notes: password held by @drjwbaker. If you need to get in, do a password reset via programminghistorian@gmail.com.
+- notes: password held by @drjwbaker (@acrymble knows this as well). If you need to get in, do a password reset via programminghistorian@gmail.com.
 
 ## YouTube 
 - purpose: publishing PH workshop video materials
