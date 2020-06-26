@@ -5,7 +5,7 @@ While the content of _The Programming Historian_ is tracked and hosted on GitHub
 - programminghistorian@gmail.com (please do not email this box as it is not monintored)
 - purpose: to provide a shared email box that these service integrations can be linked to.
 - maintained by @acrymble and linked to his phone number. Recovery email address is adam.crymble@gmail.com
-- at present the following people know the password: @acrymble, @drjwbaker, @walshbr, @amsichani, @mariajofana. Any team members who want to know please contact one of those people (you are all welcome to know it)
+- at present the following people know the password: @acrymble, @drjwbaker. Any team members who want to know please contact one of those people (you are all welcome to know it)
 
 ## Google Groups
 - Programminghistorian@googlegroups.com 
@@ -25,8 +25,8 @@ Additional Google Groups for teams:
 ## Directory of Open Access Journals (DOAJ)
 - purpose: to provide catalogue entries of lessons that can be added easily to library catalogues.
 - maintained by: @drjwbaker
-- notes: password held by @drjwbaker (@acrymble knows this as well). If you need to get in, do a password reset via programminghistorian@gmail.com.
-- notes for transfer
+- at present the following people know the password: @acrymble, @drjwbaker. Any team members who want to know please contact one of those people (you are all welcome to know it). If you need to get in, do a password reset via programminghistorian@gmail.com.
+- notes for transfer:
 1. March and September each year.
 2. Login in at [https://doaj.org/publisher/](https://doaj.org/publisher/) (linked to programminghistorian@gmail.com)
 3. Sort existing entries by date at DOAJ (e.g. [https://doaj.org/toc/2397-2068](https://doaj.org/toc/2397-2068)) and identify new lessons: for EN [https://programminghistorian.org/en/lessons/?sortType=date&sortOrder=desc](https://programminghistorian.org/en/lessons/?sortType=date&sortOrder=desc), for ES [https://programminghistorian.org/es/lecciones/?sortType=date&sortOrder=desc](https://programminghistorian.org/es/lecciones/?sortType=date&sortOrder=desc)
@@ -75,7 +75,8 @@ Additional Google Groups for teams:
 ## Patreon
 - purpose: accepting donations
 - maintained by: @drjwbaker, linked to programminghistorian@gmail.com account
-- notes: password held by @drjwbaker (@acrymble knows this as well). If you need to get in, do a password reset via programminghistorian@gmail.com. Linked to Paypal for scheduled check out 5th of each month.
+- at present the following people know the password: @acrymble, @drjwbaker. Any team members who want to know please contact one of those people (you are all welcome to know it). If you need to get in, do a password reset via programminghistorian@gmail.com.
+- Linked to Paypal for scheduled check out 5th of each month.
 - activities:
 	- @drjwbaker emails @jenniferisasi a list of supporters every Monday morning London time, @jenniferisasi then tweets the list Monday morning US central time
 	- @drjwbaker curates a list of supporters and shares it with @jenniferisasi on the ticket for the newsletters
@@ -84,7 +85,7 @@ Additional Google Groups for teams:
 ## Paypal
 - purpose: accepting donations and processing Patreon
 - maintained by: @drjwbaker, linked to programminghistorian@gmail.com account
-- notes: password held by @drjwbaker (@acrymble knows this as well). If you need to get in, do a password reset via programminghistorian@gmail.com.
+- at present the following people know the password: @acrymble, @drjwbaker. Any team members who want to know please contact one of those people (you are all welcome to know it). If you need to get in, do a password reset via programminghistorian@gmail.com.
 
 ## YouTube 
 - purpose: publishing PH workshop video materials
