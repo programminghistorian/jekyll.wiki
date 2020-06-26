@@ -17,6 +17,7 @@
 - Correcting errors in spelling or of fact.
 - Revising formatting.
 - Changes to article metadata (e.g. difficulty level).
+- Changes to code that are approximately at the same level as correcting a matter of spelling or fact in the text itself. 
 
 ### Examples of 'Major' Changes
 
