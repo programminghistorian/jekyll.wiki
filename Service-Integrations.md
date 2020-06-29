@@ -96,3 +96,8 @@ Additional Google Groups for teams:
 - purpose: archive of project (e.g. bids or internal surveys) and business (e.g. incorporation) documents that we deem necessary to keep private from the public but to which the Editorial Board need periodic access (e.g. when writing bids, talks, or papers) https://github.com/programminghistorian/project-and-business-archive
 - maintained by: @drjwbaker 
 - note: document containing sensitive and private financial information are held offline, a listing for which is at /project-and-business-archive/business/Finances/. Access requests can be made by contacting @drjwbaker.
+
+## [Companies House](https://ewf.companieshouse.gov.uk)
+- purpose: to update ProgHist Ltd listing (e.g. list of directors) and file accounts
+- maintained by: @drjwbaker
+- at present the following people know the password: @acrymble, @drjwbaker. Any ProgHist Ltd Directors who want to know please contact one of those people (you are all welcome to know it).
