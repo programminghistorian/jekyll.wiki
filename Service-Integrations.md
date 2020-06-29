@@ -98,6 +98,11 @@ Additional Google Groups for teams:
 - note: document containing sensitive and private financial information are held offline, a listing for which is at /project-and-business-archive/business/Finances/. Access requests can be made by contacting @drjwbaker.
 
 ## [Companies House](https://ewf.companieshouse.gov.uk)
-- purpose: to update ProgHist Ltd listing (e.g. list of directors) and file accounts
+- purpose: to update ProgHist Ltd listing (e.g. list of directors) and file accounts with Companies House (UK)
+- maintained by: @drjwbaker
+- at present the following people know the password: @acrymble, @drjwbaker. Any ProgHist Ltd Directors who want to know please contact one of those people (you are all welcome to know it).
+
+## [Charity Commission](https://apps.charitycommission.gov.uk/outreach/RegistrationLanding.ofml)
+- purpose: to register as a charity in the UK
 - maintained by: @drjwbaker
 - at present the following people know the password: @acrymble, @drjwbaker. Any ProgHist Ltd Directors who want to know please contact one of those people (you are all welcome to know it).
