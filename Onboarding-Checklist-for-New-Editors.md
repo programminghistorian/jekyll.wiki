@@ -16,7 +16,7 @@ Within 2 weeks of your joining, our current team will ensure that you have been 
 - [ ] Our Google Group email so you can communicate with other editors (@jenniferisasi)
 - [ ] Our Google Analytics account for monitoring web traffic (@acrymble)
 - [ ] Our Twitter team (@jenniferisasi)
-- [ ] Our Github Repository so you can upload materials to the site (@mdlincoln)
+- [ ] Our Github Repository so you can upload materials to the site (@ZoeLeBlanc)
 - [ ] Our Skype group so that you can participate in our monthly calls (@amsichani)
 - [ ] partner you with an existing editor to develop a 3 month plan so that you can acclimatise to the project.
 - [ ] invite you to become a 'member' of ProgHist Ltd, our not-for-profit company that administers the business end of the project.
@@ -27,7 +27,7 @@ There are a few tasks you will need to perform to make sure you know how to use 
 
 ### communication
 
-- [ ] set up a GitHub account and inform @mdlincoln of your username (mandatory)
+- [ ] set up a GitHub account and inform @ZoeLeBlanc of your username (mandatory)
 - [ ] set up a twitter account (optional)
 - [ ] set up a Skype account and inform @mariajoafana (mandatory)
 - [ ] inform @acrymble and @jenniferisasi of your Google-activated email (mandatory)
