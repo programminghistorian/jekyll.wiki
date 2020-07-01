@@ -12,5 +12,6 @@ This page contains a non-exhausting set of calls that are or may be of interest 
 * Arts and Humanities Research Council - Special Call UK-US. £80,000. The Arts and Humanities Research Council invites applications for its partnership development grants under the UK-US collaboration for digital scholarship in cultural institutions programme. These support innovative research development activities between teams in the UK and US that have the potential to deliver a transformational impact on digital methods and research in museums and cognate cultural institutions such as libraries, galleries and archives. (not yet announced).
 * Lynn Grundy Memorial Trust. £500. The Lynne Grundy Memorial Trust invites applications for its grants. These support research projects in the disciplines of Old English, Anglo Saxon and humanities computing. April deadline.
 
-US
+## US
 * Andrew Mellon Foundation - supported Open Library of Humanities in the past (https://github.com/programminghistorian/jekyll/issues/1691)
+* Arcadia Fund - Supporting open access (https://www.arcadiafund.org.uk/grants/open-access/)
