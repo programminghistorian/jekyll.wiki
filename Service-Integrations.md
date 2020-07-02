@@ -44,8 +44,8 @@ Additional Google Groups for teams:
 
 ## Twitter
 - purpose: to tweet about news and content
-- maintained by @acrymble, @walshbr (administrators)
-- All members of the editorial board should have tweeting access. contact @acrymble if you don't.
+- maintained by @jenniferisasi, @walshbr (administrators)
+- All members of the editorial board can have tweeting access. contact @jenniferisasi if you want access.
 - The account is linked to the following email: programminghistorian@gmail.com
 
 ## Twitter bot
