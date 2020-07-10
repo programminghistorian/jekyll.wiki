@@ -20,10 +20,10 @@ The logo font is "Crete Round" (https://www.fontsquirrel.com/fonts/crete-round).
 
 The key colours of the project are:
 
-Dark Grey: #444444
-Teal (French): #3d7c81
-Dark Blue (Spanish): #535d7f
+* Dark Grey: #444444
+* Teal (French): #3d7c81
+* Dark Blue (Spanish): #535d7f
+* Mustard (Portuguese): #d6b664
 
 Additional colours that work well with the palatte:
 Magenta: #882b4f
-Mustard: #d6b664
