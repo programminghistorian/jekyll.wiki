@@ -40,7 +40,7 @@ Let's make the change. In this case, I open up the markdown file: `research.md` 
 
 ![fig3](https://user-images.githubusercontent.com/3834704/32020693-0ae7ebe4-b99f-11e7-8592-7b11132b844b.png)
 
-Now I click the "edit" button to make my edits. In this case, I am adding in the coordinates for our managing editor's e-mail address. 
+Now I click the "edit" button (the pencil in recent versions of the interface) to make my edits. In this case, I am adding in the coordinates for our managing editor's e-mail address. 
 
 I then scroll down, and I can put information on the changes. Note that my title refers to the Issue #, and my extended description provides further detail.
 
@@ -95,11 +95,11 @@ We now have a pull request! The next steps will be standardized:
 * Reviews will be carried out. A language-team member will make note of the changes and begin to stage their own changes.
 * Other team members might weigh in and ask for further changes.
 
-To look at your changes online, scroll to the bottom of the pull request page and click the "Show all checks" link. In the list of checks, you should see one called **deploy/netlify**.
+To look at your changes online, scroll to the bottom of the pull request page and click the "Show all checks" link. In the list of checks, you should see several for Netlify. One of the Netlify options should be called **deploy/netlify**.
 
 ![netlify check link](https://user-images.githubusercontent.com/4392604/36358190-c3d15de6-14be-11e8-9485-683d161e0e97.png)
 
-Clicking on this link will open up a temporary version of the _Programming Historian_ site hosted on <netlify.com> based on your pull request. Note that the URL will show the number of the pull request:
+Clicking on the "details" link in this row will open up a temporary version of the _Programming Historian_ site hosted on <netlify.com> based on your pull request. Note that the URL will show the number of the pull request:
 
 ![netlify url screenshot](https://user-images.githubusercontent.com/4392604/36358170-726cb126-14be-11e8-992f-45f3a55af27d.png)
 
@@ -109,7 +109,7 @@ When you create a pull request, [Travis CI](https://travis-ci.com) will build th
 
 ![](https://user-images.githubusercontent.com/4392604/79075411-aa3e5c00-7cc0-11ea-818e-113a9cbeb2ac.png)
 
-However, if there is a problem, this check will show up as Failed. Click on "Details", and then click on "This build" on the following page:
+However, if there is a problem, this check will show up as Failed. Click on "Details", and then click on "the build" on the following page:
 
 ![](https://user-images.githubusercontent.com/4392604/79075415-af031000-7cc0-11ea-8487-ee41417bc0d9.png)
 
@@ -119,7 +119,7 @@ Scroll to the bottom of the Travis report to see the listed errors:
 
 ### Common Travis errors
 
-Most of the checks have self-explanatory error messages, but there are a few more confusing Jekyll errors that occur when you have errors in your YAML formatting:
+Most of the checks have self-explanatory error messages, and many of them will refer to a broken link that has gone stale since last uploading files. But there are a few more confusing Jekyll errors that occur when you have errors in your YAML formatting:
 
 `YAML Exception reading ...: could not find expected ':' while scanning a simple key at line 10 column 1 `
 
@@ -216,7 +216,7 @@ We use [Travis CI](https://travis-ci.org/) and [htmlproofer](https://github.com/
 
 ![travis build results screenshot](images/travis_build_error.png)
 
-If your build has an error, you can click on the "Details" button to view the build logs. If you scroll to the bottom, you'll see an error report that may list URLs that led to unresponsive pages. If you can see how to fix it, then do! Otherwise, one of the PH editors will help resolve the problem. All build and broken-link errors must be fixed before any changes can be merged in to the site.
+If your build has an error, you can click on the "Details" button and then "the build" to view the build logs (see above for screenshots). If you scroll to the bottom, you'll see an error report that may list URLs that led to unresponsive pages. If you can see how to fix it, then do! Otherwise, one of the PH editors will help resolve the problem. All build and broken-link errors must be fixed before any changes can be merged in to the site.
 
 ### 5. Preview how your PR looks when built into HTML
 
@@ -224,7 +224,7 @@ _The Programming Historian_ repository is currently integrated with the static s
 
 The site is currently mirrored at the address <http://ph-dev.netlify.com>. Any branches or pull requests are deployed on custom-named subdomains. For example, if you have opened a pull request with the number #123, then the live preview will be published at <http://deploy-preview-123--ph-dev.netlify.com>. 
 
-You don't need to memorize this pattern, however. If you open a new pull request, you will see a panel below the comments section that displays the status of Travis CI and Netlify builds. To open the Netlify build, click on "Show all checks", and then click on the "Details" link for the Netlify check:
+You don't need to memorize this pattern, however. If you open a new pull request, you will see a panel below the comments section that displays the status of Travis CI and Netlify builds. To open the Netlify build, click on "Show all checks", and then click on the "Details" link for the Netlify check. There might be several options for Netlify, but you want the one that reads "deploy/netlify":
 
 <img width="795" alt="screen shot 2017-08-23 at 1 50 30 pm" src="https://user-images.githubusercontent.com/4392604/29637799-1f69f100-880a-11e7-9def-a13a34e9b15a.png">
 
