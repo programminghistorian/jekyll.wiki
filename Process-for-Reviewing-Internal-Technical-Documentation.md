@@ -13,6 +13,9 @@ But by far the most difficult changes will be those that come from outside the t
 2. Any icon changes or more minor changes to the interface should be noted in the running text.
 3. Any substantial changes to the interface probably require a new screenshot. Otherwise, older screenshots can probably still serve.
 
-It's probably a good idea to review these pages once annually. 
+It's probably a good idea to review these pages once annually. If pressed for time, that particular page could be broken up into two tasks and assigned to different people:
+
+1. "Editing the site using GitHub through responding to a review"
+2.  "developing this site locally" through the end
 
 Technical documentation last reviewed by @walshbr 7/10/2020
