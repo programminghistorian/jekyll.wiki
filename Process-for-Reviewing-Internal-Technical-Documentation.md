@@ -15,4 +15,4 @@ But by far the most difficult changes will be those that come from outside the t
 
 It's probably a good idea to review these pages once annually. 
 
-Pages last reviewed by @walshbr 7/10/2020
+Technical documentation last reviewed by @walshbr 7/10/2020
