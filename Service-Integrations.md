@@ -1,5 +1,8 @@
 While the content of _The Programming Historian_ is tracked and hosted on GitHub, we do use several non-GitHub services to aid our editorial and publishing process.
 
+## Github Jekyll repository
+- purpose: the home of our code base
+- maintained by @ZoeLeblanc (please update details of who else has admin rights).
 
 ## Gmail
 - programminghistorian@gmail.com (please do not email this box as it is not monintored)
@@ -11,16 +14,20 @@ While the content of _The Programming Historian_ is tracked and hosted on GitHub
 - Programminghistorian@googlegroups.com 
 - purpose: for internal emails only for members of the editorial board
 - Connected to programminghistorian@gmail.com account.
-- maintained by @jenniferisasi.
+- maintained by @jenniferisasi. @joshuaGOB has admin rights.
 
 Additional Google Groups for teams:
 - PH-development-team@googlegroups.com
-- purpose: for internal emails of Project Development Team
-- maintained by @acrymble.
+- purpose: for internal emails of Project Development Team (no longer used)
+- maintained by @acrymble. 
 
 - PH-English@googlegroups.com
 - purpose: for internal emails of English Publication
 - maintained by @svmelton.
+
+## Google Analytics
+- purpose: traffic monitoring statistics
+- maintained by @acrymble and @JoshuaGOB is also an admin. All team members are granted view access to this service during onboarding.
 
 ## Directory of Open Access Journals (DOAJ)
 - purpose: to provide catalogue entries of lessons that can be added easily to library catalogues.
