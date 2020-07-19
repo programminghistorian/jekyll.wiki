@@ -17,3 +17,7 @@ A services can be:
 * English (operational)
 * Spanish (in setup phase)
 * French (in setup phase)
+
+## Bug Testing
+
+* English (in testing)
