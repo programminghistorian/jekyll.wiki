@@ -13,7 +13,7 @@ Welcome to the Programming Historian Project Team. We're very pleased to have yo
 
 Within 2 weeks of your joining, our current team will ensure that you have been granted access to the following services used by the Project Team:
 
-- [ ] Our Google Group email so you can communicate with other editors (@jenniferisasi)
+- [ ] Our Google Group email so you can communicate with other editors (@JoshuaGOB)
 - [ ] Our Google Analytics account for monitoring web traffic (@JoshuaGOB)
 - [ ] Our Twitter team (@jenniferisasi)
 - [ ] Our Github Repository so you can upload materials to the site (@ZoeLeBlanc)
