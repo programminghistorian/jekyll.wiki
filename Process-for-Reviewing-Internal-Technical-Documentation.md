@@ -6,6 +6,8 @@ Of our technical documentation, these pages are the most likely to require updat
 * https://github.com/programminghistorian/jekyll/wiki/Technical-Tutorial-on-Search
 * https://github.com/programminghistorian/jekyll/wiki/Technical-Tutorial-on-Setting-Up-a-New-Language
 * https://github.com/programminghistorian/jekyll/wiki/Technical-Tutorial-on-Translation-Links
+* https://github.com/programminghistorian/jekyll/blob/gh-pages/_layouts/crossref.xml
+* https://github.com/programminghistorian/jekyll/wiki/How-to-Request-a-new-DOI
 
 But by far the most difficult changes will be those that come from outside the team, as when the GitHub interface changed. The most likely page to need review, then, is the "Making Technical Contributions" wiki - https://github.com/programminghistorian/jekyll/wiki/Making-Technical-Contributions. When reviewing them for necessary updates, these principles should be kept in mind. 
 
