@@ -19,15 +19,17 @@ The Communication Manager is in charge of:
   * improve its usability
 * Ensure the multilingual setup of the communication strategies 
 * Edit The Programming Historian Wikipedia page
+* The form and content of the website
 
-## Twitter Developer
+## Team Development Manager
 
-The Twitter developer is responsible for maintaining the automated presence of The Programming Historian on Twitter. This includes:
+The Team Development Manager is the human resources wing of the project, responsible for ensuring that everyone on the team is well supported and able to contribute actively in a way that works for them. This person will be responsible for "onboarding" new members of the team (except for new publications, which are the remit of the 'new publications manager'), and for helping them find tasks that let them build their autonomy and contribute to the project. They are also responsible for ensuring no member has more than two "roles" within the project.
 
-* Maintaining the codebase
-* Monitoring the logs for errors
-* Troubleshooting problems
-* Adapting the code for new features, such as the inclusion of future translations
+They will also be responsible for managing sabbatical checklists, re-integration after sabbaticals, and transitioning people off of the project due to retirement.
+
+## Project Manager at Large
+
+The role of the Project Manager at Large is to keep the team focused on achieving its goals. In practical terms this involves running the bi-monthly Skype calls of the project team, and ensuring open tickets are actioned efficiently and in a reasonable time span. Their job includes identifying a need for extra support or assigning unassigned tickets to someone on the team for actioning. This vital role ensures that we continue to meet our objectives and work efficiently as a team. This is a monthly task.
 
 
 ## Education Manager
@@ -46,9 +48,9 @@ The Education Manager is responsible for the overall educational aspects of The 
 We have traditionally made these 1-year roles, from June to June. The following people have acted in the signaled capacity in the Communications Team and may be consulted for advice:
 * Communication Manager
   * Jennifer Isasi (April 2019- ) 
-* Twitter Developer 
-  * Brandon Walsh (June 2019- )
 * Education Manager 
   * Anna-Maria Sichani (June 2019- ) 
-* Research Impact Manager
-  * vacant as of June 2019
+* Team Development Manager
+  * Adam Crymble
+* Project Manager at Large
+  * Maria José Afanador Llach
