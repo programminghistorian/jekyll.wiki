@@ -66,7 +66,7 @@ Additional Google Groups for teams:
 
 ## Twitter bot
 - purpose: Pre-compose tweets
-- maintained by: @walshbr (with @mdlincoln and @jerielizabeth as collaborators on Heroku account)
+- maintained by: @walshbr (with the programming historian gmail account as owner/backup login)
 - notes for transfer: App is hosted at Heroku, which requires a Heroku account (currently linked to the Programming Historian gmail). The app uses Twitter credentials (the ProgHist Twitter account) as well as a Google Sheets keychain that exists can generated from the Google Cloud Console - instructions on the repo for [the Programming Historian Bot](https://github.com/programminghistorian/proghistbot). New admin would need to generate new custom keychain for Google Sheets, and ensure they have push privileges to Heroku.
 
 ## Google Analytics
