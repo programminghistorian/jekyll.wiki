@@ -41,7 +41,6 @@ Project Management
 Project Structure
 - [[Editorial Team]]
 - [[Technical Team]]
-- [[Project Development Team]]
 - [[Communication Team]]
 - [[Global Team]]
 
