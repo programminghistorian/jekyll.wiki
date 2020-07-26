@@ -18,6 +18,7 @@
 - Revising formatting.
 - Changes to article metadata (e.g. difficulty level).
 - Changes to code that are approximately at the same level as correcting a matter of spelling or fact in the text itself. 
+- Pointing to solutions that will allow users of more recent operating systems to follow an older lesson (see for example [this issue](https://github.com/programminghistorian/jekyll/issues/1669)).
 
 ### Examples of 'Major' Changes
 
