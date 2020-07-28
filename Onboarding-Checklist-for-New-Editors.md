@@ -27,10 +27,10 @@ There are a few tasks you will need to perform to make sure you know how to use 
 
 ### communication
 
-- [ ] set up a GitHub account and inform @ZoeLeBlanc of your username (mandatory)
+- [ ] set up a GitHub account and inform @JoshuaGOB of your username (mandatory)
 - [ ] set up a twitter account (optional)
-- [ ] set up a Skype account and inform @mariajoafana (mandatory)
-- [ ] inform @acrymble and @jenniferisasi of your Google-activated email (mandatory)
+- [ ] set up a Skype account and inform @JoshuaGOB (mandatory)
+- [ ] inform @JoshuaGOB of your Google-activated email (mandatory)
 - [ ] write an email to the other editors using the Google group (say hello!) (mandatory)
 
 ### technical
