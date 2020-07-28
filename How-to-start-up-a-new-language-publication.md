@@ -16,7 +16,8 @@ In order to start a new language publication, there are a number of administrati
 * provide shadowing opportunities to all incoming editors
 * create a logo for the publication -- see  [Brand guidelines](https://github.com/programminghistorian/jekyll/wiki/Brand-Guidelines)
 * decide on colour-scheme (sympathetic with our existing colour scheme).
-* be aware of [ProgHist services to Publications](https://github.com/programminghistorian/jekyll/wiki/ProgHist-services-to-Publications ) 
+* be aware of [ProgHist services to Publications](https://github.com/programminghistorian/jekyll/wiki/ProgHist-services-to-Publications)
+* review existing sponsorship/support sources to be included in our [Support Us](https://github.com/programminghistorian/jekyll/blob/3d83e9340b509852a5cad9db3bbfca1f94006768/en/support-us.md)  
 
 ## Technical tasks (in collaboration with the Technical team)
 [Technical Tutorial on Setting up a new language](https://github.com/programminghistorian/jekyll/wiki/Technical-Tutorial-on-Setting-Up-a-New-Language)
