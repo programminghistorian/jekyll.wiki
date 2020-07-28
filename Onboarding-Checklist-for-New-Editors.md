@@ -16,7 +16,7 @@ Within 2 weeks of your joining, our current team will ensure that you have been 
 - [ ] Our Google Group email so you can communicate with other editors (@JoshuaGOB)
 - [ ] Our Google Analytics account for monitoring web traffic (@JoshuaGOB)
 - [ ] Our Twitter team (@jenniferisasi)
-- [ ] Our Github Repository so you can upload materials to the site (@ZoeLeBlanc)
+- [ ] Our Github Repository so you can upload materials to the site (@JoshuaGOB)
 - [ ] Our Skype group so that you can participate in our monthly calls (@JoshuaGOB - who will pass your details on to the relevant team member)
 - [ ] partner you with an existing editor to develop a 3 month plan so that you can acclimatise to the project.
 - [ ] invite you to become a 'member' of ProgHist Ltd, our not-for-profit company that administers the business end of the project.
