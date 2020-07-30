@@ -14,6 +14,7 @@ Technical Guidance
 Editorial Guidance
 - [[Copyeditors]]
 - [[Training and Support for Editorial Work]]
+- [[The-Programming-Historian-Digital-Object-Identifier-Policy-(April-2020)]]
 
 Social Guidance
 - [[Neutral-Political-Policy]]
