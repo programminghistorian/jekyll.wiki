@@ -4,12 +4,18 @@ We congratulate you on your appointment to our international and multilingual te
 
 ## Our History
 
-Programming Historian was founded in 2008 by William J. Turkel as a series of how-to lessons focused on Python programming for historical research. It was written in response to Dan Cohen and Roy Rozensweig's 'Digital History' book, which helped historians in the early new millennium to get history on the web. Turkel recognized that it was also important to teach historians how to get that same material off the web, and to work with it at scale. His blog, "Digital History Hacks" was the first home of the Programming Historian back in c. 2008. In 2011 the project expanded and has now become a series of Four academic journals of methodology in digital history (English, Spanish, French, Portuguese). These journals are supported by a publisher wing of the project which provides technical, financial, legal, and communication support.
+Programming Historian was founded in 2008 by William J. Turkel as a series of how-to lessons focused on Python programming for historical research. It was written in response to Dan Cohen and Roy Rozensweig's 'Digital History' book, which helped historians in the early new millennium to get history on the web. Turkel recognized that it was also important to teach historians how to get that same material off the web, and to work with it at scale. His blog, "Digital History Hacks" was the first home of the Programming Historian back in c. 2008. In 2011 the project expanded and has now become a series of Four academic journals of methodology in digital history (English, Spanish, French, Portuguese). 
+
+## How our Project Works
+
+Each journal is run by a Managing Editor (ME) who works with a larger team of editors to solicit and edit content for their journal. You can find out more about your ME and the members of your journal on the [Project Team](https://programminghistorian.org/en/project-team) page of our website. These teams have editorial independence over publication decisions (within the limits of the law), but must follow our [editorial guidelines](https://programminghistorian.org/en/editor-guidelines) at all times, including our peer review guidelines and our [safe spaces](https://programminghistorian.org/en/editor-guidelines#safe-spaces) and [anti-harassment](https://programminghistorian.org/en/editor-guidelines#anti-harassment-policy) policies.
+
+
+These journals are supported by a publisher wing of the project which provides technical, financial, legal, and communication support. We attract more than 2 million readers per year, from around the world.
 
 Most people on the team are involved with only 1 or 2 aspects. No one is involved in everything, and we encourage all new members to focus their energy on one thing and do it well.
 
 
- It focused heavily on the Python programming language and was published open access as a Network in Canadian History & Environment (NiCHE) ‘Digital Infrastructure’ project. In 2012, The Programming Historian expanded its editorial team and launched as an open access peer reviewed scholarly journal of methodology for digital historians. In 2016 we added a Spanish Language publication to the initial English-language publication and in 2017 started publishing translated lessons under the title Programming Historian en español. In 2018 we hosted our first Spanish-language writing workshop, issued a call for new lessons in Spanish, and began to plan for translating lessons into English. In the same year we added a French language publication and launched Programming Historian en français in 2019.
 
 
 
