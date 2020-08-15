@@ -50,16 +50,22 @@ We have also developed step-by-step instructions for adding material to the webs
 
 Our website files can be found on Github: https://github.com/programminghistorian/jekyll and this is where we make all changes to the site. In order to ensure that you understand this process of making changes, we ask all new editors to add themselves to our [Project Team](https://programminghistorian.org/en/project-team) page. This involves adding your details to the [/data/ph_authors.yml](https://github.com/programminghistorian/jekyll/blob/gh-pages/_data/ph_authors.yml) file, copying the format used by other editors. You should also find a square black and white avatar/photo of yourself (.png). Resize this to roughly 300px square. You should then submit a single pull request containing both the changes to ph_authors.yml and your photo. Full details are available on the '[Making Technical Contributions](https://github.com/programminghistorian/jekyll/wiki/Making-Technical-Contributions)' page and any member of our team is happy to help you if you get stuck. Please take the initiative to do this task yourself, as soon as you are able. Someone will check over your pull request and help you resolve any issues with it.
 
+## Additional Training & Building your Confidence
+
+Over the years we've identified a series of best practices for editors, which we have put into a series of short training videos. We encourage you to watch these and come back to them as needed:
+
+- '[Finding Peer Reviewers for Technical Tutorials](https://www.youtube.com/watch?v=jp0yCePvX-k)' - 5:06
+- '[Approaching Peer Reviewers for Technical Tutorials](https://www.youtube.com/watch?v=lNxuXd12jsA)' - 9:06
 
 
+## A Final Meeting
 
+Once you have uploaded your information to the Project Team page, and have had a chance to shadow a lesson with an established author, you should contact your ME and either the Team Development Manager (existing publications) or the New Publications Manager (publications in setup) for a final virtual meeting to establish a 3-month plan for your involvement in the project. This is a chance to ask any outstanding questions and to share your goals with Programming Historian so that we can make sure you're able to contribute effectively and in a way that works best for you.
 
-### The Culture of the Project
-
-We have invited you to join the team because we value your opinions. We encourage all of our editors to contribute to discussions on github or via email, and to civilly express their views, even if they disagree with any or all other members. This right to express one's opinions is central to our project. Please take this to heart.
 
 
 ---
+
 
 # Shadowing the Editorial Process
 
