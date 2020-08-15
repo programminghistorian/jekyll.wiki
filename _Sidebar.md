@@ -1,3 +1,7 @@
+Training
+- [[Onboarding-Process-for-New-Editors]]
+- [[Leading-a-Shadowing-process]]
+
 Technical Guidance
 - [[How to Request a New DOI]]
 - [[Making Technical Contributions]]
@@ -29,7 +33,6 @@ Finances
 
 Human Resources
 - [[Privileges-and-Responsibilities-of-Membership]]
-- [[Onboarding-Process-for-New-Editors]]
 - [[Admin-when-team-members-step-down]]
 - [[Managing-Editor-Handover]]
 - [[Checklist-for-Sabbaticals]]
