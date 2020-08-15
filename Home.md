@@ -31,7 +31,7 @@ This wiki contains Project Documentation for _The Programming Historian_, as wel
 ## Human Resources
 
 * [[Privileges-and-Responsibilities-of-Membership]]
-* [[Onboarding-Checklist-for-New-Editors]] - if you are new to the project, please read this checklist and perform the tasks.
+* [[Onboarding-Process-for-New-Editors]] - if you are new to the project, please read this checklist and perform the tasks.
 * [[Admin-when-team-members-step-down]]
 * [[Managing-Editor-Handover]] - guidance for the transition between Managing Editors.
 * [[Checklist-for-Sabbaticals]] - for members of the editorial board considering a sabbatical from the project.
