@@ -29,7 +29,7 @@ Finances
 
 Human Resources
 - [[Privileges-and-Responsibilities-of-Membership]]
-- [[Onboarding-Checklist-for-New-Editors]]
+- [[Onboarding-Process-for-New-Editors]]
 - [[Admin-when-team-members-step-down]]
 - [[Managing-Editor-Handover]]
 - [[Checklist-for-Sabbaticals]]
