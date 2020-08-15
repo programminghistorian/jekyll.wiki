@@ -3,9 +3,7 @@ Training
 - [[Leading-a-Shadowing-process]]
 
 Technical Guidance
-- [[How to Request a New DOI]]
 - [[Making Technical Contributions]]
-- [[Requesting Translation Guidelines]]
 - [[Creating Blog Posts]]
 - [[Service Integrations]]
 - [[Brand Guidelines]]
@@ -16,11 +14,13 @@ Technical Guidance
 - [[Retiring a Lesson from the Twitter Bot]]
 
 Editorial Guidance
+- [[How to Request a New DOI]]
 - [[Copyeditors]]
 - [[Training and Support for Editorial Work]]
 - [[The-Programming-Historian-Digital-Object-Identifier-Policy-(April-2020)]]
 
 Social Guidance
+- [[Requesting Translation Guidelines]]
 - [[Neutral-Political-Policy]]
 - [[Institutional Credit for Editorial Work]]
 
