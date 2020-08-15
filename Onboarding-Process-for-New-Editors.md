@@ -63,26 +63,3 @@ Over the years we've identified a series of best practices for editors, which we
 Once you have uploaded your information to the Project Team page, and have had a chance to shadow a lesson with an established author, you should contact your ME and either the Team Development Manager (existing publications) or the New Publications Manager (publications in setup) for a final virtual meeting to establish a 3-month plan for your involvement in the project. This is a chance to ask any outstanding questions and to share your goals with Programming Historian so that we can make sure you're able to contribute effectively and in a way that works best for you.
 
 You are always welcome to request additional meetings and to express your wish to expand or change your role within the project. We look forward to working with you for many years, and want you to feel empowered to set your own course for your time with us. Again, welcome to the project, and thanks for joining our team.
-
-
-
----
-
-
-# Shadowing the Editorial Process
-
-These guidelines are recommendations for editors who are mentoring/shadowing a peer review.
-
-
-
-1. The more experienced editor and the shadowee should have a conversation before beginning that outlines the expectations and needs of both sides. Different people may prefer different approaches. For example, some shadowees may like to watch and be cc'd into correspondence. Others may prefer the chance to take the lead, with comments and interjections from their more experienced colleague. There is no one approach, and the conversation will help you decide what will work best for you.
-
-2. Shadowees may not be used to being in the position of power during a peer review process. Guidance on managing that responsibility should be welcome.
-
-3. Choosing peer reviewers can be difficult for new editors. A good shadowing experience should include a discussion as well as tips on how to best identify suitable peer reviewers, and how to approach them effectively. Shadowees should be reassured that they will probably not know peer reviewers personally, but need to feel comfortable approaching them.
-
-4. Shadowees may have concerns or questions about tone or style. They may not be sure how often or how much to post. It is a good idea to discuss this with them, pointing to examples of other reviews as necessary.
-
-5. Troubleshooting technical issues can be difficult. Make sure you discuss who the shadowee can turn to for support if they are editing a lesson and run into trouble.
-
-6. After the shadowing experience is over, we recommend that both parties discuss the process and learn from each other how they could strengthen the experience in future. This is also a good time to ask further questions.
