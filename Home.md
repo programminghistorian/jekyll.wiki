@@ -11,20 +11,20 @@ Resources for new editors and those supporting them:
 
 ## Technical Guidance
 
-* [[How to Request a new DOI]]
-* [[Making Technical Contributions]] to the website. This includes adding new pages, files, or otherwise adapting site content.
-* [[Requesting Translation Guidelines]]. Information on how to most efficiently and colleagially ask for help with translation of core site content.
+* [[Making Technical Contributions]] to the website. This includes adding new pages, files, or otherwise adapting site content
 * [[Creating Blog Posts]]
 * [[Service Integrations]] - a list of external services used in the running of the project, as well as details about those services and who administers them on behalf of the team.
 * [[Brand Guidelines]] - information on logos, fonts, titles, etc.
 * [[Retiring a Lesson from the Twitter Bot]] - Instructions for removing a lesson from the Twitter bot when a lesson must be retired. 
 
 ## Editorial Guidance
+* [[How to Request a new DOI]]
 * [[Copyeditors]] - information on hiring copyeditors for lessons (managing editors only).
 * [[The Programming Historian Digital Object Identifier Policy (April 2020)]] - information on what DOIs are and our approach to them, including guidance on minor/major edits and in what cases they trigger new versions of articles, and in turn new DOIs.
 
 ## Social Guidance
 
+* [[Requesting Translation Guidelines]]. Information on how to most efficiently and colleagially ask for help with translation of core site content.
 * [[Neutral-Political-Policy]] - guidance on our policies regarding political or cultural statements.
 * [[Institutional Credit for Editorial Work]] - a page dedicated to helping Editors on the project get "credit" for their work.
 
