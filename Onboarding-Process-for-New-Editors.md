@@ -62,6 +62,8 @@ Over the years we've identified a series of best practices for editors, which we
 
 Once you have uploaded your information to the Project Team page, and have had a chance to shadow a lesson with an established author, you should contact your ME and either the Team Development Manager (existing publications) or the New Publications Manager (publications in setup) for a final virtual meeting to establish a 3-month plan for your involvement in the project. This is a chance to ask any outstanding questions and to share your goals with Programming Historian so that we can make sure you're able to contribute effectively and in a way that works best for you.
 
+You are always welcome to request additional meetings and to express your wish to expand or change your role within the project. We look forward to working with you for many years, and want you to feel empowered to set your own course for your time with us. Again, welcome to the project, and thanks for joining our team.
+
 
 
 ---
