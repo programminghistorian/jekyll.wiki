@@ -1,3 +1,19 @@
+Welcome, bienvenidas, bienvenue, bem-vinda, to the Programming Historian project.
+
+We congratulate you on your appointment to our international and multilingual team. This page is designed to help you integrate into the project. This includes learning how our editorial processes work, introducing you to the different parts of the team and the functions they serve, and providing you with a way to ask questions and build your skills so that you can contribute to our world class efforts.
+
+## Our History
+
+Programming Historian was founded in 2008 by William J. Turkel as a series of how-to lessons focused on Python programming for historical research. It was written in response to Dan Cohen and Roy Rozensweig's 'Digital History' book, which helped historians in the early new millennium to get history on the web. Turkel recognized that it was also important to teach historians how to get that same material off the web, and to work with it at scale. His blog, "Digital History Hacks" was the first home of the Programming Historian back in c. 2008. In 2011 the project expanded and has now become a series of Four academic journals of methodology in digital history (English, Spanish, French, Portuguese). These journals are supported by a publisher wing of the project which provides technical, financial, legal, and communication support.
+
+Most people on the team are involved with only 1 or 2 aspects. No one is involved in everything, and we encourage all new members to focus their energy on one thing and do it well.
+
+
+ It focused heavily on the Python programming language and was published open access as a Network in Canadian History & Environment (NiCHE) ‘Digital Infrastructure’ project. In 2012, The Programming Historian expanded its editorial team and launched as an open access peer reviewed scholarly journal of methodology for digital historians. In 2016 we added a Spanish Language publication to the initial English-language publication and in 2017 started publishing translated lessons under the title Programming Historian en español. In 2018 we hosted our first Spanish-language writing workshop, issued a call for new lessons in Spanish, and began to plan for translating lessons into English. In the same year we added a French language publication and launched Programming Historian en français in 2019.
+
+
+
+
 ## Purpose of this checklist
 
 This checklist is a GUIDELINES for use by anyone responsible for welcoming a new team member onto the project. It was originally written with lesson editors in mind. It therefore may need to be adjusted for people entering non-editing roles to ensure they have the training and support they need to become effective team members. Please use this in the spirit in which it was created rather than viewing it as a rigid set of rules.
