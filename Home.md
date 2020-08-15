@@ -54,7 +54,6 @@ Resources for new editors and those supporting them:
 
 * [[Technical Team]] - information on the Technical Team and its functions and responsibilities
 * [[Editorial Team]] - information on the Editorial Team and its functions and responsibilities
-* [[Project Development Team]] - information on the Project Development Team and its functions and responsibilities
 * [[Communication Team]] - information on the role of the Communication Manager and its functions and responsibilities
 * [[Global Team]] - information on the Global Team and its functions and responsibilities
 
