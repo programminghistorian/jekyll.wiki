@@ -23,17 +23,21 @@ Most people join the Programming Historian team as an editor for one of our publ
 
 We recognize that most editors are participating voluntarily in the project, so we do our best to make sure that your role is well defined, the processes are clear and easy to use, and that you are not asked to take on more than you have time or energy to commit to. If at any point you are unsure of how to do something or think that something is designed in a confusing or inefficient way, please raise it with your ME who can feed back to the relevant team members about an improvement.
 
-As a growing international project operating entirely remotely, we also have to ensure that everyone understands their responsibilities and that we can work together efficiently across timezones. Your ME will be relying on you to conduct the peer review process fairly and efficiently. Your authors and reviewers will to be looking to you for a positive experience without undue delays or long periods of no communication. Everyone has times when other things get in the way and they can't focus as much on the project as they would like. To acknowledge this we have a '[Sabbatical](https://github.com/programminghistorian/jekyll/wiki/Checklist-for-Sabbaticals)' option that allows you to step away from the project for a defined period. 
+As a growing international project operating entirely remotely, we also have to ensure that everyone understands their responsibilities and that we can work together efficiently across timezones. Your ME will be relying on you to conduct the peer review process fairly and efficiently. Your authors and reviewers will to be looking to you for a positive experience without undue delays or long periods of no communication. Everyone has times when other things get in the way and they can't focus as much on the project as they would like. To acknowledge this we have a '[Sabbatical](https://github.com/programminghistorian/jekyll/wiki/Checklist-for-Sabbaticals)' option that allows you to step away from the project for a defined period. Many of our members also find it helpful to set a particular day of the week that they attend to Programming Historian duties (Friday is popular). You may find that helpful for you too.
 
 If you are not on sabbatical, we will expect all members to adhere to our [Privileges and Responsibilities of Membership](https://github.com/programminghistorian/jekyll/wiki/Privileges-and-Responsibilities-of-Membership) which provide clear guidelines on responsiveness, and how we will manage members who have disappeared or fallen out of contact. Please keep in mind that we do not share an office, so we can't use the visual cues that might be more obvious in a traditional setting. If we don't hear from you, we can't tell if you're working on something or if you've disappeared completely. That's why it's extra important that you communicate periods of unavailability to your ME so that s/he can ensure we are able to continue to offer our authors and fellow volunteers a good experience. We find it excruciatingly awkward to send emails to our volunteers who have gone missing without telling anyone. Please help us avoid those awkward experiences by letting us know if and when you will need help covering a task. It is ALWAYS better to ask for help than to struggle on your own.
 
+## Your First Month
 
+In your first few weeks as a Programming Historian editor, there are a few tasks we need to complete to make sure you have access to all of the systems we use to administer the journal you'll be working on, and to make sure you have had a chance to learn how everything works. When you are invited to the project your ME will put you in touch with either the [Team Development Manager](https://programminghistorian.org/en/project-team) (for existing publications) or the [New Publications Manager](https://programminghistorian.org/en/project-team) (for teams in the setup phase).
 
+This person will arrange a virtual meeting with you to collect the following information:
 
+- Your Google enabled Email Address
+- Your Github username (for contributing to our website)
+- Your Skype username (for our meetings)
 
-Most people on the team are involved with only 1 or 2 aspects. No one is involved in everything, and we encourage all new members to focus their energy on one thing and do it well.
-
-
+This person will also introduce you to someone who you can 'shadow' (watch and learn) during a live peer review process. This will let you learn how they manage the editorial process from start to finish, including working with authors and reviewers, and overcoming challenging situations if they arise. We will work with you to ensure you are partnered with someone who speaks a language you know well. Please note that English editors tend not to work on much translation so if your role is primarily to work on translations then it may not be appropriate to shadow an English editor.
 
 
 
@@ -54,8 +58,6 @@ Welcome to the Programming Historian Project Team. We're very pleased to have yo
 Within 2 weeks of your joining, our current team will ensure that you have been granted access to the following services used by the Project Team:
 
 - [ ] Our Google Group email so you can communicate with other editors (@JoshuaGOB)
-- [ ] Our Google Analytics account for monitoring web traffic (@JoshuaGOB)
-- [ ] Our Twitter team (@jenniferisasi)
 - [ ] Our Github Repository so you can upload materials to the site (@JoshuaGOB)
 - [ ] Our Skype group so that you can participate in our monthly calls (@JoshuaGOB - who will pass your details on to the relevant team member)
 - [ ] partner you with an existing editor to develop a 3 month plan so that you can acclimatise to the project.
