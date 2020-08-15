@@ -10,9 +10,9 @@ If you have been asked to let someone 'shadow' you during an editorial peer revi
 
 4. Shadowees may not be used to being in the position of power during a peer review process. Guidance on managing that responsibility should be welcome. If they have experienced the dreaded '[reviewer 2](https://amlbrown.com/2015/11/10/how-not-to-be-reviewer-2/)' in the past, they may think this is what peer review is or should be. They should be helped to see the benefits of a more collegial approach to peer review.
 
-5. Choosing peer reviewers can be difficult for new editors. A good shadowing experience should include a discussion as well as tips on how to best identify suitable peer reviewers, and how to approach them effectively. Shadowees should be reassured that they will probably not know peer reviewers personally, but need to feel comfortable approaching them.
+5. Choosing peer reviewers can be difficult for new editors. A good shadowing experience should include a discussion as well as tips on how to best identify suitable peer reviewers, and how to approach them effectively. To make this easier we have produced two short videos on how one might approach peer reviewers: [Finding Peer Reviewers](https://www.youtube.com/watch?v=jp0yCePvX-k) and [Approaching Peer Reviewers](https://www.youtube.com/watch?v=lNxuXd12jsA). Shadowees should be reassured that they will probably not know peer reviewers personally, but need to feel comfortable approaching them.
 
-6. Shadowees may have concerns or questions about tone or style. They may not be sure how often or how much to post. It is a good idea to discuss this with them, pointing to examples of other reviews as necessary.
+6. Shadowees may have concerns or questions about tone or style. They may not be sure how often or how much to post. It is a good idea to discuss this with them, pointing to examples of other reviews as necessary. It may help to direct them to one of your past peer reviews that you think went well so they can see how the whole process unfolded.
 
 7. Troubleshooting technical issues can be difficult. Make sure you discuss who the shadowee can turn to for support if they are editing a lesson and run into trouble.
 
