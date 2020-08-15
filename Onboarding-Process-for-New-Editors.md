@@ -6,6 +6,10 @@ We congratulate you on your appointment to our international and multilingual te
 
 Programming Historian was founded in 2008 by [William J. Turkel](https://history.uwo.ca/People/Faculty/turkel.html) as a series of how-to lessons focused on Python programming for historical research. It was written in response to Dan Cohen and Roy Rozensweig's '[Digital History](http://chnm.gmu.edu/digitalhistory/)' book, which helped historians in the early new millennium to get history on the web. Turkel recognized that it was also important to teach historians how to get that same material off the web, and to work with it at scale. His blog, "[Digital History Hacks](http://digitalhistoryhacks.blogspot.com/)" was the first home of the Programming Historian back in c. 2008. In 2011 the project expanded and has now become a series of Four academic journals of methodology in digital history (English, Spanish, French, Portuguese). 
 
+![](https://programminghistorian.org/images/logos/ph-en.svg)
+![](https://programminghistorian.org/images/logos/ph-es.svg)
+![](https://programminghistorian.org/images/logos/ph-fr.svg)
+
 ## How our Project Works
 
 Each journal is run by a Managing Editor (ME) who works with a larger team of editors to solicit and edit content for their journal. You can find out more about your ME and the members of your journal on the [Project Team](https://programminghistorian.org/en/project-team) page of our website. These teams have editorial independence over publication decisions (within the limits of the law), but must follow our [editorial guidelines](https://programminghistorian.org/en/editor-guidelines) at all times, including ensuring reviewers follow our [peer review guidelines](https://programminghistorian.org/en/reviewer-guidelines) and our [safe spaces](https://programminghistorian.org/en/editor-guidelines#safe-spaces) and [anti-harassment](https://programminghistorian.org/en/editor-guidelines#anti-harassment-policy) policies.
