@@ -4,11 +4,8 @@ We congratulate you on your appointment to our international and multilingual te
 
 ## Our History
 
-Programming Historian was founded in 2008 by [William J. Turkel](https://history.uwo.ca/People/Faculty/turkel.html) as a series of how-to lessons focused on Python programming for historical research. It was written in response to Dan Cohen and Roy Rozensweig's '[Digital History](http://chnm.gmu.edu/digitalhistory/)' book, which helped historians in the early new millennium to get history on the web. Turkel recognized that it was also important to teach historians how to get that same material off the web, and to work with it at scale. His blog, "[Digital History Hacks](http://digitalhistoryhacks.blogspot.com/)" was the first home of the Programming Historian back in c. 2008. In 2011 the project expanded and has now become a series of Four academic journals of methodology in digital history (English, Spanish, French, Portuguese). 
+Programming Historian was founded in 2008 by [William J. Turkel](https://history.uwo.ca/People/Faculty/turkel.html) as a series of how-to lessons focused on Python programming for historical research. It was written in response to Dan Cohen and Roy Rozensweig's '[Digital History](http://chnm.gmu.edu/digitalhistory/)' book, which helped historians in the early new millennium to get history on the web. Turkel recognized that it was also important to teach historians how to get that same material off the web, and to work with it at scale. His blog, "[Digital History Hacks](http://digitalhistoryhacks.blogspot.com/)" was the first home of the Programming Historian back in c. 2008. In 2011 the project expanded and has now become a series of Four academic journals of methodology in digital history ([English](https://programminghistorian.org/en/), [Spanish](https://programminghistorian.org/es/), [French](https://programminghistorian.org/fr/), Portuguese). 
 
-![](https://programminghistorian.org/images/logos/ph-en.svg)
-![](https://programminghistorian.org/images/logos/ph-es.svg)
-![](https://programminghistorian.org/images/logos/ph-fr.svg)
 
 ## How our Project Works
 
