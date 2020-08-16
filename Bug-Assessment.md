@@ -15,11 +15,13 @@ Bug ticket closed
 
 5) That invoices are sent to the Finance Manager or their assignee using the programminghistorian@gmail.com email address. All invoices must have the title of the lesson on them.
 
-6 - That this workflow be revisited at least once per year at the ProgHist Ltd AGM.
+6) That this workflow be revisited at least once per year at the ProgHist Ltd AGM.
+
+---
 
 List of approved copyeditors. Email Adam Crymble for contact details (Managing Editors only)
 
-English & French
+## English & French
 
-    Marie-Christine Boucher 
+* Marie-Christine Boucher 
 
