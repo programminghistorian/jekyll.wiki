@@ -10,7 +10,7 @@ Workflow:
 
 3) Bug assessor first assesses the bug and provides a recommendation to the ME (I can fix / can be fixed but not by me / suggest retiring lesson), drawing upon our [retirement policy](https://programminghistorian.org/en/lesson-retirement-policy) and [new DOI policy](https://github.com/programminghistorian/jekyll/wiki/The-Programming-Historian-Digital-Object-Identifier-Policy-%28April-2020%29). Bug assessors should generally be able to fix problems themselves, so 'can be fixed but not by me' should be rare.
 
-4) ME decides and Bug assessor fixes / someone else fixes / ME retires lesson, as appropriate. Fixer adds a link to the bug ticket on the Wiki page for new DOI requests to give examples of cases we've deemed 'minor' and 'major' changes (https://github.com/programminghistorian/jekyll/wiki/The-Programming-Historian-Digital-Object-Identifier-Policy-%28April-2020%29). This should ensure consistency in future.
+4) ME decides and Bug assessor fixes / someone else fixes / ME retires lesson, as appropriate. Fixer adds a link to the bug ticket on the Wiki page for [new DOI requests](https://github.com/programminghistorian/jekyll/wiki/The-Programming-Historian-Digital-Object-Identifier-Policy-%28April-2020%29) to give examples of cases we've deemed 'minor' and 'major' changes. This should ensure consistency in future.
 Bug ticket closed
 
 5) That invoices are sent to the Finance Manager or their assignee using the programminghistorian@gmail.com email address. All invoices must have the title of the lesson on them.
