@@ -1,6 +1,6 @@
 # Welcome to the Programming Historian wiki
 
-This wiki contains Project Documentation for _The Programming Historian_, as well as pages concerning policies agreed by the Editorial Board, and generally of use only to the project team. These documents are currently only available in English.
+This wiki contains Project Documentation for _The Programming Historian_, as well as pages concerning policies agreed by the Project Team Board, and generally of use only to the project team. These documents are currently only available in English.
 
 ## Training
 
