@@ -1,4 +1,4 @@
-The Global Team is responsible for managing new global DH initiatives for The Programming Historian, as well as trying to improve the cultural and linguistic diversity of the team, our lessons, and of participation in DH more generally.
+The Global Team is responsible for managing new global DH initiatives for The Programming Historian, as well as trying to improve the cultural and linguistic diversity of the team, our lessons, and of participation in DH more generally. This includes suggesting new publication teams from time to time, and doing due dilligence on behalf of the Project Team as to the viability of a new publication.
 
 It consists of the following roles:
  - Team Lead (Jessica Parr) 
