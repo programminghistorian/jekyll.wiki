@@ -4,7 +4,7 @@ The relationship between the Programming Historian and ProgHist Ltd is described
 
 ## Directors
 
-The current list of ProgHist Ltd Directors can be found on the [Companies House](https://programminghistorian.org/en/about#funding--ownership) website. They comprise of: the [Project Development Team](https://github.com/programminghistorian/jekyll/wiki/Project-Development-Team) and the [Managing Editors](https://github.com/programminghistorian/jekyll/wiki/Editorial-Team).
+The current list of ProgHist Ltd Directors can be found on the [Companies House](https://programminghistorian.org/en/about#funding--ownership) website.
 
 Directors attend and vote at Board of Directors Meetings.
 
