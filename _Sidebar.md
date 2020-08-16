@@ -16,6 +16,7 @@ Technical Guidance
 Editorial Guidance
 - [[How to Request a New DOI]]
 - [[Copyeditors]]
+- [[Bug-Assessment]]
 - [[Training and Support for Editorial Work]]
 - [[The-Programming-Historian-Digital-Object-Identifier-Policy-(April-2020)]]
 
