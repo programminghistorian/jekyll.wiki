@@ -18,6 +18,53 @@ A services can be:
 * Spanish (in setup phase)
 * French (in setup phase)
 
-## Bug Testing
+## Paid Bug Testing
 
 * English (in testing)
+
+## Voluntary New Member Training
+
+This service is provided by a volunteer.
+
+* English (operational)
+* Spanish (operational)
+* French (operational)
+* Portuguese (operational)
+
+## Voluntary Financial Management
+
+This service is provided by a volunteer.
+
+* English (operational)
+* Spanish (operational)
+* French (operational)
+* Portuguese (operational)
+
+## Voluntary Archival Management
+
+This service is provided by a volunteer.
+
+* English (operational)
+* Spanish (operational)
+* French (operational)
+* Portuguese (operational)
+
+
+## Voluntary Twitter Management
+
+This service is provided by a volunteer.
+
+* English (operational)
+* Spanish (operational)
+* French (operational)
+* Portuguese (operational)
+
+
+## Voluntary Website Management
+
+This service is provided by a volunteer.
+
+* English (operational)
+* Spanish (operational)
+* French (operational)
+* Portuguese (operational)
