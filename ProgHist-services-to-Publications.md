@@ -32,7 +32,7 @@ A services can be:
 * English (operational)
 * Spanish (operational)
 * French (operational)
-* Portuguese (operational)
+* Portuguese (in setup phase)
 
 ---
 
@@ -48,6 +48,15 @@ This service is provided by a volunteer.
 * Portuguese (operational)
 
 ## Voluntary Financial Management
+
+This service is provided by a volunteer.
+
+* English (operational)
+* Spanish (operational)
+* French (operational)
+* Portuguese (operational)
+
+## Voluntary Business Administration
 
 This service is provided by a volunteer.
 
