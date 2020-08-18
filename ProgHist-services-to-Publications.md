@@ -50,7 +50,7 @@ This service is provided by a volunteer.
 * Portuguese (operational)
 
 
-## Voluntary Twitter Management
+## Voluntary Social Media Management
 
 This service is provided by a volunteer.
 
