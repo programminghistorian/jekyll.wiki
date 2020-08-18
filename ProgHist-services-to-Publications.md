@@ -11,6 +11,7 @@ A services can be:
 * (under review) - being considered for changes or possible retirement
 * (retired) - formerly used, but no longer part of the publication's services.
 
+# Paid-For Services
 
 ## Paid Copyediting
 
@@ -21,6 +22,17 @@ A services can be:
 ## Paid Bug Testing
 
 * English (in testing)
+
+---
+
+# Services Provided in Kind
+
+## DOI Support
+
+* English (operational)
+* Spanish (operational)
+* French (operational)
+* Portuguese (operational)
 
 ---
 
