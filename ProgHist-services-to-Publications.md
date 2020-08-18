@@ -22,6 +22,10 @@ A services can be:
 
 * English (in testing)
 
+---
+
+# Volunteer-Run Services
+
 ## Voluntary New Member Training
 
 This service is provided by a volunteer.
@@ -61,6 +65,16 @@ This service is provided by a volunteer.
 
 
 ## Voluntary Website Management
+
+This service is provided by a volunteer.
+
+* English (operational)
+* Spanish (operational)
+* French (operational)
+* Portuguese (operational)
+
+
+## Voluntary Fundraising Management
 
 This service is provided by a volunteer.
 
