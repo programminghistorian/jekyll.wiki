@@ -14,7 +14,7 @@ A services can be:
 # Paid-For Services
 
 ## Paid Copyediting
-[[Copyeditors|Link to Copyediting Service Instructions]]
+[[Link to Copyediting Service Instructions|Copyeditors]]
 
 * English (operational)
 * Spanish (in setup phase)
