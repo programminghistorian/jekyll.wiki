@@ -20,7 +20,8 @@ A services can be:
 * Spanish (in setup phase)
 * French (in setup phase)
 
-## Paid Bug Testing
+## Paid Bug Assessment
+[[Link to Bug Assessment Service Instructions|Bug-Assessment]]
 
 * English (in testing)
 
@@ -29,6 +30,7 @@ A services can be:
 # Services Provided in Kind
 
 ## DOI Support
+[[Link to DOI Service Instructions|How-to-Request-a-new-DOI]]
 
 * English (operational)
 * Spanish (operational)
@@ -40,6 +42,7 @@ A services can be:
 # Volunteer-Run Services
 
 ## Voluntary New Member Training
+[[Link to New Member Training Instructions|Onboarding-Process-for-New-Editors]]
 
 This service is provided by a volunteer.
 
@@ -68,6 +71,9 @@ This service is provided by a volunteer.
 
 ## Voluntary Team Meeting Management
 
+[[Link to Team Meeting Report Template|Meeting-Report-Template]]
+[[Link to Team Meeting Minutes Template|Meeting-Minutes-Template]]
+
 This service is provided by a volunteer.
 
 * English (operational)
@@ -86,6 +92,8 @@ This service is provided by a volunteer.
 
 
 ## Voluntary Social Media Management
+
+[[Link to Communication Team Page|Communication-Team]]
 
 This service is provided by a volunteer.
 
