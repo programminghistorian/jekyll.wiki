@@ -1,5 +1,9 @@
 This page contains a non-exhausting set of calls that are or may be of interest to Programming Historian activities. They have been compiled to make identifying and applying for funding more efficient for the project team.
 
+## Not Sure
+
+* SCOSS - has an annual call (July) to support projects promoting open access. https://scoss.org/how-it-works/funding-cycles/
+
 ## UK
 * Scouludi Publishing fund at Institute for Historical Research. Up to £1000 to cover the costs associated with publishing. Money is paid to the publisher. Deadline is March. https://www.history.ac.uk/join-ihr/fellowships/awards-bursaries-and-prizes/scouloudi-historical-awards-publication-awards
 * Past & Present Society. Up to £5000 to fund conferences and events. They prefer not to be the only supporter of an event. Deadlines in February, June, and October. https://pastandpresent.org.uk/fellowships-and-funding/ 
