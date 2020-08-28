@@ -23,7 +23,10 @@ A services can be:
 ## Paid Bug Assessment
 [[Link to Bug Assessment Service Instructions|Bug-Assessment]]
 
-* English (in testing)
+* English (operational)
+* Spanish (in setup phase)
+* French (in setup phase)
+* Portuguese (in setup phase)
 
 ---
 
