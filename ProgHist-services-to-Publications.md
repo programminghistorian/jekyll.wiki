@@ -25,7 +25,7 @@ A services can be:
 
 * English (operational)
 * Spanish (in setup phase)
-* French (in setup phase)
+* French (operational)
 * Portuguese (in setup phase)
 
 ---
