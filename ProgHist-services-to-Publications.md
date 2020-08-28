@@ -63,9 +63,9 @@ This service is provided by a volunteer. (key contacts James)
 * French (operational)
 * Portuguese (operational)
 
-## Voluntary Business Administration (key contacts James)
+## Voluntary Business Administration 
 
-This service is provided by a volunteer.
+This service is provided by a volunteer. (key contacts James)
 
 * English (operational)
 * Spanish (operational)
@@ -84,9 +84,9 @@ This service is provided by a volunteer. (key contacts Maria Jose & Adam)
 * French (operational)
 * Portuguese (operational)
 
-## Voluntary Archival Management (key contacts James)
+## Voluntary Archival Management 
 
-This service is provided by a volunteer.
+This service is provided by a volunteer. (key contacts James)
 
 * English (operational)
 * Spanish (operational)
