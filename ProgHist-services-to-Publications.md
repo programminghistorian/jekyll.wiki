@@ -47,7 +47,7 @@ A services can be:
 ## Voluntary New Member Training
 [[Link to New Member Training Instructions|Onboarding-Process-for-New-Editors]]
 
-This service is provided by a volunteer.
+This service is provided by a volunteer. (key contacts Adam & Joshua)
 
 * English (operational)
 * Spanish (operational)
@@ -56,14 +56,14 @@ This service is provided by a volunteer.
 
 ## Voluntary Financial Management
 
-This service is provided by a volunteer.
+This service is provided by a volunteer. (key contacts James)
 
 * English (operational)
 * Spanish (operational)
 * French (operational)
 * Portuguese (operational)
 
-## Voluntary Business Administration
+## Voluntary Business Administration (key contacts James)
 
 This service is provided by a volunteer.
 
@@ -77,6 +77,15 @@ This service is provided by a volunteer.
 [[Link to Team Meeting Report Template|Meeting-Report-Template]] & 
 [[Link to Team Meeting Minutes Template|Meeting-Minutes-Template]]
 
+This service is provided by a volunteer. (key contacts Maria Jose & Adam)
+
+* English (operational)
+* Spanish (operational)
+* French (operational)
+* Portuguese (operational)
+
+## Voluntary Archival Management (key contacts James)
+
 This service is provided by a volunteer.
 
 * English (operational)
@@ -84,21 +93,12 @@ This service is provided by a volunteer.
 * French (operational)
 * Portuguese (operational)
 
-## Voluntary Archival Management
 
-This service is provided by a volunteer.
-
-* English (operational)
-* Spanish (operational)
-* French (operational)
-* Portuguese (operational)
-
-
-## Voluntary Social Media Management
+## Voluntary Social Media Management 
 
 [[Link to Communication Team Page|Communication-Team]]
 
-This service is provided by a volunteer.
+This service is provided by a volunteer. (key contacts Jennifer)
 
 * English (operational)
 * Spanish (operational)
@@ -108,10 +108,9 @@ This service is provided by a volunteer.
 
 ## Voluntary Website Management
 
-
 [[Link to Technical Team Page|Technical-Team]]
 
-This service is provided by a volunteer.
+This service is provided by a volunteer. (key contacts Zoe)
 
 * English (operational)
 * Spanish (operational)
@@ -121,7 +120,7 @@ This service is provided by a volunteer.
 
 ## Voluntary Fundraising Management
 
-This service is provided by a volunteer.
+This service is provided by a volunteer. (key contacts Adam)
 
 * English (operational)
 * Spanish (operational)
