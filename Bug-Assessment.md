@@ -1,5 +1,3 @@
-THIS SERVICE IS NOT YET ACTIVE AND NEEDS TO BE FORMALLY APPROVED. THIS GUIDE IS A DRAFT ONLY
-
 Only Managing Editors (ME) can initiate a bug assessment request, which is a freelance paid role. They can only do this for their own publication, and must get the spending approved in advance by the Finance Manager.
 
 Workflow:
