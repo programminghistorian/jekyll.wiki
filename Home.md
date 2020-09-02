@@ -9,6 +9,10 @@ Resources for new editors and those supporting them
 * [[Onboarding-Process-for-New-Editors]] - NEW EDITORS PLEASE START HERE.
 * [[Leading-a-Shadowing-process]] - Guidelines for conducting an effective shadowing process.
 
+## The Ombudsperson Role
+
+* [[Ombudsperson Role]] - Description of the role of the ombudsperson (one per publication)
+
 ## Technical Guidance
 
 Contributing to the website & other technical services
