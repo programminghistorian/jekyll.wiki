@@ -1,5 +1,4 @@
-The role of the ombudsperson is to help our team ensure it meets the highest standards of ethical open access scholarly publishing. The ombudsperson acts as a point of contact in case someone has a concern about something that is or has happened with one of the Programming Historian publications. Each distinct publication has its own ombudsperson, who sits in a voluntary capacity.
-The ombudsperson is a voluntary role that helps ensure *Programming Historian* meets the highest standards of ethical open access scholarly publishing. 
+The role of the ombudsperson is to help our team ensure it meets the highest standards of ethical open access scholarly publishing. The ombudsperson acts as a point of contact in case someone has a concern about something that is or has happened with one of the *Programming Historian* publications. Each distinct publication has its own ombudsperson, who sits in a voluntary capacity. 
 
 Each of our publications has its own dedicated ombudsperson, who acts as a point of contact whenever someone has a concern about either our publishing or our processes and policies. This could be an author who is dissatisfied with the peer review process, an editor who needs advice on handling a sensitive matter with an author or reviewer, or a concern between team members. 
 
