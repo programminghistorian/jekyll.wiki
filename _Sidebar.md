@@ -2,6 +2,9 @@ Training
 - [[Onboarding-Process-for-New-Editors]]
 - [[Leading-a-Shadowing-process]]
 
+The Ombudsperson Role
+- [[Ombudsperson Role]]
+
 Technical Guidance
 - [[Making Technical Contributions]]
 - [[Creating Blog Posts]]
