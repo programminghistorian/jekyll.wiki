@@ -146,3 +146,15 @@ A dedicated lunr language stemmer needs to be added to the `/js/vendor` director
 1. Add the language abbreviation to `language-list` in snippets.yml
 2. Edit `_config.yml` to remove the new language directory from the "excluded" paths. This means Jekyll will now attempt to build it.
 3. Ensure that all checks pass. The first full build you try will probably have errors, particularly with incorrect links between the core pages! Be patient and read the errors carefully. Try to do this step locally first to clean up most major errors before opening up the pull request.
+
+## A Note on Testing
+
+In order to actually troubleshoot the new translated pages as they come in, you will want to:
+
+* Run the site locally.
+* Make sure that pages you are looking at do not have 'skip_validation: true' in the YML.
+* Temporarily make the site appear as part of the project. This means adding the language abbreviation to 'language-list' in snippets.yml and editing the '_config.yml' file so that it is not excluded from building. **Important: this means the site will be built and displayed. You need to remember to undo these steps before pushing anything, or else you will have a half-built language site as part of the main, live project.**
+* Check the terminal for validation errors
+* Click through the pages for any obvious syntax issues
+* Report back
+* Repeat
