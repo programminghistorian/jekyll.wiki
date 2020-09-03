@@ -155,6 +155,8 @@ In order to actually troubleshoot the new translated pages as they come in, you 
 * Make sure that pages you are looking at do not have 'skip_validation: true' in the YML.
 * Temporarily make the site appear as part of the project. This means adding the language abbreviation to 'language-list' in snippets.yml and editing the '_config.yml' file so that it is not excluded from building. **Important: this means the site will be built and displayed. You need to remember to undo these steps before pushing anything, or else you will have a half-built language site as part of the main, live project.**
 * Check the terminal for validation errors
-* Click through the pages for any obvious syntax issues
+* Click through the pages for any obvious syntax issues. Might be easier to just type the URLs in directly.
 * Report back
 * Repeat
+
+Note that you can merge in portions of the site and not worry about affecting the site as a whole. None of that material will be public until you take steps under "FINALLY: Make pages public."
