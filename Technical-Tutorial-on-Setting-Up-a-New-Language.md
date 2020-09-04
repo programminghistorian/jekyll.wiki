@@ -13,6 +13,7 @@ This is a tracking ticket for [technical tasks related to starting the $$$ team]
 - [ ] Add the new language to the RSS feed XML
 - [ ] Enable full text search stemming support
 - [ ] Add the new team to [this](https://github.com/programminghistorian/jekyll/blob/15f818d6d11d9cee17f17e1689655b294d69397d/_includes/project-team-loop.html#L28) loop once editors have been added to the team's data files.
+- [ ] Request DOIs from provider for new language
 - [ ] Make pages public
 ```
 
@@ -139,6 +140,10 @@ Edit `/feed.xml` and add ensure the new languages are included:
 
 A dedicated lunr language stemmer needs to be added to the `/js/vendor` directory. Work with the technical team and consult the [[Technical Tutorial on Search]] for this step.
 
+---
+## Request DOIs for new language from provider
+
+Ask @drjwbaker on behalf of the Ltd to check with the DOI provider that they are happy provide DOIs for a new publication. If the provider cannot supply DOIs the new publication will run without DOIs until the Ltd finds a solution
 ---
 
 ## FINALLY: Make pages public
