@@ -1,5 +1,6 @@
 # Supporting the _Programming Historian_
 
+## EN
 [The Programming Historian](/en/project-team) now accepts sponsorship and donations. This enables us to:
 
 - Maintain our infrastructure.
@@ -7,6 +8,7 @@
 - Improve our community outreach and internationalisation.
 - Protect The Programming Historian from changes to service agreements of those ‘free’ services upon which we rely.
 
+## ES
 El [Consejo Editorial](/es/equipo-de-proyecto) de *The Programming Historian* comenzó a establecer mecanismos financieros y legales para aceptar patrocinios y donaciones. Esto nos permite:
 
 - Mantener nuestra infraestructura.
@@ -14,6 +16,7 @@ El [Consejo Editorial](/es/equipo-de-proyecto) de *The Programming Historian* co
 - Mejorar nuestro alcance comunitario e internacional.
 - Proteger a *The Programming Historian en Español* frente a cambios en los acuerdos de servicio de los servicios "gratuitos" en los que nos apoyamos.
 
+## FR
 Le [conseil éditorial du Programming Historian](/fr/equipe-projet) a commencé, en 2018, à mettre en place des dispositifs lui permettant de bénéficier de soutien et de donations. Ainsi, nous pouvons:
 
 - Assurer la maintenance de notre infrastructure.
@@ -21,6 +24,7 @@ Le [conseil éditorial du Programming Historian](/fr/equipe-projet) a commencé,
 - Renforcer notre capacité de sensibilisation communautaire et d'internationalisation du projet.
 - Garder le Programming Historian à l'abri de changements des conditions d'utilisation des services gratuits dont nous faisons usage.
 
+## PT
 O [Conselho Editorial do *Programming Historian*](/pt/equipe) começou a estabelecer mecanismos financeiros e legais para aceitar patrocínios e doações. Isso permite-nos:
 
 - Manter a nossa infraestrutura.
@@ -31,6 +35,7 @@ O [Conselho Editorial do *Programming Historian*](/pt/equipe) começou a estabel
 ## List Supporters Providing Specific Contributions 
 (for internal use, not external advertising)
 
+## EN
 The project is grateful for the following in-kind support:
 
 - DOI infrastructure is supported by the [University of Sussex Library](https://www.sussex.ac.uk/library/) [2020-Present].
@@ -43,6 +48,7 @@ The project is grateful for the following in-kind support:
 - Seed funding and project management support from the Network in Canadian History & Environment ([NiCHE](http://niche-canada.org/)) [2011-2013].
 - Our founding [Patreon](https://www.patreon.com/theprogramminghistorian) subscribers Rachel Murphy ('Subscriber' tier), Miriam Posner ('Sponsor' tier), and Tim Hitchcock ('Patron' tier). We would particularly like to thank the following 'Patron' tier [Patreon](https://www.patreon.com/theprogramminghistorian) subscribers: Tim Hitchcock, Shawn Graham, Jeff Blackadar, Jodi Burkett, Michael Piotrowski, Mark Edwin Peterson, Nickoal Eichmann-Kalwara.
 
+## ES
 - La infraestructura para la asignación de DOI está apoyada por la [Biblioteca de la Universidad de Sussex](https://www.sussex.ac.uk/library/) [2020-Presente]
 - El desarrollo web está respaldado por el [laboratorio dSHARP en la Universidad Carnegie Mellon](http://dsharp.library.cmu.edu) y la [Fundación Andrew W. Mellon](https://mellon.org) [2018-2020]
 - Apoyo continuado de alojamiento web del [Centro para la Historia y los Nuevos Medios Roy Rosenzweig](http://chnm.gmu.edu/) [2011-Presente]
@@ -52,7 +58,7 @@ The project is grateful for the following in-kind support:
 - Fondos para un taller de escritura en Bogotá, Colombia, financiados por la [Academia Británica](https://www.thebritishacademy.ac.uk) [2018]
 - Fondos iniciales y soporte de administración de la Red en Historia y Medio Ambiente de Canadá ([NiCHE](http://niche-canada.org/)) [2011-2013]
 
-
+## FR
 - La [bibliothèque de l'Université du Sussex](https://www.sussex.ac.uk/library/) pour la réalisation d'une infrastructure d'attribution d'identifiants DOI [2020-actuellement].
 - [dSHARP lab at Carnegie Mellon University](http://dsharp.library.cmu.edu/) et [Andrew W. Mellon Foundation](https://mellon.org/) pour soutenir notre développement web [2018-2020].
 - Roy Rosenzweig Center for New Media ([RRCHNM](http://chnm.gmu.edu/)) pour nous offrir des services d'hébergement [2011-actuellement].
@@ -62,6 +68,7 @@ The project is grateful for the following in-kind support:
 - La [British Academy](https://www.britac.ac.uk/) pour le financement d'un atelier d'écriture à Bogota en Colombie [2018].
 - Le Network in Canadian History & Environment ([NiCHE](http://niche-canada.org/)) pour le soutien de projet émergent et de gestion de projet [2011-2013].
 
+## PT
 - O desenvolvimento Web é suportado pelo [dSHARP lab at Carnegie Mellon University](http://dsharp.library.cmu.edu/) e pela [Andrew W. Mellon Foundation](https://mellon.org/) [2018-...]
 - Apoio contínuo de hospedagem na web pelo *Roy Rosenzweig Center for New Media* ([RRCHNM](http://chnm.gmu.edu/)) [2011-...].
 - Financiamento para apoiar o projeto "The Programming Historian: developing and sustaining impact in the Global South" proporcionado pela [ESRC Impact Accelerator Account, University of Sussex](http://www.sussex.ac.uk/staff/research/rqi/rqi_information_and_support/rqi_impact_funding/if-esrciaa/) [2019].
