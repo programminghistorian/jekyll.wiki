@@ -77,67 +77,49 @@ The project is grateful for the following in-kind support:
 - Apoio inicial financeiro e de gestão de projeto da *Network in Canadian History & Environment* ([NiCHE](http://niche-canada.org/)) [2011-2013].
 
 
-## Donate to Us
 
-Individual donors to the _Programming Historian_ are vital to growing, improving, and sustaining our work. We welcome both one-time and ongoing donations:
 
-- Ongoing donations by becoming a supporter of the _Programming Historian_ via [Patreon](https://www.patreon.com/theprogramminghistorian). 
-- One-time donations can be made to the _Programming Historian_ via [Paypal](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=7BGHUZRVS4LYL&source=url), bank transfer (Lloyds Bank account number 55263268, sort code 30-96-26), or cheque (made payable to 'ProgHist Ltd' and posted to 'Dr James Baker, Arts A135, University of Sussex, United Kingdom, BN1 9RH'). For donations via bank transfer and cheque, we'd be grateful if you could write to us at <a href="mailto:programminghistorian@gmail.com">programminghistorian@gmail.com</a> to let us know who you are and why you've chosen to support our work.
 
-## Institutional Partner Programme
 
-The Programming Historian Institutional Partner Programme enables your library, university, or research centre to support the growth, development, and sustainability of our award winning open access publishing platform.
+## Sponsorship Restrictions
 
-By joining the Institutional Partner Programme you will receive the following benefits:
-
-- An invitation to our [ProgHist Ltd](https://beta.companieshouse.gov.uk/company/12192946) Annual General Meeting as an Advisory Member (one individual per Partner).
-- An annual breakdown of ProgHist Ltd expenditure.
-- Acknowledgement of your contribution on our 'Supporters' page.
-- The right to use Programming Historian Institutional Partner Programme membership in marketing activities.
-- Want advice on running an open access publication, implementing multilingual publishing workflows, or adapting _Programming Historian_ articles for a workshop environment? Your IPP membership gives you access to ad hoc advice from our expert team (on request, not including formal consultancy). 
-- For library partners: a list of articles published by all Programming Historian journals (on request).
-
-Partnership rates for 2020 are set at £1,000 GBP (approximately $1,300 USD / €1,180 EUR) and £150 (approximately $195 USD / €175 EUR) for partners in [ODA eligible countries](http://www.oecd.org/dac/financing-sustainable-development/development-finance-standards/daclist.htm). Rates are due annually from the date of first payment. Rates are published in January each year.
-
-To become a Institutional Partner, please email James Baker at <a href="mailto:programminghistorian@gmail.com">programminghistorian@gmail.com</a> with "Institutional Partners Programme" in the subject line. Your email should include the following information:
-
-- Your Name.
-- Your Institution.
-- Your Preferred Method of Payment (bank transfer, cheque, invoice, Paypal).
-- Your Preferred Currency (if this is not listed, please ask).
-
-Note that upon email with the subject line "Institutional Partners Programme" you agree to the following conditions:
-
-1. You are authorized to commit to expenditure of the institution whose name you use.
-2. Once a method of payment is agreed and funds requested you will enter a legally binding agreement for the amounts specified.
-3. The Programming Historian Editorial Board reserves the right to reject funds from any organization or individual for any reason.
-4. The Programming Historian is an international volunteer-driven project whose financial activities are administered by ProgHist Limited, a Not for Profit Company Limited by Guarantee that is registered in England, Company Number 12192946.
-5. The purpose of the Programming Historian is to advance the education of the public in the humanities in particular in the use of digital tools and techniques and to promote research for the public benefit in all aspects of that subject and to publish the useful results.
-
-## Sponsor Us
-
-If you represent an organisation or group who are interested in sponsoring The Programming Historian, please contact [James Baker](https://github.com/drjwbaker) to discuss. Sponsorship can be financial, in-kind, or a combination of both. Sponsorship length and value are negotiable.
-
-All sponsorship is subject to [agreement](https://github.com/programminghistorian/jekyll/wiki/Programming-Historian-Governance) by the Editorial Board of The Programming Historian. In order to avoid perceived conflicts of interest, safeguard our peer review process, and ensure our academic integrity, the Editorial Board have agreed **not to accept** the following forms of sponsorship
+## EN
+All sponsorship is subject to [agreement](https://github.com/programminghistorian/jekyll/wiki/Programming-Historian-Governance) by the Project Team of the Programming Historian. In order to avoid perceived conflicts of interest, safeguard our peer review process, and ensure our academic integrity, the Editorial Team have agreed **not to accept** the following forms of sponsorship
 
 - Headline Sponsorship. For example, 'The Programming Historian in association with..' or 'The Programming Historian powered by..'.
 - Individual or Selective Lesson Sponsorship. For example, your logo on a single lesson page or lessons pages about a single tool or set of approaches.
 
-## Haven't got any money?
+## ES 
+Todo patrocinio está sujeto al acuerdo del [Consejo Editorial](/es/equipo-de-proyecto) de *The Programming Historian en Español*. Con el fin de evitar conflictos de interés, salvaguardar nuestro proceso de revisión por pares y asegurar nuestra integridad académica, el Consejo Editorial ha acordado **no aceptar** las siguientes formas de patrocinio:
 
-The Programming Historian runs on the far-from-endless energy of volunteers, and we want to hear from anyone who shares our interest in teaching digital methods, forging new processes of peer review, and building diversity in the digital humanities community. So if you are unwilling or unable to donate to The Programming Historian, but want to contribute in some way, please see our '[Contribute to The Programming Historian](/en/contribute)' page where we’ve outlined common ways to contribute.
+- Titular de patrocinio. Por ejemplo, "The Programming Historian en asociación con..." o "The Programming Historian impulsado por..."
+- Lecciones con patrocinio individual o selectivo. Por ejemplo, el emplazamiento del logo del patrocinador en la página de una lección o en las páginas de las lecciones de una única herramiento o conjunto de metodologías.
 
-## Management of Donations and Sponsorship
+## FR
+Tout parrainage est soumis à [l'approbation](https://github.com/programminghistorian/jekyll/wiki/Programming-Historian-Governance) du [conseil éditorial](/fr/equipe-projet) du Programming Historian. Pour éviter d'éventuels conflits d'intérêts, préserver notre procédure d'évaluation par les pairs et sauvegarder notre intégrité scientifique, le conseil éditorial s'est mis d'accord de **ne pas accepter** les formes de parrainage suivantes:
+
+- Indications de parrainage dans les titres. Par exemple, "Le Programming Historian en association avec..." ou 'Le Programming Historian soutenu par...".
+- Parrainage exclusif ou sélectif de tutoriel. C'est-à-dire, poser votre logo sur la page d'un tutoriel seulement ou sur des tutoriels qui portent sur un outil ou des approches spécifiques.
+
+## PT
+Todos os patrocínios estão sujeitos à [aprovação](https://github.com/programminghistorian/jekyll/wiki/Programming-Historian-Governance) pelo Conselho Editorial do *Programming Historian*. De modo a evitar conflitos de interesse, salvaguardar o nosso processo de revisão por pares e garantir a nossa integridade académica, o Conselho Editorial concordou em **não aceitar** as seguintes formas de patrocínio:
+
+- Patrocínio no cabeçalho. Por exemplo, 'O *Programming Historian* em associação com...' ou 'O *Programming Historian* apoiado por...'.
+- Patrocínio em lição individual ou seletiva. Por exemplo, um logotipo numa página de uma lição específica ou em páginas de lições sobre uma única ferramenta ou em abordagens específicas.
+
+# Management of Donations and Sponsorship
+
+## EN: Management of Donations and Sponsorship
 
 Donations and sponsorship are managed by [James Baker](https://github.com/drjwbaker) on behalf of the [Editorial Board of The Programming Historian](/en/project-team).
 
-## Gestion de donations et de parrainages
+## ES: Gestion de donations et de parrainages
 
 Les questions liées aux donations et au parrainage sont traitées par [James Baker](https://github.com/drjwbaker) pour le compte du [conseil éditorial du Programming Historian](/fr/equipe-projet).
 
-## Administración de donaciones y patrocinios
+## FR: Administración de donaciones y patrocinios
 [James Baker](https://github.com/drjwbaker) administra las donaciones y los patrocinios en nombre del [Consejo Editorial de *The Programming Historian*](/es/equipo-de-proyecto).
 
-## Gestão de Doações e Patrocínios
+## PT: Gestão de Doações e Patrocínios
 
 As doações e patrocínios são geridos por [James Baker](https://github.com/drjwbaker) em nome do [Conselho Editorial do *Programming Historian*](/pt/equipe).
