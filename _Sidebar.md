@@ -34,7 +34,7 @@ Finances
 - [[Funding Opportunities]]
 - [[Invoice Template]]
 - [[ProgHist-services-to-Publications]]
-- [[Donations & Fundraising-Policies]]
+- [[Donations and Fundraising Policies]]
 
 Human Resources
 - [[Privileges-and-Responsibilities-of-Membership]]
