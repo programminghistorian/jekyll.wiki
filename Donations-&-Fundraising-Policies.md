@@ -103,3 +103,14 @@ The Programming Historian runs on the far-from-endless energy of volunteers, and
 ## Management of Donations and Sponsorship
 
 Donations and sponsorship are managed by [James Baker](https://github.com/drjwbaker) on behalf of the [Editorial Board of The Programming Historian](/en/project-team).
+
+## Gestion de donations et de parrainages
+
+Les questions liées aux donations et au parrainage sont traitées par [James Baker](https://github.com/drjwbaker) pour le compte du [conseil éditorial du Programming Historian](/fr/equipe-projet).
+
+## Administración de donaciones y patrocinios
+[James Baker](https://github.com/drjwbaker) administra las donaciones y los patrocinios en nombre del [Consejo Editorial de *The Programming Historian*](/es/equipo-de-proyecto).
+
+## Gestão de Doações e Patrocínios
+
+As doações e patrocínios são geridos por [James Baker](https://github.com/drjwbaker) em nome do [Conselho Editorial do *Programming Historian*](/pt/equipe).
