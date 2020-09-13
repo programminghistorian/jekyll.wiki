@@ -46,6 +46,7 @@ Processes and Policies for Spending or Raising Money
 * [[Team Funding Capabilities]]
 * [[Funding Opportunities]] - a list of grant calls and funds we might approach.
 * [[ProgHist-services-to-Publications]] - status of services offered to Publications by ProgHist Ltd
+* [[Donations and Fundraising Policies]] - information on accepting and raising money.
 
 ## Project Structure - 'Publications'
 
