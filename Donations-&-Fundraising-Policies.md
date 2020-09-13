@@ -28,16 +28,10 @@ O [Conselho Editorial do *Programming Historian*](/pt/equipe) começou a estabel
 - Melhorar o nosso alcance na comunidade e internacionalização.
 - Proteger o *Programming Historian* de alterações aos contratos dos serviços "gratuitos" dos quais dependemos. 
 
-## Supporters
+## List Supporters Providing Specific Contributions 
+(for internal use, not external advertising)
 
-The project is grateful for the following support:
-
-- Our [Institutional Partner Programme](support-us#institutional-partner-programme) members:
-  - [KU Leuven Libraries](https://bib.kuleuven.be/) [2020-Present]
-  - [Institute of Historical Research Wohl Library](https://www.history.ac.uk/library) [2020-Present]
-  - [University of Sussex Library](https://www.sussex.ac.uk/library/) [2020-Present]
-  - [Centre for Data, Culture and Society, University of Edinburgh](https://www.cdcs.ed.ac.uk/) [2020-Present]
-  - [Western University Library](https://www.lib.uwo.ca/) [2020-Present]
+The project is grateful for the following in-kind support:
 
 - DOI infrastructure is supported by the [University of Sussex Library](https://www.sussex.ac.uk/library/) [2020-Present].
 - Web development is supported by the [dSHARP lab at Carnegie Mellon University](http://dsharp.library.cmu.edu/) and the [Andrew W. Mellon Foundation](https://mellon.org/) [2018-2020].
@@ -48,6 +42,33 @@ The project is grateful for the following support:
 - Funding for a writing workshop in Bogota, Colombia, supported by the [British Academy](https://www.britac.ac.uk/) [2018].
 - Seed funding and project management support from the Network in Canadian History & Environment ([NiCHE](http://niche-canada.org/)) [2011-2013].
 - Our founding [Patreon](https://www.patreon.com/theprogramminghistorian) subscribers Rachel Murphy ('Subscriber' tier), Miriam Posner ('Sponsor' tier), and Tim Hitchcock ('Patron' tier). We would particularly like to thank the following 'Patron' tier [Patreon](https://www.patreon.com/theprogramminghistorian) subscribers: Tim Hitchcock, Shawn Graham, Jeff Blackadar, Jodi Burkett, Michael Piotrowski, Mark Edwin Peterson, Nickoal Eichmann-Kalwara.
+
+- La infraestructura para la asignación de DOI está apoyada por la [Biblioteca de la Universidad de Sussex](https://www.sussex.ac.uk/library/) [2020-Presente]
+- El desarrollo web está respaldado por el [laboratorio dSHARP en la Universidad Carnegie Mellon](http://dsharp.library.cmu.edu) y la [Fundación Andrew W. Mellon](https://mellon.org) [2018-2020]
+- Apoyo continuado de alojamiento web del [Centro para la Historia y los Nuevos Medios Roy Rosenzweig](http://chnm.gmu.edu/) [2011-Presente]
+- Financiación para apoyar el proyecto "Programming Historian: desarrollo y mantenimiento del impacto en el Sur Global", proporcionado por el [ESRC Impact Accelerator Account, Universidad de Sussex](http://www.sussex.ac.uk/staff/research/rqi/rqi_information_and_support/rqi_impact_funding/if-esrciaa/) [2019]
+- Financiación para desarrollar la guía de estilo proporcionada por la [Escuela de Humanidades, Universidad de Hertfordshire](https://www.herts.ac.uk/study/schools-of-study/humanities) [2019].
+- Financiación para establecer <em>Programming Historian</em> como una entidad legal proporcionada por la [Escuela de Historia, Historia del Arte y Filosofia, Universidad de Sussex](http://www.sussex.ac.uk/hahp/) [2019].
+- Fondos para un taller de escritura en Bogotá, Colombia, financiados por la [Academia Británica](https://www.thebritishacademy.ac.uk) [2018]
+- Fondos iniciales y soporte de administración de la Red en Historia y Medio Ambiente de Canadá ([NiCHE](http://niche-canada.org/)) [2011-2013]
+
+
+- La [bibliothèque de l'Université du Sussex](https://www.sussex.ac.uk/library/) pour la réalisation d'une infrastructure d'attribution d'identifiants DOI [2020-actuellement].
+- [dSHARP lab at Carnegie Mellon University](http://dsharp.library.cmu.edu/) et [Andrew W. Mellon Foundation](https://mellon.org/) pour soutenir notre développement web [2018-2020].
+- Roy Rosenzweig Center for New Media ([RRCHNM](http://chnm.gmu.edu/)) pour nous offrir des services d'hébergement [2011-actuellement].
+- [ESRC Impact Accelerator Account, Université du Sussex](http://www.sussex.ac.uk/staff/research/rqi/rqi_information_and_support/rqi_impact_funding/if-esrciaa/) pour le soutien du projet "The Programming Historian: developing and sustaining impact in the Global South" [2019]
+- La [faculté de sciences humaines de l'université du Hertfordshire](https://www.herts.ac.uk/study/schools-of-study/humanities) pour avoir financé le développement d'une feuille de style [2019].
+- La [faculté d'histoire, d'histoire de l'art et de philosophie de l'Université du Sussex](http://www.sussex.ac.uk/hahp/) pour le financement des efforts du Programming Historian de se doter d'un statut juridique [2019].
+- La [British Academy](https://www.britac.ac.uk/) pour le financement d'un atelier d'écriture à Bogota en Colombie [2018].
+- Le Network in Canadian History & Environment ([NiCHE](http://niche-canada.org/)) pour le soutien de projet émergent et de gestion de projet [2011-2013].
+
+- O desenvolvimento Web é suportado pelo [dSHARP lab at Carnegie Mellon University](http://dsharp.library.cmu.edu/) e pela [Andrew W. Mellon Foundation](https://mellon.org/) [2018-...]
+- Apoio contínuo de hospedagem na web pelo *Roy Rosenzweig Center for New Media* ([RRCHNM](http://chnm.gmu.edu/)) [2011-...].
+- Financiamento para apoiar o projeto "The Programming Historian: developing and sustaining impact in the Global South" proporcionado pela [ESRC Impact Accelerator Account, University of Sussex](http://www.sussex.ac.uk/staff/research/rqi/rqi_information_and_support/rqi_impact_funding/if-esrciaa/) [2019].
+- Financiamento para apoiar o desenvolvimento de um guia de estilo fornecido pela [School of Humanities, University of Hertfordshire](https://www.herts.ac.uk/study/schools-of-study/humanities) [2019].
+- Financiamento para apoiar o estabelecimento do *Programming Historian* como uma entidade legal facultado pela [School of History, Art History and Philosophy, University of Sussex](http://www.sussex.ac.uk/hahp/) [2019].
+- Financiamento de um workshop de escrita em Bogotá, Colômbia, apoiado pela [British Academy](https://www.britac.ac.uk/) [2018].
+- Apoio inicial financeiro e de gestão de projeto da *Network in Canadian History & Environment* ([NiCHE](http://niche-canada.org/)) [2011-2013].
 
 
 ## Donate to Us
