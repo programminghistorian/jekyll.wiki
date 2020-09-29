@@ -22,7 +22,7 @@ Editorial Guidance
 - [[Bug-Assessment]]
 - [[Training and Support for Editorial Work]]
 - [[The-Programming-Historian-Digital-Object-Identifier-Policy-(April-2020)]]
-- [[Service-Agreement---Publisher-&-Publications]]
+- [[Service-Agreement-Publisher-and-Publications]]
 - [[ProgHist-services-to-Publications]]
 
 Social Guidance
