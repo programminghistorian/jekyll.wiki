@@ -30,6 +30,7 @@ For Managing Editors
 * [[Bug-Assessment]] - information on hiring bug assessors for broken lessons (not yet formally approved)
 * [[The Programming Historian Digital Object Identifier Policy (April 2020)]] - information on what DOIs are and our approach to them, including guidance on minor/major edits and in what cases they trigger new versions of articles, and in turn new DOIs.
 * [[ProgHist-services-to-Publications]] - status of services offered to Publications by ProgHist Ltd
+* [[Service-Agreement-Publisher-and-Publications]] - The agreement for services/expectations between the Publications and the Publishing Teams
 
 ## Social Guidance
 
