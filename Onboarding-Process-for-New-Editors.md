@@ -35,7 +35,6 @@ This person will arrange a virtual meeting with you to collect the following inf
 
 - Your Google enabled Email Address
 - Your Github username (for contributing to our website)
-- Your Skype username (for our meetings)
 
 This person will also introduce you to someone who you can 'shadow' (watch and learn) during a live peer review process. This will let you learn how they manage the editorial process from start to finish, including working with authors and reviewers, and overcoming challenging situations if they arise. We will work with you to ensure you are partnered with someone who speaks a language you know well. Please note that English editors tend not to work on much translation so if your role is primarily to work on translations then it may not be appropriate to shadow an English editor. The person you are shadowing should give you a tour of our [Submission repository](https://github.com/programminghistorian/ph-submissions) and answer any questions you may have about the editorial process. To make this process as effective a learning experience as possible, you should read the [/contribute pages](https://programminghistorian.org/en/contribute) in your preferred language.
 
