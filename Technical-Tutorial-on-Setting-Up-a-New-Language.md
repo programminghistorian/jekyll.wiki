@@ -10,6 +10,7 @@ This is a tracking ticket for [technical tasks related to starting the $$$ team]
 - [ ] Copy core pages to the new language directory
 - [ ] Push core pages to gh-pages branch so language team can begin translation
 - [ ] Create language logo and set theme color
+- [ ] Update CSS to include new colors
 - [ ] Add the new language to the RSS feed XML
 - [ ] Enable full text search stemming support
 - [ ] Add the new team to [this](https://github.com/programminghistorian/jekyll/blob/15f818d6d11d9cee17f17e1689655b294d69397d/_includes/project-team-loop.html#L28) loop once editors have been added to the team's data files.
