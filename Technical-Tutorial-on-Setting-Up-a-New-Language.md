@@ -126,6 +126,14 @@ Using that same color, go to the "ProgrammingHistorian logos" folder on the prog
 2. Adjust the color, URL, and logo typography as needed
 3. Download the new files as SVG and save them in `/images/logos`
 
+## Update CSS to include new colors
+
+In css/style.css, in the block starting at line 56 you need to set the background color for the new language, like so:
+
+`  .pt-back {`
+    `background-color: {{ site.data.snippets.background_color.pt }};`
+  `}`
+
 ## Add the new language to the RSS feed XML
 
 Edit `/feed.xml` and add ensure the new languages are included:
