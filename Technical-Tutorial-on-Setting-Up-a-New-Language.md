@@ -130,9 +130,9 @@ Using that same color, go to the "ProgrammingHistorian logos" folder on the prog
 
 In css/style.css, in the block starting at line 56 you need to set the background color for the new language, like so:
 
-`  .pt-back {`
+` .pt-back {`
     `background-color: {{ site.data.snippets.background_color.pt }};`
-  `}`
+ `}`
 
 ## Add the new language to the RSS feed XML
 
