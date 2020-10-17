@@ -51,6 +51,6 @@ We have traditionally made these 1-year roles, from June to June. The following 
 * Education Manager 
   * Anna-Maria Sichani (June 2019- ) 
 * Team Development Manager
-  * Adam Crymble
+  * Adam Crymble (2019-2020)
 * Project Manager at Large
   * Maria José Afanador Llach
