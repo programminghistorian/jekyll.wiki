@@ -77,7 +77,7 @@ This service is provided by a volunteer. (key contacts James)
 [[Link to Team Meeting Report Template|Meeting-Report-Template]] & 
 [[Link to Team Meeting Minutes Template|Meeting-Minutes-Template]]
 
-This service is provided by a volunteer. (key contacts Maria Jose & Adam)
+This service is provided by a volunteer. (key contacts Maria Jose)
 
 * English (operational)
 * Spanish (operational)
