@@ -23,3 +23,7 @@ List of approved copyeditors. Email Adam Crymble for contact details (Managing E
 
 * Marie-Christine Boucher 
 
+## Spanish
+
+* Jairo Melo
+
