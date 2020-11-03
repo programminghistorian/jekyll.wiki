@@ -24,7 +24,7 @@ A services can be:
 [[Link to Bug Assessment Service Instructions|Bug-Assessment]]
 
 * English (operational)
-* Spanish (in setup phase)
+* Spanish (operational)
 * French (operational)
 * Portuguese (in setup phase)
 
