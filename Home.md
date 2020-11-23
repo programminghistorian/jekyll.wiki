@@ -19,6 +19,12 @@ Contributing to the website & other technical services
 
 * [[Making Technical Contributions]] to the website. This includes adding new pages, files, or otherwise adapting site content
 * [[Creating Blog Posts]]
+* [[Service Integrations]]
+* [[Brand Guidelines]]
+* [[French Translation Documentation]]
+* [[Technical Tutorial on Translation Links]]
+* [[Technical Tutorial on Setting Up a New Language]]
+* [[Technical Tutorial on Search]] - Instructions on how full text search works and how to add new languages
 * [[Retiring a Lesson from the Twitter Bot]] - Instructions for removing a lesson from the Twitter bot when a lesson must be retired. 
 
 ## Editorial Guidance
