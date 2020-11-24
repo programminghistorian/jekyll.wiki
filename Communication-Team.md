@@ -52,6 +52,6 @@ We have traditionally made these 1-year roles, from June to June. The following 
   * Anna-Maria Sichani (June 2019- ) 
 * Team Development Manager
   * Adam Crymble (2019-2020)
-  * Vacant from 2021
+  * Abolished from 2021
 * Project Manager at Large
   * Maria José Afanador Llach
