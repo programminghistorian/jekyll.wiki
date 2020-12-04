@@ -47,5 +47,4 @@ TBD
 1. Lower contrast CSS option [#1524](https://github.com/programminghistorian/jekyll/issues/1524)
 2. strict liquid filtering [#1116](https://github.com/programminghistorian/jekyll/issues/1116)
 3. In-lesson navigation [#1023](https://github.com/programminghistorian/jekyll/issues/1023)
-4. Twitter bot and new languages [#1167](https://github.com/programminghistorian/jekyll/issues/1167)
-5. Integrated translation tracking software [#1571](https://github.com/programminghistorian/jekyll/issues/1571)
+4. Integrated translation tracking software [#1571](https://github.com/programminghistorian/jekyll/issues/1571)
