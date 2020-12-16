@@ -47,7 +47,7 @@ A services can be:
 ## Voluntary New Member Training
 [[Link to New Member Training Instructions|Onboarding-Process-for-New-Editors]]
 
-This service is provided by a volunteer. (key contacts Adam & Joshua)
+This service is provided by a volunteer. (key contacts Maria José & Joshua)
 
 * English (operational)
 * Spanish (operational)
@@ -120,7 +120,7 @@ This service is provided by a volunteer. (key contacts Zoe)
 
 ## Voluntary Fundraising Management
 
-This service is provided by a volunteer. (key contacts Adam)
+This service is provided by a volunteer. (key contacts Adam & Anna-Maria)
 
 * English (operational)
 * Spanish (operational)
