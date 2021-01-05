@@ -2,7 +2,7 @@ The following is a list of actions that need to be taken when a team member step
 
 * Remove Google Groups access (@jenniferisasi)
 * Remove Google Analytics access (@acrymble)
-* Remove Github Jekyll access (@mdlincoln)
+* Remove Github Jekyll access (@ZoeLeBlanc)
 * Remove from ProgHist Ltd register of members (@drjwbaker)
 * Remove Twitter access (@jenniferisasi)
 * Change team: true to team: false, and add team_end: YYYY to the  _data/ph_authors.yml file to remove the person from the Project Team page (@acrymble)
