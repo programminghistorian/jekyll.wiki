@@ -122,3 +122,8 @@ Additional Google Groups for teams:
 - purpose: to register as a charity in the UK
 - maintained by: @drjwbaker
 - at present the following people know the password: @acrymble, @drjwbaker. Any ProgHist Ltd Directors who want to know please contact one of those people (you are all welcome to know it).
+
+## [Xero](xero.com/)
+- purpose: bookkeeping and financial planning
+- maintained by: @drjwbaker
+- at present the following people know the: @drjwbaker, @acrymble
