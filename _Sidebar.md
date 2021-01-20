@@ -24,6 +24,7 @@ Editorial Guidance
 - [[The-Programming-Historian-Digital-Object-Identifier-Policy-(April-2020)]]
 - [[Service-Agreement-Publisher-and-Publications]]
 - [[ProgHist-services-to-Publications]]
+- [[Technical Tutorial on Setting Up a New Language]]
 
 Social Guidance
 - [[Requesting Translation Guidelines]]
