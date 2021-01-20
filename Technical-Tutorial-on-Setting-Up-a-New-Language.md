@@ -152,7 +152,8 @@ A dedicated lunr language stemmer needs to be added to the `/js/vendor` director
 ---
 ## Request DOIs for new language from provider
 
-Ask @drjwbaker on behalf of the Ltd to check with the DOI provider that they are happy provide DOIs for a new publication. If the provider cannot supply DOIs the new publication will run without DOIs until the Ltd finds a solution
+Ask @drjwbaker (or someone else on ProgHist Ltd) on behalf of the Ltd to check with the DOI provider that they are happy provide DOIs for a new publication. If the provider cannot supply DOIs the new publication will run without DOIs until the Ltd finds a solution
+
 ---
 
 ## FINALLY: Make pages public
