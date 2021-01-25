@@ -14,6 +14,7 @@ This is a tracking ticket for [technical tasks related to starting the $$$ team]
 - [ ] Add the new language to the RSS feed XML
 - [ ] Enable full text search stemming support
 - [ ] Add the new team to [this](https://github.com/programminghistorian/jekyll/blob/15f818d6d11d9cee17f17e1689655b294d69397d/_includes/project-team-loop.html#L28) loop once editors have been added to the team's data files.
+- [ ] Create Favicon
 - [ ] Request DOIs from provider for new language
 - [ ] Make pages public
 ```
