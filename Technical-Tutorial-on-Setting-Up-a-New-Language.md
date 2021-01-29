@@ -17,6 +17,7 @@ This is a tracking ticket for [technical tasks related to starting the $$$ team]
 - [ ] Create Favicon
 - [ ] Request DOIs from provider for new language
 - [ ] Make pages public
+- [ ] Open an issue for adding it to the Twitter bot when you reach a lesson threshold (usually seven lessons)
 ```
 
 ## Create new defaults in `_config.yml`
@@ -135,16 +136,9 @@ In css/style.css, in the block starting at line 56 you need to set the backgroun
     `background-color: {{ site.data.snippets.background_color.pt }};`
  `}`
 
-## Add the new language to the RSS feed XML
+## Ensure the new language to the RSS feed XML
 
-Edit `/feed.xml` and add ensure the new languages are included:
-
-```
-{% assign pages = site.pages | where:'layout','lesson'|  where:'lang', 'pt' | sort:'translation_date' | reverse %}
-{% for page in pages limit:10 %}
-    {% include feed-item.html %}
-{% endfor %}
-```
+We recently updated the RSS feed to add new language material automatically. Check /feed.xml on the site preview to ensure the new language's material appears. If not, you'll need to edit the logic in /feed.xml
 
 ## Enable full text search stemming support
 
