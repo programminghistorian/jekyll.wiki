@@ -1,4 +1,4 @@
-The Styleguide is available in English: https://programminghistorian.org/en/author-guidelines
+The Styleguide is available in [English](https://programminghistorian.org/en/author-guidelines) and [Spanish](https://programminghistorian.org/es/guia-para-autores).
 
 1 - That until such time as our finances can fully and reliably cover the cost of copyediting, ProgHist ltd funds will only be used for copyediting, and professional fees / services needed to fulfill our legal requirements as a company.
 
@@ -21,3 +21,7 @@ English
 
 - Anandi Silva Knuppel
 - Emma Battell Lowman
+
+Spanish
+
+- José Antonio Motilla
