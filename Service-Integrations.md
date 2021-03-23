@@ -2,7 +2,7 @@ While the content of _The Programming Historian_ is tracked and hosted on GitHub
 
 ## Github Jekyll repository
 - purpose: the home of our code base
-- maintained by @ZoeLeblanc (please update details of who else has admin rights).
+- maintained by @ZoeLeBlanc (please update details of who else has admin rights).
 
 ## Gmail
 - programminghistorian@gmail.com (please do not email this box as it is not monintored)
@@ -48,14 +48,9 @@ Additional Google Groups for teams:
 - currently lists English, Spanish, French publications.
 - our entry: https://v2.sherpa.ac.uk/id/publisher/62625
 
-## Travis CI
-- purpose: Dead link and YAML checking
-- maintained by: @ZoeLeblanc
-- notes for transfer: No password needed. New admin would need to authorize Travis CI to access their GitHub account.
-
 ## Netlify
 - purpose: live web previews of pull requests
-- maintained by: @ZoeLeblanc
+- maintained by: @ZoeLeBlanc
 - Login is limited to the technical team lead (for maintenance) and the finance manager (for paying occasional charges for build minutes, etc.)
 
 ## Twitter
