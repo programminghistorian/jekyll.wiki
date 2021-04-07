@@ -8,6 +8,8 @@ The title of the Spanish project is "Programming Historian en espanol".
 
 The title of the French project is "Programming Historian en français".
 
+The title of the Portuguese project is "Programming Historian em português".
+
 ## Logos
 
 Logos are available for download in the https://github.com/programminghistorian/jekyll/tree/gh-pages/images/logos folder. These are the agreed logos for stickers.
