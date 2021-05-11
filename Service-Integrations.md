@@ -121,4 +121,10 @@ Additional Google Groups for teams:
 ## [Xero](xero.com/)
 - purpose: bookkeeping and financial planning
 - maintained by: @drjwbaker
-- at present the following people know the: @drjwbaker, @acrymble
+- at present the following people know the password: @drjwbaker, @acrymble
+
+## [Perma.cc](https://perma.cc/)
+- purpose: limit link rot
+- maintained by: @hawc2
+- login using shared gmail
+- at present the following people know the password: @drjwbaker @hawc2
