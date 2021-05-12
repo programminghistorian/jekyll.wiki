@@ -9,6 +9,7 @@
     >  - The Programming Historian (ISSN 2397-2068)
     >  - The Programming Historian en español (ISSN 2517-5769)
     >  - The Programming Historian en français (ISSN 2631-9462)
+    >  - The Programming Historian em português (ISSN 2753-9296)
     >
     >Sincerely,
     >
@@ -28,6 +29,7 @@
     > - https://programminghistorian.org/en/crossref.xml
     > - https://programminghistorian.org/es/crossref.xml
     > - https://programminghistorian.org/fr/crossref.xml
+    > - https://programminghistorian.org/pt/crossref.xml
 
 7. Sussex will reply once the upload has completed. 
     - In the unlikely event there are validation errors, they will email you as well as our shared programminghistorian@gmail.com account. Please alert the technical team if this occurs.
