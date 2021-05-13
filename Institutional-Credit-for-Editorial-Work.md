@@ -34,7 +34,7 @@ If a change in your contributions to the project would help you get "credit" at 
 
 ## Don't just say you are an editor
 
-The Programming Historian is not like other journals. Make that clear by stating your role/roles when you describe your work on the project. If there is a role you take on that we don't formally recognise, then suggest that we do (see 'Make the project work for you).
+The Programming Historian is not like other journals. Make that clear by stating your role/roles when you describe your work on the project. If there is a role you take on that we don't formally recognise, then suggest that we do (see 'Make the project work for you). Equally, think about the skills you need to be an editor of the Programming Historian: you can use version control, you can do web publishing, you can work as a part of a multi-lingual team, you can resolve bugs, you can run a peer review process, you can work with contractors, you can translate peer-reviewed articles, you can manage complex workflows, you can develop sustainability plans, you can advise on running a charitable company, and so on. 
 
 ---
 
