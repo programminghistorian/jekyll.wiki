@@ -18,11 +18,11 @@ If you think you would benefit from a formal letter sent to your manager outlini
 
 ## Practice "selling" the project's achievements
 
-It's always helpful to have a good sales pitch for the _Programming Historian_ so that you can give tangible evidence of its impact when the moment comes. Familiarize yourself with our key statistics - annual traffic reports, number of lessons in each language, size and make up of our team and contributors, list of awards or publicity. Find a way to tell a good-news story about the _Programming Historian_ that is backed up by evidence. 
+It's always helpful to have a good sales pitch for the _Programming Historian_ so that you can give tangible evidence of its impact when the moment comes. Familiarize yourself with our key statistics - annual traffic reports, number of lessons in each language, size and make up of our team and contributors, list of awards or publicity (and if you can't find this data, ask for it). Find a way to tell a good-news story about the _Programming Historian_ that is backed up by evidence. 
 
 ## Put the _Programming Historian_ in the context of scholarship
 
-Depending on your role, people like you may be expected by your instution to produce certain types of outputs. Perhaps scholarly research monographs or journal articles. The _Programming Historian_ doesn't always fit neatly into those categories. Find out what "counts" for you and then take a look at your contributions to the _Programming Historian_ and see how you can frame them (or even adjust them) to meet some of those needs.
+Depending on your role, people like you may be expected by your institution to produce certain types of outputs. Perhaps scholarly research monographs or journal articles. The _Programming Historian_ doesn't always fit neatly into those categories. Find out what "counts" for you and then take a look at your contributions to the _Programming Historian_ and see how you can frame them (or even adjust them) to meet some of those needs.
 
 ## Do research, host events, whatever works for you
 
@@ -34,7 +34,7 @@ If a change in your contributions to the project would help you get "credit" at 
 
 ## Don't just say you are an editor
 
-The Programming Historian is not like other journals. Make that clear by stating your role/roles when you describe your work on the project. If there is a role you take on that we don't formally recognise, then suggest that we do (see 'Make the project work for you). Equally, think about the skills you need to be an editor of the Programming Historian: you can use version control, you can do web publishing, you can work as a part of a multi-lingual team, you can resolve bugs, you can run a peer review process, you can work with contractors, you can translate peer-reviewed articles, you can manage complex workflows, you can develop sustainability plans, you can advise on running a charitable company, and so on. 
+The _Programming Historian_ is not like other journals. Make that clear by stating your role/roles when you describe your work on the project. If there is a role you take on that we don't formally recognise, then suggest that we do (see 'Make the project work for you). Equally, think about the skills you need to be an editor of the _Programming Historian_: you can use version control, you can do web publishing, you can work as a part of a multi-lingual team, you can resolve bugs, you can run a peer review process, you can work with contractors, you can translate peer-reviewed articles, you can manage complex workflows, you can develop sustainability plans, you can advise on running a charitable company, and so on. 
 
 ---
 
