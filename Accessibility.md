@@ -1,4 +1,8 @@
-Collecting a few pieces about technical implementations as they pertained to accessibility. 
+In spring 2021, Brandon performed a general accessibility audit using Google Chrome's Lighthouse feature. Below is some received wisdom from that process, but he might have missed things. In the future, you can find information for how to perform accessibility testing with Lighthouse here - https://developers.google.com/web/tools/lighthouse.
+
+### Contrast
+
+Our base theme had a lot of contrast issues. When Brandon performed an accessibility audit in May 2021, he tried to clean things up as best he could. But he might have missed things! Information for how to perform this particular test can be found here - https://web.dev/color-contrast/. In general, the smaller the text on the page the higher the contrast ratio has to be. 
 
 ### Translating Alt Text for Shared Images
 
