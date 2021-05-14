@@ -15,6 +15,7 @@ Technical Guidance
 - [[Technical Tutorial on Setting Up a New Language]]
 - [[Technical Tutorial on Search]]
 - [[Retiring a Lesson from the Twitter Bot]]
+- [[Accessibility]]
 
 Editorial Guidance
 - [[How to Request a New DOI]]
