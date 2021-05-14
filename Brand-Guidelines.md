@@ -4,7 +4,7 @@ Sometimes it can be easy to forget which logo to use, or what the exact name of 
 
 The title of the project is "Programming Historian". It was formerly known as "The Programming Historian 2". You can use the article "the" when the sentence makes better sense when it is included, but it should not be included as part of the project name.
 
-The title of the Spanish project is "Programming Historian en espanol".
+The title of the Spanish project is "Programming Historian en español".
 
 The title of the French project is "Programming Historian en français".
 
