@@ -17,8 +17,9 @@ A services can be:
 [[Link to Copyediting Service Instructions|Copyeditors]]
 
 * English (operational)
-* Spanish (in setup phase)
+* Spanish (operational)
 * French (in setup phase)
+* Portuguese (in setup phase)
 
 ## Paid Bug Assessment
 [[Link to Bug Assessment Service Instructions|Bug-Assessment]]
