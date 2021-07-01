@@ -7,6 +7,10 @@ As agreed at [1593](https://github.com/programminghistorian/jekyll/issues/1593) 
 
 To ensure that Team Leaders know what level of spending is feasible, ProgHist Ltd Board of Directors Meetings - held circa every 4 months (e.g. [1594](https://github.com/programminghistorian/jekyll/issues/1594)) - will review and report back to the ProgHist Members (that is, the all of the Project Team, see [1579](https://github.com/programminghistorian/jekyll/issues/1579)) via minutes on income, spend, and current value of Patreon and Institutional Partner Programme support.
 
+### Ongoing costs
+
+In the case of some ongoing costs, such as copyediting, it is time consuming for Team Leaders to ask for approval each time spending is required. In these instances, we ask that Team Leaders estimate expected spend before the start of the financial year (1 October) and communicate that estimate to the Finance Manager. Once approved, they will add those estimate to the budget projections for the financial year and work with the Publishing Assistant to keep track those ongoing costs (for example, how many copyedits the Spanish team have used since the start of the financial year). In the event that an ongoing cost is close to the estimated spend (for example, the Spanish team have used 4 of 5 copyedits by April), the Finance Manager will contact the Team Leaders who made the estimate to discuss is the budget needs to be increased.
+
 ### Closing a line of spending
 
 Spending isn't forever, so as agreed at [1796](https://github.com/programminghistorian/jekyll/issues/1796) we have a light policy in place for closing a line of spending, specifically:
