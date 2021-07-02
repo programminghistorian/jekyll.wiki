@@ -42,18 +42,44 @@ A services can be:
 * Portuguese (in setup phase)
 
 ---
+# Services Provided by Programming Historian Staff
 
-# Volunteer-Run Services
-
-## Voluntary New Member Training
+## New Member Training
 [[Link to New Member Training Instructions|Onboarding-Process-for-New-Editors]]
 
-This service is provided by a volunteer. (key contacts Maria José & Joshua)
+(key contacts Anisa)
 
 * English (operational)
 * Spanish (operational)
 * French (operational)
 * Portuguese (operational)
+
+## Team Meeting Management
+
+[[Link to Team Meeting Report Template|Meeting-Report-Template]] & 
+[[Link to Team Meeting Minutes Template|Meeting-Minutes-Template]]
+
+(key contacts Maria Jose, Anisa)
+
+* English (operational)
+* Spanish (operational)
+* French (operational)
+* Portuguese (operational)
+
+## Social Media Management 
+
+[[Link to Communication Team Page|Communication-Team]]
+
+(key contacts Jennifer, Anisa)
+
+* English (operational)
+* Spanish (operational)
+* French (operational)
+* Portuguese (operational)
+
+---
+
+# Volunteer-Run Services
 
 ## Voluntary Financial Management
 
@@ -73,33 +99,9 @@ This service is provided by a volunteer. (key contacts James)
 * French (operational)
 * Portuguese (operational)
 
-## Voluntary Team Meeting Management
-
-[[Link to Team Meeting Report Template|Meeting-Report-Template]] & 
-[[Link to Team Meeting Minutes Template|Meeting-Minutes-Template]]
-
-This service is provided by a volunteer. (key contacts Maria Jose)
-
-* English (operational)
-* Spanish (operational)
-* French (operational)
-* Portuguese (operational)
-
 ## Voluntary Archival Management 
 
 This service is provided by a volunteer. (key contacts James)
-
-* English (operational)
-* Spanish (operational)
-* French (operational)
-* Portuguese (operational)
-
-
-## Voluntary Social Media Management 
-
-[[Link to Communication Team Page|Communication-Team]]
-
-This service is provided by a volunteer. (key contacts Jennifer)
 
 * English (operational)
 * Spanish (operational)
@@ -118,10 +120,9 @@ This service is provided by a volunteer. (key contacts Zoe)
 * French (operational)
 * Portuguese (operational)
 
-
 ## Voluntary Fundraising Management
 
-This service is provided by a volunteer. (key contacts Adam & Anna-Maria)
+This service is provided by a volunteer. (key contacts Adam, Riva, & Anna-Maria)
 
 * English (operational)
 * Spanish (operational)
