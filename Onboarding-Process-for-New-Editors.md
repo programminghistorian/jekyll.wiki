@@ -29,14 +29,14 @@ If you are not on sabbatical, we will expect all members to adhere to our [Privi
 
 ## Your First Month
 
-In your first few weeks as a Programming Historian editor, there are a few tasks we need to complete to make sure you have access to all of the systems we use to administer the journal you'll be working on, and to make sure you have had a chance to learn how everything works. When you are invited to the project your ME will put you in touch with either the [Team Development Manager](https://programminghistorian.org/en/project-team) (for existing publications) or the [New Publications Manager](https://programminghistorian.org/en/project-team) (for teams in the setup phase).
+In your first few weeks as a Programming Historian editor, there are a few tasks we need to complete to make sure you have access to all of the systems we use to administer the journal you'll be working on, and to make sure you have had a chance to learn how everything works.
 
-This person will arrange a virtual meeting with you to collect the following information:
+Your ME will arrange a virtual meeting with you to collect the following information:
 
 - Your Google enabled Email Address
 - Your Github username (for contributing to our website)
 
-This person will also introduce you to someone who you can 'shadow' (watch and learn) during a live peer review process. This will let you learn how they manage the editorial process from start to finish, including working with authors and reviewers, and overcoming challenging situations if they arise. We will work with you to ensure you are partnered with someone who speaks a language you know well. Please note that English editors tend not to work on much translation so if your role is primarily to work on translations then it may not be appropriate to shadow an English editor. The person you are shadowing should give you a tour of our [Submission repository](https://github.com/programminghistorian/ph-submissions) and answer any questions you may have about the editorial process. To make this process as effective a learning experience as possible, you should read the [/contribute pages](https://programminghistorian.org/en/contribute) in your preferred language.
+Your ME will also introduce you to someone who you can 'shadow' (watch and learn) during a live peer review process. This will let you learn how they manage the editorial process from start to finish, including working with authors and reviewers, and overcoming challenging situations if they arise. We will work with you to ensure you are partnered with someone who speaks a language you know well. Please note that English editors tend not to work on much translation so if your role is primarily to work on translations then it may not be appropriate to shadow an English editor. The person you are shadowing should give you a tour of our [Submission repository](https://github.com/programminghistorian/ph-submissions) and answer any questions you may have about the editorial process. To make this process as effective a learning experience as possible, you should read the [/contribute pages](https://programminghistorian.org/en/contribute) in your preferred language.
 
 We also want to make sure you know how to do some of the more important technical tasks related to using our website, which is built using Jekyll, written in markdown, and uses Git pull requests to add new material. These processes may be unfamiliar to you so depending upon your previous experience you may find it helpful to go through the following tutorials:
 
@@ -59,6 +59,6 @@ Over the years we've identified a series of best practices for editors, which we
 
 ## A Final Meeting
 
-Once you have uploaded your information to the Project Team page, and have had a chance to shadow a lesson with an established author, you should contact your ME and either the Team Development Manager (existing publications) or the New Publications Manager (publications in setup) for a final virtual meeting to establish a 3-month plan for your involvement in the project. This is a chance to ask any outstanding questions and to share your goals with Programming Historian so that we can make sure you're able to contribute effectively and in a way that works best for you.
+Once you have uploaded your information to the Project Team page, and have had a chance to shadow a lesson with an established author, you should contact your ME for a final virtual meeting to establish a 3-month plan for your involvement in the project. This is a chance to ask any outstanding questions and to share your goals with Programming Historian so that we can make sure you're able to contribute effectively and in a way that works best for you.
 
 You are always welcome to request additional meetings and to express your wish to expand or change your role within the project. We look forward to working with you for many years, and want you to feel empowered to set your own course for your time with us. Again, welcome to the project, and thanks for joining our team.
