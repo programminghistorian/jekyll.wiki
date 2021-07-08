@@ -55,14 +55,14 @@ Additional Google Groups for teams:
 
 ## Twitter
 - purpose: to tweet about news and content
-- maintained by @jenniferisasi, @walshbr (administrators)
+- maintained by @jenniferisasi (administrator)
 - All members of the editorial board can have tweeting access. contact @jenniferisasi if you want access.
 - The account is linked to the following email: programminghistorian@gmail.com
 
 ## Twitter bot
 - purpose: Pre-compose tweets
-- maintained by: @walshbr (with the programming historian gmail account as owner/backup login)
-- notes for transfer: App is hosted at Heroku, which requires a Heroku account (currently linked to the Programming Historian gmail). The app uses Twitter credentials (the ProgHist Twitter account) as well as a Google Sheets keychain that exists can generated from the Google Cloud Console - instructions on the repo for [the Programming Historian Bot](https://github.com/programminghistorian/proghistbot). New admin would need to generate new custom keychain for Google Sheets, and ensure they have push privileges to Heroku.
+- maintained by: @zoeleblanc (with the programming historian gmail account as owner/backup login)
+- notes for transfer: App is hosted at Heroku, which requires a Heroku account (currently linked to the Programming Historian gmail). The app uses Twitter credentials (the ProgHist Twitter account) as well as a Google Sheets keychain that exists can generated from the Google Cloud Console - instructions on the repo for [the Programming Historian Bot](https://github.com/programminghistorian/proghistbot). New admin would need to generate new custom keychain for Google Sheets (or get the old one emailed to them), and ensure they have push privileges to Heroku.
 
 ## Google Analytics
 - purpose: Monitor site traffic
