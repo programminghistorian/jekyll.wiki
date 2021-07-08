@@ -77,6 +77,17 @@ A services can be:
 * French (operational)
 * Portuguese (operational)
 
+
+## Archival Management 
+
+(key contact Anisa)
+
+* English (operational)
+* Spanish (operational)
+* French (operational)
+* Portuguese (operational)
+
+
 ---
 
 # Volunteer-Run Services
@@ -98,16 +109,6 @@ This service is provided by a volunteer. (key contact James)
 * Spanish (operational)
 * French (operational)
 * Portuguese (operational)
-
-## Archival Management 
-
-This service is provided by a member of staff. (key contact Anisa)
-
-* English (operational)
-* Spanish (operational)
-* French (operational)
-* Portuguese (operational)
-
 
 ## Voluntary Website Management
 
