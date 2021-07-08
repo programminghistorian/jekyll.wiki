@@ -92,16 +92,16 @@ This service is provided by a volunteer. (key contacts James)
 
 ## Voluntary Business Administration 
 
-This service is provided by a volunteer. (key contacts James)
+This service is provided by a volunteer. (key contact James)
 
 * English (operational)
 * Spanish (operational)
 * French (operational)
 * Portuguese (operational)
 
-## Voluntary Archival Management 
+## Archival Management 
 
-This service is provided by a volunteer. (key contacts James)
+This service is provided by a member of staff. (key contact Anisa)
 
 * English (operational)
 * Spanish (operational)
