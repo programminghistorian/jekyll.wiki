@@ -4,10 +4,11 @@ This wiki contains Project Documentation for _The Programming Historian_, as wel
 
 ## Training for New Team Members
 
-Resources for new editors and those supporting them
+Resources for members and those supporting them
 
 * [[Onboarding-Process-for-New-Editors]] - NEW EDITORS PLEASE START HERE.
 * [[Leading-a-Shadowing-process]] - Guidelines for conducting an effective shadowing process.
+* [[Board-of-Director---Continuing-Development]] - Resources for trustees of the charity
 
 ## The Ombudsperson Role
 
