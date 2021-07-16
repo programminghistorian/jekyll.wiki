@@ -17,7 +17,7 @@ Any user/PH Team member/Editor/Editor of Translation/Managing Editor may report 
 
 	or 
 
-	b) Publishing Assistant will proceed to contact the Finance Manager to check budget for an external practitioner to carryout an assessment. If budget is available, the Publishing Assistant will contact external practitioner (list to be kept below on this Wiki page), agreeing a fee and the standard terms of service, moving to step 4).
+	b) Publishing Assistant will proceed to contact the Finance Manager to check budget for an external practitioner to carry out an assessment. If budget is available, the Publishing Assistant will contact an external practitioner (list to be kept below on this Wiki page), agreeing a fee and the standard terms of service, moving to step 4).
 
 	Note: External assessors will be hired as sole traders for individual pieces of work, and will not be employees of ProgHist ltd. The Publishing Assistant will remain external assessors' point of contact.
 
