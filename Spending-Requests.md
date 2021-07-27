@@ -2,7 +2,7 @@ ProgHist Ltd raises money so that the Programming Historian Editorial Board to s
 
 As agreed at [1593](https://github.com/programminghistorian/jekyll/issues/1593) spending requests should made using the following process:
 
-1. Team Leaders put in spending requests to Finance Manager (currently, [Baker](https://programminghistorian.org/en/project-team)) via email. Requests should be on the PH-Expenses2021.docx form.
+1. Team Leaders put in spending requests to Finance Manager (currently, [Baker](https://programminghistorian.org/en/project-team)) via email. Requests should be on the [Expense Request Form](https://github.com/programminghistorian/project-and-business-archive/blob/master/business/Finances/ExpenseForm/PH-Expenses2021.docx).
 2. Finance Manager discusses request from Team Leaders and makes decision, seeking advice from wider team as appropriate.
 
 To ensure that Team Leaders know what level of spending is feasible, ProgHist Ltd Board of Directors Meetings - held circa every 4 months (e.g. [1594](https://github.com/programminghistorian/jekyll/issues/1594)) - will review and report back to the ProgHist Members (that is, the all of the Project Team, see [1579](https://github.com/programminghistorian/jekyll/issues/1579)) via minutes on income, spend, and current value of Patreon and Institutional Partner Programme support.
