@@ -2,7 +2,6 @@ The Global Team is responsible for managing new global DH initiatives for The Pr
 
 It consists of the following roles:
  - Team Lead (Jessica Parr) 
- - New Publications Manager (Joshua Ortiz Baco)
  - Member (Sofia Papastamkou)
  - Member (Riva Quiroga)
 
@@ -11,10 +10,6 @@ It consists of the following roles:
 ## Team Lead
 
 The Team Lead is responsible for helping to coordinate team goals and initiatives related to increasing cultural and linguistic diversity, as well as facilitating communication between the Global Team and other _Programming Historian_ teams.
-
-## New Publications Manager
-
-This person helps new publications get up to speed with the project, including acting as a key contact point and helping new members to onboard into their role.
 
 ## Team Member
 
