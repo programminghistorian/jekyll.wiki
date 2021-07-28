@@ -57,6 +57,14 @@ Processes and Policies for Spending or Raising Money
 * [[ProgHist-services-to-Publications]] - status of services offered to Publications by ProgHist Ltd
 * [[Donations and Fundraising Policies]] - information on accepting and raising money.
 
+Human Resources
+- [[Privileges-and-Responsibilities-of-Membership]]
+- [[Admin-when-team-members-step-down]]
+- [[Team-Leader-Selection-Process]]
+- [[Managing-Editor-Handover]]
+- [[Checklist-for-Sabbaticals]]
+- [[New Publications Policy]]
+
 ## Project Structure - 'Publications'
 
 * [[Editorial Team]] - information on the Editorial Team and its functions and responsibilities
