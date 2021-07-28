@@ -44,6 +44,7 @@ Finances
 Human Resources
 - [[Privileges-and-Responsibilities-of-Membership]]
 - [[Admin-when-team-members-step-down]]
+- [[Team-Leader-Selection-Process]]
 - [[Managing-Editor-Handover]]
 - [[Checklist-for-Sabbaticals]]
 - [[New Publications Policy]]
