@@ -50,7 +50,7 @@ For Managing Editors
 
 Processes and Policies for Spending or Raising Money
 
-* [[Spending-Requests]] - our policy on how to make a request to spend ProgHist Ltd funds.
+* [[Spending-Requests-and-Reimbursement]] - our policy on how to make a request to spend ProgHist Ltd funds.
 * [[Project Costs]] - information on things we pay for at present or would like to pay for.
 * [[Team Funding Capabilities]]
 * [[Funding Opportunities]] - a list of grant calls and funds we might approach.
