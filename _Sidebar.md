@@ -35,7 +35,7 @@ Social Guidance
 
 Finances
 - [[Project Costs]]
-- [[Spending Requests]]
+- [[Spending-Requests-and-Reimbursement]]
 - [[Team Funding Capabilities]]
 - [[Funding Opportunities]]
 - [[Invoice Template]]
