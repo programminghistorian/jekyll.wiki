@@ -7,11 +7,8 @@ The technical team holds monthly Skype calls organized by the team leads, who ar
 
 ## Team members
 - Jennifer Isasi
-- Brandon Walsh
 - Anna-Maria Sichani
-
-## Stakeholders
-- Sofia Papastamkou
+- Alex Wermer-Colan
 
 ## Issue triage workflow
 
