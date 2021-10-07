@@ -21,8 +21,8 @@ A services can be:
 * French (in setup phase)
 * Portuguese (in setup phase)
 
-## Paid Bug Assessment
-[[Link to Bug Assessment Service Instructions|Bug-Assessment]]
+## Paid Lesson Maintenance Service
+[[Link to Lesson Maintenance Service Instructions|Lesson-Maintenance-Workflow]]
 
 * English (operational)
 * Spanish (operational)
