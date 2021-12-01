@@ -72,11 +72,13 @@ NOTE: This guidance will help you navigate each phase, step-by-step.
 **Create**
 - Navigate to the [Issues tab of our Submissions Repository](https://github.com/programminghistorian/ph-submissions/issues) and click "New Issue”
 - Add the author's GitHub @username and the lesson's title to the Submission Template
+
 NOTE: Choose a lesson title that is short but descriptive
 
 **Assign**
 - Establish that you will be coordinating this Issue: click on the words "assign yourself”
 - Co-assign your Mentor. Click on the word "Assignees" and search for their @username
+
 NOTE:  Your Mentor will shadow the workflow from start to finish, and will be happy to contribute if they observe that you need support
 
 **Label**
@@ -86,6 +88,7 @@ NOTE:  Your Mentor will shadow the workflow from start to finish, and will be ha
 
 **Submit**
 - Click "Submit New Issue”
+
 NOTE: The Issue provides a forum for peer discussion and contain a link to a live preview of the lesson as the draft progresses
 
 **Project Board**
@@ -93,6 +96,7 @@ NOTE: The Issue provides a forum for peer discussion and contain a link to a liv
 - Identify the 'card' representing this lesson in the "Proposals" column
 - Drag and drop the card into the next column on the right, headed “Submissions”
 - Add your name to the card, and paste in a link to the Issue
+
 NOTE:  The URL will have the following structure: https://github.com/programminghistorian/ph-submissions/issues/xxxx
 
 **Concordance**
@@ -250,19 +254,22 @@ As you read the lesson, keep in mind **usability**, **sustainability**, **access
 - Refer back to the lesson's objectives: ask yourself whether and how effectively it meets those aims. Are the objectives explicit?
 - Consider the suitability of the piece as a 'lesson': a means of learning, a tool of teaching
 - Think about the lesson’s structure: does it progress logically? Do section headings provide clear signposts?
+
 NOTE: Our users; especially those with cognitive disabilities or who use screen-readers, tell us that they want to know what the lesson can teach them in the opening paragraph.
 
 - Think about the lesson's intended audience: how might readers perceive its difficulty level?
 - Notice the lesson's tone: how does the author speak to their reader? 
 - Are specialist terms defined? 
 - Have pre-requisites of skills and knowledge been explained? 
-- Could identifying further resources or existing Programming Historian lessons enable less-experienced readers to gain that knowledge? 
+- Could identifying further resources or existing _Programming Historian_ lessons enable less-experienced readers to gain that knowledge? 
+
 NOTE: We want our lessons to empower and inspire people to learn.
 
 **Sustainability**
 - Are software versions and technical dependencies clearly established in the introduction?
 - Which computing environments were the lesson’s methods tested in? 
 - Have potential errors and challenges been pre-empted? Are troubleshooting steps included? 
+
 NOTE: We ask authors to limit their use of screenshots, which can inadvertently limit the lesson and its instructions to a specific version of a Graphical User Interface. Encourage general methodological overviews instead. 
 
 **Accessibility** 
@@ -277,6 +284,7 @@ NOTE: We ask authors to limit their use of screenshots, which can inadvertently 
 - Do the tools and methods taught in the lesson have multi-lingual documentation?
 - Are resources and images culturally specific? Could they confuse or offend some of our readers?
 - Do case studies make use of freely available data sources and examples?
+
 NOTE: As an organisation, we are committed to open source values so, where possible, we ask authors to utilise open formats, programming languages and software.
 
 ***
@@ -392,6 +400,7 @@ NOTE: Your shared objective is to publish a useful and sustainable technical res
 #### 4.1 Metadata
 
 - Consider the lesson’s `difficulty` level
+
 NOTE: We tag each lesson either Beginner , Intermediate or Advanced to help our readers evaluate which lessons will suit their skill level. [add guidance on how to define ‘difficulty’, see Issue #2325]
 
 - Choose a `topic` group
@@ -407,6 +416,7 @@ NOTE: A meaningful topic tag will help our readers to find lessons that relate t
 #### 4.2 Author info
 
 - An `abstract` of their lesson, 1-3 sentences
+
 NOTE: The abstract will form the summary available beneath the lesson title in our [Lesson Index](https://programminghistorian.org/en/lessons/) and will also be included within the lesson’s header.
 
 - A brief `bio`*,  1 sentence, e.g., [Author’s Name] is an assistant professor in the Department of [Subject] at the University of [City]
@@ -414,7 +424,7 @@ NOTE: The abstract will form the summary available beneath the lesson title in o
 - Their Permission to Publish. Ask the author to post a comment in the Issue giving their permission for us to publish their lesson [see Proposal Template]
 - Remind the author that they can adapt their statement from the template if they wish
 
-NOTE: *only needed if this is the first lesson the author has written for Programming Historian
+NOTE: *only needed if this is the first lesson the author has written for _Programming Historian_
 
 ***
 
@@ -572,7 +582,7 @@ Post a comment in the Issue, mentioning the @editor and @managingeditor, to let 
 
 ### 5 Copyedit
 
-**Re-label**
+**Relabel**
 - Remove the "Under Review" label from the Issue 
 - Replace with the  "In Copyedit" label, to indicate that the lesson has moved into the next phase of the editorial workflow
 
@@ -651,7 +661,8 @@ Be alert to the presentation of:
 - citations
 - endnotes 
 - bibliographic references
-NOTE: Programming Historian uses [The Chicago Manual of Style, 17th Edition](https://www.chicagomanualofstyle.org/tools_citationguide/citation-guide-1.html) reference system.
+
+NOTE: _Programming Historian_ uses [The Chicago Manual of Style, 17th Edition](https://www.chicagomanualofstyle.org/tools_citationguide/citation-guide-1.html) reference system.
 
 
 ***
@@ -705,7 +716,7 @@ Carefully review the live lesson preview, double checking:
 - ORCiD (if available) 
 - the author’s Permission to Publish statement
 
-If this is the first lesson the author has written for Programming Historian, add their information to our author directory:
+If this is the first lesson the author has written for _Programming Historian_, add their information to our author directory:
 - Navigate to the Code tab of our Jekyll repository, and open the directory “_data”
 - Inside, you will find a sequence of .yml files, one of which is called “ph_authors.yml”
 - Open the file, click the edit icon, then scroll to the foot of the page
