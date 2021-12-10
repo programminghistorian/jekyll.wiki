@@ -51,8 +51,11 @@ While the content of _The Programming Historian_ is tracked and hosted on GitHub
 
 ## Twitter
 - purpose: to tweet about news and content
-- maintained by @jenniferisasi (administrator), @anisa-hawes
-- The account is linked to the following email: programminghistorian@gmail.com
+- new members can be set up as Contributors or Admins via [TweetDeck](https://tweetdeck.twitter.com/)
+- instructions for [how to Manage Teams and Team Roles on TweetDeck](https://help.twitter.com/en/using-twitter/tweetdeck-teams)
+- maintained by: @jenniferisasi and @anisa-hawes (Administrators)
+- account is linked to the following email: programminghistorian@gmail.com
+
 
 ## Twitter bot
 - purpose: Pre-compose tweets
