@@ -41,7 +41,7 @@ While the content of _The Programming Historian_ is tracked and hosted on GitHub
 - purpose: a database that holds details of our publication's re-use policies (eg open access, embargoes, etc)
 - maintained by @acrymble
 - no password and no direct account details. Updates are made using their online forms.
-- currently lists English, Spanish, French publications.
+- lists English, Spanish, French and Portuguese publications.
 - our entry: https://v2.sherpa.ac.uk/id/publisher/62625
 
 ## Netlify
@@ -79,7 +79,7 @@ While the content of _The Programming Historian_ is tracked and hosted on GitHub
 ## Patreon
 - purpose: accepting donations
 - maintained by: @drjwbaker, linked to programminghistorian@gmail.com account
-- at present the following people know the password: @acrymble, @drjwbaker. If you need to get in, do a password reset via programminghistorian@gmail.com.
+- at present the following people know the password: @acrymble, @drjwbaker, @anisa-hawes. If you need to get in, do a password reset via programminghistorian@gmail.com.
 - Linked to Paypal for scheduled check out 5th of each month.
 
 ## Paypal
@@ -114,6 +114,6 @@ While the content of _The Programming Historian_ is tracked and hosted on GitHub
 
 ## [Perma.cc](https://perma.cc/)
 - purpose: limit link rot
-- maintained by: @hawc2
+- maintained by: @hawc2, @anisa-hawes
 - login using shared gmail
-- at present the following people know the password: @drjwbaker @hawc2
+- at present the following people know the password: @drjwbaker, @hawc2, @anisa-hawes
