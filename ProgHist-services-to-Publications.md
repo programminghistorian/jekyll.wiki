@@ -18,7 +18,7 @@ A services can be:
 
 * English (operational)
 * Spanish (operational)
-* French (in setup phase)
+* French (operational)
 * Portuguese (in setup phase)
 
 ## Paid Lesson Maintenance Service
