@@ -1,6 +1,6 @@
 In order to improve the communication strategies of The Programming Historian the Communications Team was created in June 2019. 
 
-It was dissolved in December 2021 and the duties have been absorbed by a member of staff.
+Apart from the Project Manager at Large, this team was dissolved in December 2021 and the duties have been absorbed by a member of staff.
 
 ## Communication Manager
 
