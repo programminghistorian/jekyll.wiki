@@ -1,5 +1,7 @@
 In order to improve the communication strategies of The Programming Historian the Communications Team was created in June 2019. 
 
+It was dissolved in December 2021 and the duties have been absorbed by a member of staff.
+
 ## Communication Manager
 
 The Communication Manager's role is defined as "Responsible for managing and developing communication channels". 
@@ -31,7 +33,7 @@ The role of the Project Manager at Large is to keep the team focused on achievin
 
 We have traditionally made these 1-year roles, from June to June. The following people have acted in the signaled capacity in the Communications Team and may be consulted for advice:
 * Communication Manager
-  * Jennifer Isasi (April 2019- ) 
+  * Jennifer Isasi (April 2019-December 2021) 
 * Education Manager 
   * Anna-Maria Sichani (June 2019-2021)
   * Abolished from 2021 
