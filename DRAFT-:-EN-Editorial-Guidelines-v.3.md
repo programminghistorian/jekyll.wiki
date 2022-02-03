@@ -251,7 +251,7 @@ NOTE: At any time, either of you can review a detailed Commit history, to see pr
 - When you have two peer reviewers agreed,  share our reviewer guidelines with them. This will support their understanding of their role, and make our expectations clear
 
 ***
-### Open Peer Review
+### 3 Open Peer Review
 In our view, Phase 3 is integral to publishing collaborative, productive, and sustainable lessons.
 - *Programming Historian* is proud to use an open peer review model
 - In the spirit of openness, peer review discussion takes place within the Issue’s comments thread, unless the author specifically requests a closed review
@@ -363,17 +363,17 @@ NOTE: *A bio is only needed if this is the author’s first lesson for Programmi
 #### 4.4 Checklist
 
 Collate the information in this Checklist and post it as a comment in the Issue.
-[ ] Difficulty   
-[ ] Activity    
-[ ] Topic   
-[ ] Abstract   
-[ ] Bio   
-[ ] ORCiD   
-[ ] Permission to Publish
+- Difficulty   
+- Activity    
+- Topic   
+- Abstract   
+- Bio   
+- ORCiD   
+- Permission to Publish
 
 ***
 
-### Copyedit
+### 5 Copyedit
 Phase 5 is a Support Step performed either by our Publishing Assistant or a freelance copyeditor. Before copyediting begins, you need to complete a few administrational tasks.
 
 #### Re-label the Issue
