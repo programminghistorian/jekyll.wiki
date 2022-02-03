@@ -19,8 +19,7 @@ List of approved copyeditors. Email Adam Crymble for contact details (Managing E
 
 English
 
-- Anandi Silva Knuppel
-- Emma Battell Lowman
+- Anisa Hawes
 
 Spanish
 
