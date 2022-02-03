@@ -34,6 +34,7 @@ The role of the Project Manager at Large is to keep the team focused on achievin
 We have traditionally made these 1-year roles, from June to June. The following people have acted in the signaled capacity in the Communications Team and may be consulted for advice:
 * Communication Manager
   * Jennifer Isasi (April 2019-December 2021) 
+  * Abolished from 2021 
 * Education Manager 
   * Anna-Maria Sichani (June 2019-2021)
   * Abolished from 2021 
@@ -41,4 +42,4 @@ We have traditionally made these 1-year roles, from June to June. The following 
   * Adam Crymble (2019-2020)
   * Abolished from 2021
 * Project Manager at Large
-  * Maria José Afanador Llach
+  * Maria José Afanador Llach (2019-)
