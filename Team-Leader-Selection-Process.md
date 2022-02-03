@@ -1,7 +1,7 @@
 This process was discussed and agreed in https://github.com/programminghistorian/jekyll/issues/1986 by the Project Team. It affects the appointment of the following roles:
 
 1. Global Lead
-2. Comms Lead
+2. Comms Lead (discontinued 2021)
 3. Tech Lead
 4. ProgHist Chair
 5. Project Manager at Large
