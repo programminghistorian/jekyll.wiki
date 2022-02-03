@@ -70,7 +70,7 @@ A services can be:
 
 [[Link to Communication Team Page|Communication-Team]]
 
-(key contacts Jennifer, Anisa)
+(key contacts Anisa)
 
 * English (operational)
 * Spanish (operational)
@@ -90,40 +90,40 @@ A services can be:
 
 ---
 
-# Volunteer-Run Services
+# Academic Service-Run Services
 
-## Voluntary Financial Management
+## Financial Management
 
-This service is provided by a volunteer. (key contacts James)
-
-* English (operational)
-* Spanish (operational)
-* French (operational)
-* Portuguese (operational)
-
-## Voluntary Business Administration 
-
-This service is provided by a volunteer. (key contact James)
+This service is provided by someone as part of their Academic Service to the profession. (key contacts James)
 
 * English (operational)
 * Spanish (operational)
 * French (operational)
 * Portuguese (operational)
 
-## Voluntary Website Management
+## Business Administration 
+
+This service is provided by someone as part of their Academic Service to the profession. (key contact James)
+
+* English (operational)
+* Spanish (operational)
+* French (operational)
+* Portuguese (operational)
+
+## Website Management
 
 [[Link to Technical Team Page|Technical-Team]]
 
-This service is provided by a volunteer. (key contacts Zoe)
+This service is provided by someone as part of their Academic Service to the profession. (key contacts Zoe)
 
 * English (operational)
 * Spanish (operational)
 * French (operational)
 * Portuguese (operational)
 
-## Voluntary Fundraising Management
+## Fundraising Management
 
-This service is provided by a volunteer. (key contacts Adam, Riva, & Anna-Maria)
+This service is provided by someone as part of their Academic Service to the profession. (key contacts Adam, Riva, & Anna-Maria)
 
 * English (operational)
 * Spanish (operational)
