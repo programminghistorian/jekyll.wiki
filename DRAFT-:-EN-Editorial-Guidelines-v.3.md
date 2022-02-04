@@ -37,23 +37,23 @@ We’re in the process of changing the way we train new editors, so we’d be gr
 
 #### Our Publishing Assistant will
 - help you to add your profile to our website via our Jekyll Repository
-- introduce you to our Submissions Repository
-- show you the Project Board we use to track lessons as they progress
+- introduce you to our [Submissions Repository](https://github.com/programminghistorian/ph-submissions)
+- show you the [Project Board](https://github.com/programminghistorian/jekyll/projects/3) we use to track lessons as they progress
 
 #### Your Mentor a fellow editor, will
 - shadow and support your first editorial tasks
 - be your first point of contact for advice or questions
 
 #### Take some time to read
-- the author, reviewer and translator guidelines pages of our website
-- the Privileges and Responsibilities of Membership page of our Wiki
+- the [author](https://programminghistorian.org/en/author-guidelines), [reviewer](https://programminghistorian.org/en/reviewer-guidelines) and [translator](https://programminghistorian.org/en/translator-guidelines) guidelines pages of our website
+- the [Privileges and Responsibilities of Membership](https://github.com/programminghistorian/jekyll/wiki/Privileges-and-Responsibilities-of-Membership) page of our Wiki
 
 #### Our editorial workflow
 - uses GitHub — both as a platform for peer discussion and as a site for publication
 - moves through six key phases: **Submission**, **Initial Edit**, **Open Peer Review**, **Recommendation**, **Copyedit** and **Publication**.
 
 #### Our lessons are written and edited in Markdown
-- Sarah Simpkin's lesson Getting Started with Markdown will help you develop this skill
+- Sarah Simpkin's lesson [Getting Started with Markdown](https://programminghistorian.org/en/lessons/getting-started-with-markdown) will help you develop this skill
 - All editing happens within GitHub
 You may find Text Editors such as Atom or Visual Code Studio useful when composing or revising Markdown
 We don’t use the Microsoft Office suite or edit with Tracked Changes
@@ -75,7 +75,7 @@ introduce you to the author(s) you'll be working with
 In this phase of the workflow, you’ll create a new GitHub Issue to represent the lesson. This Issue will provide a space for communication and collaboration throughout the editorial workflow. It will also contain a link to a live preview of the lesson as the draft progresses.
 
 #### Create
-- Navigate to the Issues tab of our Submissions Repository and click "New Issue”
+- Navigate to the [Issues tab of our Submissions Repository](https://github.com/programminghistorian/ph-submissions/issues) and click "New Issue”
 - Name the Issue with the lesson’s title — choose a lesson title that is short but descriptive
 - Insert the title of the lesson and the author's GitHub @username to the Submission Template
 
@@ -94,13 +94,13 @@ NOTE:  Your Mentor will shadow the workflow from start to finish, and will be ha
 - Click "Submit New Issue”
 
 #### Project Board
-- Navigate to the Project Board
+- Navigate to the [Project Board](https://github.com/programminghistorian/jekyll/projects/3)
 - Identify the 'card' representing this lesson in the "Proposals" column
 - Drag and drop the card into the next column on the right, headed “Submitted Tutorials”
 - Add your name to the card, and paste in a link to the Issue. The URL will have the following structure: https://github.com/programminghistorian/ph-submissions/issues/xxxx
 
 #### Concordance
-- Navigate to the Lesson Concordance Google Sheet and sign in to make edits;
+- Navigate to the [Lesson Concordance Google Sheet](https://docs.google.com/spreadsheets/d/1vrvZTygZLfQRoQildD667Xcgzhf_reQC8Nq4OD-BRIA/edit#gid=0) and sign in to make edits;
 ##### If you are working on an original lesson
 - Add a new row to the Sheet
 - Enter the title of your lesson in the correct language column (leave the adjacent cells blank if you are unsure what the translated titles would be)
@@ -114,20 +114,20 @@ NOTE:  Your Mentor will shadow the workflow from start to finish, and will be ha
 #### 1.2 New Materials
 You’ll receive the new lesson directly from the author, by email or file transfer. It’s your responsibility to upload the various materials (text, images, data files) to the appropriate file directory locations within our Submissions Repository — the following sections will guide you.
 
-*We are in the process of revising this part of the workflow, so please contact our Publishing Assistant for technical support if you need help along the way.*
+*We are in the process of revising this part of the workflow, so please [contact our Publishing Assistant](mailto:anisa.hawes@icloud.com) for technical support if you need help along the way.*
 
 #### Upload lesson text
 - Start with the lesson’s text. It will be a Markdown file, with the extension .md
 - Re-name the Markdown file carefully — it needs to correspond directly with the lesson title
 - Don’t include spaces in the filename; use hyphens instead, e.g., lesson-file-name-here.md
-- Navigate to the Code tab of our Submissions Repository
+- Navigate to the [Code tab of our Submissions Repository](https://github.com/programminghistorian/ph-submissions)
 - Open the directory /en (English)
 - Find two sub-directories: “drafts” and “published”. Nested within “drafts”, you’ll find two further folders: “originals” and “translations”
 - Upload the Markdown file into either “originals” or  “translations”, as appropriate
 - To upload the file, click "Add File" then select "Upload Files”.
 
 #### Prepare Images and Assets
-- If you have also received images and/or data files as part of the lesson materials, navigate back to the Code tab of our Submissions Repository
+- If you have also received images and/or data files as part of the lesson materials, navigate back to the [Code tab of our Submissions Repository](https://github.com/programminghistorian/ph-submissions)
 
 Authors should have delivered their image and data files in two separate folders.
 - Make sure that all the lesson’s images are in one folder, and all the data files are in another
@@ -138,8 +138,8 @@ We ask authors to give their image files consistent, meaningful names that help 
 - Remember that the order of images in the lesson may change during Peer Review and, if so, the image file names will need to be updated
 
 #### Upload Images and Assets
-- To upload images, navigate to Images
-- To upload data files, navigate to Assets
+- To upload images, navigate to [Images](https://github.com/programminghistorian/ph-submissions/tree/gh-pages/images)
+- To upload data files, navigate to [Assets](https://github.com/programminghistorian/ph-submissions/tree/gh-pages/assets)
 - Click "Add File" then select "Upload Files”
 
 NOTE: Neither of these directories have sub-directories – images and assets for all lessons, in all languages, live here.
@@ -230,7 +230,7 @@ NOTE: At any time, either of you can review a detailed Commit history, to see pr
 - Replace it with the label "Under Review" to indicate that the lesson has moved into a new phase of the editorial workflow
 
 #### Update the Project Board
-- Navigate to the Project Board
+- Navigate to the [Project Board](https://github.com/programminghistorian/jekyll/projects/3)
 - Drag and drop the card representing your lesson in “Submitted Tutorials" to the next column on the right, headed "Under Review”
 
 #### 2.4 Identify and Contact Peer Reviewers
@@ -242,13 +242,13 @@ NOTE: At any time, either of you can review a detailed Commit history, to see pr
 
 #### Who to contact
 - As part of our commitment to diversity, we encourage you to make a sufficient effort to invite reviewers who are distinct from you either by gender, nationality, race, age, or academic background
-- These two short videos may be useful: Finding Peer Reviewers for Technical Tutorials (5:06), Approaching Peer Reviewers for Technical Tutorials (9:06)
+- These two short videos may be useful: [Finding Peer Reviewers for Technical Tutorials](https://www.youtube.com/watch?v=jp0yCePvX-k) (5:06), [Approaching Peer Reviewers for Technical Tutorials](https://www.youtube.com/watch?v=lNxuXd12jsA) (9:06)
 
 #### How to coordinate requests
-- Navigate to the Reviewer Tracking Google Sheet, and sign in to make edits
+- Navigate to the [Reviewer Tracking Google Sheet](https://docs.google.com/spreadsheets/d/1EMQyVpIYnWjNr4hEQDDilkUl28gGPA2gSLjp61_AFgM/edit#gid=456827024), and sign in to make edits
 - Check the Tracking Sheet to ensure that the reviewer has not been contacted recently by another editor – we limit requests to once per year
 - Fill in the date you make initial contact, the reviewer’s name, your name, the lesson’s title, and (when you receive it) their response
-- When you have two peer reviewers agreed,  share our reviewer guidelines with them. This will support their understanding of their role, and make our expectations clear
+- When you have two peer reviewers agreed,  share our [reviewer guidelines](https://programminghistorian.org/en/reviewer-guidelines) with them. This will support their understanding of their role, and make our expectations clear
 
 ***
 ### 3 Open Peer Review
@@ -265,9 +265,9 @@ In our view, Phase 3 is integral to publishing collaborative, productive, and su
 #### Start the conversation
 - Explain that you’ve already provided initial feedback on the lesson, and worked with the author to complete a first revision
 - Share the URL which directs to the live preview, so the reviewers can read it in their browsers
-- Re-share our reviewer guidelines
+- Re-share our [reviewer guidelines](https://programminghistorian.org/en/reviewer-guidelines)
 - Mention that members of our wider community are also invited to offer feedback, which they may contribute to the Issue’s comments thread
-- Remind participants of our Code of Ethics: feedback must be constructive, and all communication must be respectful, as defined in our Anti-Harassment Policy and guided by our commitment to Safe Spaces
+- Remind participants of our Code of Ethics: feedback must be constructive, and all communication must be respectful, as defined in our Anti-Harassment Policy and guided by our [commitment to Safe Spaces](https://programminghistorian.org/posts/PH-commitment-to-diversity)
 
 #### Next steps
 - Agree on a timeframe with the reviewers to return their comments — a month is usually reasonable
@@ -280,7 +280,7 @@ In our view, Phase 3 is integral to publishing collaborative, productive, and su
 - Replace it with the label “Author Revising" to indicate that the lesson has moved into a new phase of the editorial workflow
 
 #### Update the Project Board
-- Navigate to the Project Board
+- Navigate to the [Project Board](https://github.com/programminghistorian/jekyll/projects/3)
 - Drag and drop the card representing your lesson in “Under Review" to the next column on the right, headed "Author Revising”
 
 #### 3.2 Develop
@@ -318,7 +318,7 @@ Phase 4 is about making final preparations ahead of copyediting: you need to cho
 #### Select
 - Source a copyright-free image to represent the lesson
 - Select a non-offensive, book image (not a photograph) at least 200 pixels width and height
-- - Image collections of the British Library, Internet Archive Book Images, Library of Congress Maps or the Virtual Manuscript Library of Switzerland are useful places to search
+- - Image collections of the [British Library](https://www.flickr.com/photos/britishlibrary), [Internet Archive Book Images](https://www.flickr.com/photos/internetarchivebookimages), [Library of Congress Maps](https://www.loc.gov/maps/collections) or the [Virtual Manuscript Library of Switzerland](https://www.flickr.com/photos/e-codices) are useful places to search
 
 #### Save two versions
 - Save it as a .png
@@ -340,21 +340,21 @@ Phase 4 is about making final preparations ahead of copyediting: you need to cho
 
 #### 4.2 Metadata
 - Consider the lesson’s `difficulty` level
-NOTE: We tag each lesson either Beginner , Intermediate or Advanced to help our readers evaluate which lessons will suit their skill level. *We are in the process of revising guidance about how to define ‘difficulty’. Please contact Sarah Melton if you need assistance.*
+NOTE: We tag each lesson either Beginner , Intermediate or Advanced to help our readers evaluate which lessons will suit their skill level. *We are in the process of revising guidance about how to define ‘difficulty’. Please [contact Sarah Melton](mailto:sarah.melton1@gmail.com) if you need assistance.*
 - Consider which research phase or “activity” the lesson supports
 - - Choose from the `activity` categories: Acquire; Transform; Analyze; Present; Sustain
 - Choose a `topic` group — a meaningful topic tag will help our readers to find lessons that relate to their learning goals
-- - You’ll find descriptions of each topic in English, French, Portuguese, and Spanish within our Jekyll Repository
+- - You’ll find [descriptions of each topic](https://github.com/programminghistorian/jekyll/blob/gh-pages/_data/topics.yml) in English, French, Portuguese, and Spanish within our Jekyll Repository
 - - Choose multiple topics if you need to
 If none of the existing topics sound right, you can suggest a new one
 
 #### 4.3 Author info
 
 - An `abstract` of their lesson, 1-3 sentences
-NOTE: The abstract will form the summary available beneath the lesson title in our Lesson Index and will also be included within the lesson’s header.
+NOTE: The abstract will form the summary available beneath the lesson title in our [Lesson Index](https://programminghistorian.org/en/lessons/) and will also be included within the lesson’s header.
 - A brief `bio`*,  1 sentence, e.g., [Author’s Name] is an assistant professor in the Department of [Subject] at the University of [City]
 NOTE: *A bio is only needed if this is the author’s first lesson for Programming Historian
-- Their ORCiD, if they have one
+- Their [ORCiD](https://orcid.org/), if they have one
 - Their Permission to Publish. Ask the author to post a comment in the Issue giving their permission for us to publish their lesson:
 > I the author|translator hereby grant a non-exclusive license to ProgHist Ltd to allow *The Programming Historian* English|en français|en español|em português to publish the tutorial in this Issue (including abstract, tables, figures, data, and supplemental material) under a CC-BY license.
 
@@ -381,7 +381,7 @@ Phase 5 is a Support Step performed either by our Publishing Assistant or a free
 - Replace with the  "In Copyedit" label, to indicate that the lesson has moved into the next phase of the editorial workflow
 
 #### Update the Project Board
-- Navigate to the Project Board
+- Navigate to the [Project Board](https://github.com/programminghistorian/jekyll/projects/3)d
 - Drag and drop the card representing your lesson from the "Under Review" column, to the next column on the right "In Copyedit”
 
 #### Next Steps
@@ -396,7 +396,7 @@ Phase 5 is a Support Step performed either by our Publishing Assistant or a free
 **Support Step** _Our copyediting workflow involves:_
 - _Checking the text for clarity, readability, typing mistakes and grammatical errors_
 - _A full review of the Markdown file to check the lesson’s layout and structure_
-- _Replacing all external links included in the lesson with archival perma.cc hyperlinks_
+- _Replacing all external links included in the lesson with archival [perma.cc](https://perma.cc/) hyperlinks_
 _Our Publishing Assistant will undertake/oversee this process. They’ll let you and your Managing Editor know when Phase 5 is complete._
 
 ***
@@ -428,7 +428,7 @@ You have some very important final tasks:
 
 #### Initiate and activate promotion
 - We use a Twitter Bot as a tool to regularly remind our followers about old (and new) lessons
-- To add this lesson to the pipeline, you’ll need our Twitter Bot Google Sheet
+- To add this lesson to the pipeline, you’ll need [our Twitter Bot Google Sheet](https://docs.google.com/spreadsheets/d/1o-C-3WwfcEYWipIFb112tkuM-XOI8pVVpA9_sag9Ph8/edit#gid=1625380994)
 - Ask your Mentor for the access link, and sign in to make edits
 - Scroll to the foot of the page, create a new row and enter the following:
   - “message_one” (column A) a short Tweet to be posted early in the week
