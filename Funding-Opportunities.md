@@ -12,3 +12,4 @@ This page contains a non-exhausting set of calls that are or may be of interest 
 ## US
 * Andrew Mellon Foundation - (https://github.com/programminghistorian/jekyll/issues/1691)
 * Arcadia Fund - Supporting open access (https://www.arcadiafund.org.uk/grants/open-access/)
+* Code for Science & Society has an annual call (January) to fund events that focus on improving the sustainability of open source software, open scholarship, and the open data community (10-20K USD). https://eventfund.codeforscience.org/about-the-fund/
