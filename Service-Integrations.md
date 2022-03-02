@@ -10,6 +10,11 @@ While the content of _The Programming Historian_ is tracked and hosted on GitHub
 - maintained by @acrymble and linked to his phone number. Recovery email address is adam.crymble@gmail.com
 - at present the following people know the password: @acrymble, @drjwbaker, @ZoeLeBlanc, @awc2, @spapastamkou. 
 
+We also have a Google For Non Profits workspace that comes with a Gmail account for use by staff
+- admin@programminghistorian.org
+- maintained by @anisa-hawes
+- password known by @anisa-hawes, @drjwbaker, @acrymble
+
 ## Google Groups
 - Programminghistorian@googlegroups.com 
 - purpose: for internal emails only for members of the editorial board
