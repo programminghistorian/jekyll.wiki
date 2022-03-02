@@ -1,0 +1,1 @@
+The Service Integrations page has been moved to our [Private Repo](https://github.com/programminghistorian/project-and-business-archive/blob/master/Service%20Integrations/ProgHist-Service-Integrations.md)
