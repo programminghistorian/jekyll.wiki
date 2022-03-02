@@ -69,12 +69,8 @@ We also have a Google For Non Profits workspace that comes with a Gmail account 
 
 ## Domain Name
 - purpose: Gives us the custom url `programminghistorian.org`
-- maintained by: Jessica Otis jotis2@gmu.edu. If contact required, email Jessica cc'ing chnm@gmu.edu (center administrator) or webmaster@chnm.gmu.edu (systems administrator).
-
-## Cloudflare
-- purpose: Provides HTTPS
-- maintained by: @mdlincoln **This person is no longer a member of the team. This needs urgent action**
-- notes for transfer: Current admin removes `programminghistorian.org` from their Cloudflare account, allowing a new admin to add it to _their_ Cloudflare account.
+- Provided by Google Nonprofits, connected to the programminghistorian@gmail.com
+- Maintained by James Baker
 
 ## Zenodo
 - purpose: deposit location for project citation.
