@@ -19,7 +19,7 @@ We also have a Google For Non Profits workspace that comes with a Gmail account 
 - Programminghistorian@googlegroups.com 
 - purpose: for internal emails only for members of the editorial board
 - Connected to programminghistorian@gmail.com account.
-- maintained by @jenniferisasi. @joshuaGOB has admin rights.
+- maintained by @acrymble has admin rights.
 
 - PH-English@googlegroups.com
 - purpose: for internal emails of English Publication
