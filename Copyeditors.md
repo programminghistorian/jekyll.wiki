@@ -24,3 +24,8 @@ English
 Spanish
 
 - José Antonio Motilla
+
+French
+
+- Hélène Beauchef
+- Anne-Laure Fréant
