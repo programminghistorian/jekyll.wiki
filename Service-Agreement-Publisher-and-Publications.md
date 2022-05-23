@@ -2,6 +2,7 @@
 
 * 2020 [The following service agreement was approved by the English, Spanish, French, and Portuguese Managing Editors, and by the Chair of ProgHist Ltd, Technical Lead, Global Lead, and Comms Lead in Summer/Autumn 2020. https://github.com/programminghistorian/jekyll/issues/1704]
 * 2021 [It was re-approved for 2021-22 by the English, Spanish, French, and Portuguese Managing Editors and by the Chair of ProgHist Ltd on 26 May 2021.]
+* 2022 [It was re-approved for 2022-23 by the English, Spanish, French, and Portuguese Managing Editors and by the Chair of ProgHist Ltd on 23 May 2022.]
 
 # Service Agreement
 
