@@ -7,6 +7,9 @@
 
 ---
 
+> Managing Editors should get in touch with our Publishing Assistant when they receive a Recommendation to Publish from an Editor. Copyediting is performed either by our Publishing Assistant (EN) or a freelance copyeditor (ES, FR and PT). That rates for copyeditors must be agreed by the Finance Manager or their assignee in advance of agreeing to any work, and will need to be based on availability of funds. That this should not vary substantially from agreed rates set by the Society for Editors and Proofreaders (https://www.sfep.org.uk/resources/suggested-minimum-rates/; https://www.the-efa.org/rates/). Local cost of living should be considered when setting rates, with an aim towards fairness. All quotes must be in GBP and payments will be made in GBP regardless of the local currency of the copyeditor. Note that in most cases expected spend on copyediting will be agreed at the beginning of the financial year (see '[Ongoing costs](https://github.com/programminghistorian/jekyll/wiki/Spending-Requests#ongoing-costs)')
+
+
 ### 1. Copyediting (original lessons only)
 _Notes for Copyeditors_
 
@@ -46,6 +49,8 @@ NOTE: We don't use the Git Pull Request system in our Submissions Repository, so
 - Post a comment in the Issue to confirm that your copyedits are ready for review
 
 ---
+
+> The following Steps 2 - 4 are undertaken by our Publishing Assistant. Step 2 is a full review of the Markdown file to check the lesson’s layout and structure. Step 3 involves replacing all external links included in the lesson with archival perma.cc hyperlinks. Step 4 is when the author/translator will be asked to complete declaration form to acknowledge their copyright and grant us permission to publish their lesson. Forms are currently available in [EN](https://github.com/programminghistorian/project-and-business-archive/blob/master/project/Copyright/Authorial-copyright-and-publishing-rights.pdf) and [ES](https://github.com/programminghistorian/project-and-business-archive/blob/master/project/Copyright/Derechos-de-autor-y-de-publicacio%CC%81n.pdf). Declaration forms should be emailed to: admin [at] programminghistorian.org.
 
 ### 2. Typesetting (all lessons)
 _Notes for Publishing Assistant_
@@ -93,19 +98,19 @@ _Notes for Publishing Assistant_
 
 ---
 
-1 - That until such time as our finances can fully and reliably cover the cost of copyediting, ProgHist ltd funds will only be used for copyediting, and professional fees / services needed to fulfil our legal requirements as a company.
+### Further notes
 
-2 - That copyeditors will be hired as sole traders for individual pieces of work, and will not be employees of ProgHist ltd.
+- Freelance copyeditors will be hired as sole traders for individual pieces of work, and will not be employees of ProgHist ltd.
 
-3 - That the Development Team will produce and maintain a list of approved copyeditors that Managing Editors can use to choose and engage a copyeditor for original lessons (translations are currently handled through a peer review process instead). ProgHist Directors and Members are encouraged to put themselves forward for inclusion on this list if they possess the relevant skills.
+- A list of approved copyeditors can be found below. Managing Editors can choose to engage a copyeditor for original lessons (translations are currently handled through a peer review process instead). ProgHist Directors and Members are encouraged to put themselves forward for inclusion on this list if they possess the relevant skills.
 
-4 - That rates for copyeditors must be agreed by the Finance Manager or their assignee in advance of agreeing to any work, and will need to be based on availability of funds. That this should not vary substantially from agreed rates set by the Society for Editors and Proofreaders (https://www.sfep.org.uk/resources/suggested-minimum-rates/; https://www.the-efa.org/rates/). Local cost of living should be considered when setting rates, with an aim towards fairness. All quotes must be in GBP and payments will be made in GBP regardless of the local currency of the copyeditor. Note that in most cases expected spend on copyediting will be agreed at the beginning of the financial year (see '[Ongoing costs](https://github.com/programminghistorian/jekyll/wiki/Spending-Requests#ongoing-costs)')
+- Rates for copyeditors must be agreed by the Finance Manager or their assignee in advance of agreeing to any work, and will need to be based on availability of funds. That this should not vary substantially from agreed rates set by the Society for Editors and Proofreaders (https://www.sfep.org.uk/resources/suggested-minimum-rates/; https://www.the-efa.org/rates/). Local cost of living should be considered when setting rates, with an aim towards fairness. All quotes must be in GBP and payments will be made in GBP regardless of the local currency of the copyeditor. Note that in most cases expected spend on copyediting will be agreed at the beginning of the financial year (see '[Ongoing costs](https://github.com/programminghistorian/jekyll/wiki/Spending-Requests#ongoing-costs)')
 
-5 - That the contact for the copyeditor will be the Managing Editor or their assignee.
+- The contact for freelance copyeditors will be the Managing Editor or the Publishing Assistant.
 
-6 - That invoices are sent to the Finance Manager or their assignee using the programminghistorian@gmail.com email address. All invoices must have the title of the lesson on them.
+- Invoices should be sent to the Finance Manager or their assignee using the programminghistorian@gmail.com email address. All invoices must include the title of the lesson.
 
-7 - That this policy be revisited at least once per year, or once item 1 above has been satisfied.
+- This policy be revisited at least once per year.
 
 ---
 List of approved copyeditors. Email Adam Crymble for contact details (Managing Editors only)
