@@ -34,7 +34,7 @@ Contributing to the website & other technical services
 For Managing Editors
 
 * [[How to Request a new DOI]]
-* [[Copyeditors]] - information on hiring copyeditors for lessons (managing editors only).
+* [[Achieving Sustainability: Copyediting, Typesetting, Archival Links, Copyright Agreements]] - information sustainability support steps.
 * [[Lesson-Maintenance-Workflow]] - information on how lesson maintenance is undertaken.
 * [[The Programming Historian Digital Object Identifier Policy (April 2020)]] - information on what DOIs are and our approach to them, including guidance on minor/major edits and in what cases they trigger new versions of articles, and in turn new DOIs.
 * [[ProgHist-services-to-Publications]] - status of services offered to Publications by ProgHist Ltd
