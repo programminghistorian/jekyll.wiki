@@ -25,9 +25,6 @@ The Managing Editor's name and contact information are available on the followin
 * https://programminghistorian.org/en/project-team
 * https://programminghistorian.org/es/equipo-de-proyecto
 * https://programminghistorian.org/fr/equipe-projet
-* https://programminghistorian.org/en/feedback
-* https://programminghistorian.org/es/retroalimentacion
-* https://programminghistorian.org/fr/reaction
 * https://programminghistorian.org/en/contribute
 * https://programminghistorian.org/es/contribuciones
 * https://programminghistorian.org/fr/contribuer
