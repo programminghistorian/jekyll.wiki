@@ -47,7 +47,7 @@ The key colours of the project are:
 * Dark Grey: #444444
 * Teal (French): #3d7c81
 * Dark Blue (Spanish): #535d7f
-* Mustard (Portuguese): rgb(136 104 20)
+* Mustard (Portuguese): #886814 / rgb (136 104 20)
 
 Additional colours that work well with the palette:
 Magenta: #882b4f
