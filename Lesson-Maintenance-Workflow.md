@@ -53,7 +53,7 @@ List of approved external assessors.
 
 ## English & French
 
-* Marie-Christine Boucher 
+* 
 
 ## Spanish
 
