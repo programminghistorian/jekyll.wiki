@@ -18,7 +18,3 @@ In the case of some ongoing costs, such as copyediting, it is time consuming for
 Spending isn't forever, so as agreed at [1796](https://github.com/programminghistorian/jekyll/issues/1796) we have a light policy in place for closing a line of spending, specifically:
 
 > The Treasurer has the authority to unilaterally halt all spending (for example, in the event of unexpected collapse in cash flow). However, this is a last resort. In most cases, if the Treasurer deems it necessary to plan for reduced spending (for example, our surplus is steadily being reduced or we are notified that a key income stream will be coming to an end), the Treasurer will bring a recommendation to the attention of the ProgHist Ltd Directors and directly impacted Team Leaders.
-
-### Reimbursement
-
-When you've spent some money that we've agreed to reimburse ([e.g. as part your publication's outreach budget](https://github.com/programminghistorian/jekyll/issues/2213)) send your receipts to James (programminghistorian@gmail.com) with a note on your preferred method of payment (e.g. bank transfer, paypal, etc), and we'll get you reimbursed.
