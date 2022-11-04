@@ -1,6 +1,6 @@
 In spring 2021, Brandon Walsh performed a general accessibility audit using Google Chrome's Lighthouse feature. Below is some received wisdom from that process, but he might have missed things. In the future, you can find information for how to perform accessibility testing with Lighthouse here - https://developers.google.com/web/tools/lighthouse.
 
-###Alt-text
+### Alt-text
 
 As part of our response to the recommendations outlined within Dr Kavanagh's report and discussed in [Issue #2072](https://github.com/programminghistorian/jekyll/issues/2072), we are committing to provide alt text for all figure images, plots and graphs included in lessons.
 
