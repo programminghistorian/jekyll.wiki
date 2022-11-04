@@ -28,6 +28,7 @@ Contributing to the website & other technical services
 * [[Technical Tutorial on Search]] - Instructions on how full text search works and how to add new languages
 * [[Retiring a Lesson from the Twitter Bot]] - Instructions for removing a lesson from the Twitter bot when a lesson must be retired. 
 * [Twitter bot spreadsheet](https://docs.google.com/spreadsheets/d/1o-C-3WwfcEYWipIFb112tkuM-XOI8pVVpA9_sag9Ph8/edit#gid=1625380994)
+* [[Achieving Accessibility: Alt text, Colour, Contrast]]
 
 ## Editorial Guidance
 
