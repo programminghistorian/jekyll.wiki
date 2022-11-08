@@ -27,6 +27,7 @@ Editorial Guidance
 - [[Service-Agreement-Publisher-and-Publications]]
 - [[ProgHist-services-to-Publications]]
 - [[Technical Tutorial on Setting Up a New Language]]
+- [[Editor Recruitment]]
 
 Social Guidance
 - [[Requesting Translation Guidelines]]
