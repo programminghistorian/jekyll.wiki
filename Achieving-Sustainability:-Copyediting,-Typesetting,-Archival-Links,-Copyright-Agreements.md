@@ -102,7 +102,7 @@ _Notes for Publishing Assistant_
 
 - Freelance copyeditors will be hired as sole traders for individual pieces of work, and will not be employees of ProgHist ltd.
 
-- A list of approved copyeditors can be found below. Managing Editors can choose to engage a copyeditor for original lessons (translations are currently handled through a peer review process instead). ProgHist Directors and Members are encouraged to put themselves forward for inclusion on this list if they possess the relevant skills.
+- A list of approved copyeditors can be found below. Managing Editors can choose to engage a copyeditor for original lessons (translations are currently handled through a peer review process instead). ProgHist Members are encouraged to put themselves forward for inclusion on this list if they possess the relevant skills.
 
 - Rates for copyeditors must be agreed by the Finance Manager or their assignee in advance of agreeing to any work, and will need to be based on availability of funds. That this should not vary substantially from agreed rates set by the Society for Editors and Proofreaders (https://www.sfep.org.uk/resources/suggested-minimum-rates/; https://www.the-efa.org/rates/). Local cost of living should be considered when setting rates, with an aim towards fairness. All quotes must be in GBP and payments will be made in GBP regardless of the local currency of the copyeditor. Note that in most cases expected spend on copyediting will be agreed at the beginning of the financial year (see '[Ongoing costs](https://github.com/programminghistorian/jekyll/wiki/Spending-Requests#ongoing-costs)')
 
@@ -113,7 +113,7 @@ _Notes for Publishing Assistant_
 - This policy be revisited at least once per year.
 
 ---
-List of approved copyeditors. Email Adam Crymble for contact details (Managing Editors only)
+List of approved copyeditors. Email Anisa Hawes for contact details (Managing Editors only)
 
 English
 
