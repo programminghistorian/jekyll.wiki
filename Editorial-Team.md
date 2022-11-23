@@ -1,9 +1,10 @@
 The Editorial Team is responsible for managing the respective publications of the project.
 
 It consists of the following roles:
- - Managing Editor, English (Sarah Melton)
+ - Managing Editor, English (Alex Wermer Colan)
  - Managing Editor, Spanish (Riva Quiroga)
  - Managing Editor, French (Sofia Papastamkou)
+ - Managing Editor, Portuguese (Daniel Alves)
  - Editors (many and various)
 
 # Role Descriptions:
@@ -18,7 +19,7 @@ They are responsible for quality, and for managing expectations of editors, auth
 
 ## Editor
 
-Editors belong to one publication project (English, Spanish, or French), and report directly to the relevant Managing Editor. They are responsible for the peer review process and for following the guidelines set out in the Author's Guidelines, Reviewer's Guidelines, Translator's Guidelines, and Editor's Guidelines.
+Editors belong to one publication project (English, Spanish, French, Portugese), and report directly to the relevant Managing Editor. They are responsible for the peer review process and for following the guidelines set out in the Author's Guidelines, Reviewer's Guidelines, Translator's Guidelines, and Editor's Guidelines.
 
 They work with authors and reviewers to ensure that materials recommended to the Managing Editor for publication meet our standards, and are produced in a timely and collegial fashion.
 
