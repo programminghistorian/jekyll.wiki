@@ -59,7 +59,7 @@ A services can be:
 [[Link to Team Meeting Report Template|Meeting-Report-Template]] & 
 [[Link to Team Meeting Minutes Template|Meeting-Minutes-Template]]
 
-(key contacts Maria Jose, Anisa)
+(key contacts Anisa)
 
 * English (operational)
 * Spanish (operational)
@@ -70,7 +70,7 @@ A services can be:
 
 [[Link to Communication Team Page|Communication-Team]]
 
-(key contacts Anisa)
+(key contacts Gisele)
 
 * English (operational)
 * Spanish (operational)
@@ -123,7 +123,7 @@ This service is provided by someone as part of their Academic Service to the pro
 
 ## Fundraising Management
 
-This service is provided by someone as part of their Academic Service to the profession. (key contacts Adam, Riva, & Anna-Maria)
+(key contacts Gisele)
 
 * English (operational)
 * Spanish (operational)
