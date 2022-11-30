@@ -38,7 +38,7 @@ This is how I solved the issue of increasing the size of the vector files:
 
 ## Fonts
 
-The logo font is "Crete Round" (https://www.fontsquirrel.com/fonts/crete-round).
+The logo font is "Crete Round" (https://www.fontsquirrel.com/fonts/crete-round).  
 The body text font is "Quattrocento" (https://fonts.google.com/specimen/Quattrocento).
 
 ## Colours
