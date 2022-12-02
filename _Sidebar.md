@@ -21,7 +21,7 @@ Technical Guidance
 Editorial Guidance
 - [[Achieving Sustainability: Copyediting, Typesetting, Archival Links, Copyright Agreements]]
 - [[Achieving Sustainability: Lesson Maintenance Workflow]]
-- [[Achieving Sustainability: Agreed-terminology-PH-em-português]]
+- [[Achieving Sustainability-Agreed-terminology-PH-em-português]]
 - [[Training and Support for Editorial Work]]
 - [[The-Programming-Historian-Digital-Object-Identifier-Policy-(April-2020)]]
 - [[How to Request a New DOI]]
