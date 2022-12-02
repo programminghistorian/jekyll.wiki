@@ -19,11 +19,12 @@ Technical Guidance
 - [[Achieving-Accessibility-Alt-text-Colour-Contrast]]
 
 Editorial Guidance
-- [[How to Request a New DOI]]
 - [[Achieving Sustainability: Copyediting, Typesetting, Archival Links, Copyright Agreements]]
 - [[Achieving Sustainability: Lesson Maintenance Workflow]]
+- [[Achieving Sustainability: Agreed-terminology-PH-em-português]]
 - [[Training and Support for Editorial Work]]
 - [[The-Programming-Historian-Digital-Object-Identifier-Policy-(April-2020)]]
+- [[How to Request a New DOI]]
 - [[Service-Agreement-Publisher-and-Publications]]
 - [[ProgHist-services-to-Publications]]
 - [[Technical Tutorial on Setting Up a New Language]]
