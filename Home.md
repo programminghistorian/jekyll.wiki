@@ -32,14 +32,15 @@ Contributing to the website & other technical services
 
 ## Editorial Guidance
 
-For Managing Editors
 
-* [[How to Request a new DOI]]
 * [[Achieving Sustainability: Copyediting, Typesetting, Archival Links, Copyright Agreements]] - information about our sustainability support steps.
 * [[Achieving Sustainability: Lesson-Maintenance-Workflow]] - information on how lesson maintenance is undertaken.
+* [[Achieving Sustainability: Agreed-terminology-PH-em-português]] - a collaborative glossary of terms for the PT team
 * [[The Programming Historian Digital Object Identifier Policy (April 2020)]] - information on what DOIs are and our approach to them, including guidance on minor/major edits and in what cases they trigger new versions of articles, and in turn new DOIs.
+* [[How to Request a new DOI]]
 * [[ProgHist-services-to-Publications]] - status of services offered to Publications by ProgHist Ltd
 * [[Service-Agreement-Publisher-and-Publications]] - The agreement for services/expectations between the Publications and the Publishing Teams
+
 
 ## Social Guidance
 
