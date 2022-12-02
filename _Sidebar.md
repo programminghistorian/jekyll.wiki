@@ -60,5 +60,5 @@ Project Structure
 - [[Communication Team]]
 - [[Global Team]]
 
-Board of Directors
-- [[Board of Directors Responsibilities]]
+Board of Trustees
+- [[Board of Trustees Responsibilities]]
