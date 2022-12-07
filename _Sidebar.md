@@ -15,7 +15,7 @@ Technical Guidance
 - [[Technical Tutorial on Translation Links]]
 - [[Technical Tutorial on Setting Up a New Language]]
 - [[Technical Tutorial on Search]]
-- [[Retiring a Lesson from the Twitter Bot]]
+- [[Twitter Bot]]
 - [[Achieving-Accessibility-Alt-text-Colour-Contrast]]
 
 Editorial Guidance
