@@ -5,6 +5,7 @@ This page is a space to build a collaborative glossary of terms for use by edito
 Please contact @joanacvp or @anisa-hawes if you have questions. 
 
 
+
 ## Sugestões para melhorar a compatibilidade das traduções entre o português PT e o português BR
 * No caso das traduções feitas por colegas brasileiros pedimos que se privilegie a utilização de um português menos coloquial
 * No caso das traduções feitas por colegas portugueses pedimos que se privilegie a utilização de um português menos formal
@@ -18,72 +19,72 @@ Please contact @joanacvp or @anisa-hawes if you have questions.
 * Em caso de dúvida ter em consideração o glossário abaixo sobre a adoção de um termo em português PT ou em português BR. Este glossário está em permanente construção e podem ser acrescentados novos termos
 
 
+
 ## Glossário
 Organização: para cada termo em inglês, segue o termo a utilizar em português. **Quando o termo constar com um #**, então não se deve traduzir, devendo estas palavras ser colocadas em itálico no texto traduzido (p.e.: fazer o *backup* dos ficheiros).
-
-assets - recursos
-backup - # 
-blog - blogue
-browser - navegador de internet
-checklist - lista de verificação
-commit - #
-control points - pontos de controlo
-database - base de dados
-datasets - #
-e-mail - email
-feature - elemento/recurso (dependendo do contexto)
-feedback - #
-figure - imagem
-file - ficheiro
-filtering - filtro, filtrar ou filtragem
-flag - sinalizador
-fork - # (Vamos manter o inglês nos casos em que a referência é a funções específicas do GitHub)
-geocoding - geocodificação
-georeferencing - georreferenciamento
-hashtag - #
-host - hospedagem (para domínios web)
-inline frame - #
-issue - # (Vamos manter o inglês nos casos em que a referência é a funções específicas do GitHub, mas adaptamos para problema, discussão ou questão se for mencionado noutros contextos)
-layout - #
-lesson - lição
-link ou links - #
-linked open data - dados abertos vinculados
-login - #
-mouse - #
-ombudsperson - mediador ou mediadora
-online - #
-parser - #
-path - caminho ou endereço (dependendo do contexto)
-plot - plotar
-plugins - #
-post - #
-print - exibir/apresentar (para linhas de código)
-printscreen - captura de tela
-pull request - #
-query - # ("to query" pode ser traduzido como "consultar")
-report - relatar
-research - pesquisa
-researcher - pesquisador
-screenshots - capturas de tela
-slug - # 
-site - #
-small caps - versaletes
-snippet - trecho de código
-software - #
-spreadsheet - tabela de dados
-standard - padrão
-string - #
-tag - #
-team - equipe
-template - modelo
-thread - discussão
-thumbnail - miniatura
-to download - fazer (o) *download* (adaptar à organização/ordem da frase)
-underscore - subtraço
-upload - #
-username- nome do usuário
-users - usuários
-webpage - página web
-website - #
-workshop - #
+* assets - recursos
+* backup - # 
+* blog - blogue
+* browser - navegador de internet
+* checklist - lista de verificação
+* commit - #
+* control points - pontos de controlo
+* database - base de dados
+* datasets - #
+* e-mail - email
+* feature - elemento/recurso (dependendo do contexto)
+* feedback - #
+* figure - imagem
+* file - ficheiro
+* filtering - filtro, filtrar ou filtragem
+* flag - sinalizador
+* fork - # (Vamos manter o inglês nos casos em que a referência é a funções específicas do GitHub)
+* geocoding - geocodificação
+* georeferencing - georreferenciamento
+* hashtag - #
+* host - hospedagem (para domínios web)
+* inline frame - #
+* issue - # (Vamos manter o inglês nos casos em que a referência é a funções específicas do GitHub, mas adaptamos para problema, discussão ou questão se for mencionado noutros contextos)
+* layout - #
+* lesson - lição
+* link ou links - #
+* linked open data - dados abertos vinculados
+* login - #
+* mouse - #
+* ombudsperson - mediador ou mediadora
+* online - #
+* parser - #
+* path - caminho ou endereço (dependendo do contexto)
+* plot - plotar
+* plugins - #
+* post - #
+* print - exibir/apresentar (para linhas de código)
+* printscreen - captura de tela
+* pull request - #
+* query - # ("to query" pode ser traduzido como "consultar")
+* report - relatar
+* research - pesquisa
+* researcher - pesquisador
+* screenshots - capturas de tela
+* slug - # 
+* site - #
+* small caps - versaletes
+* snippet - trecho de código
+* software - #
+* spreadsheet - tabela de dados
+* standard - padrão
+* string - #
+* tag - #
+* team - equipe
+* template - modelo
+* thread - discussão
+* thumbnail - miniatura
+* to download - fazer (o) *download* (adaptar à organização/ordem da frase)
+* underscore - subtraço
+* upload - #
+* username- nome do usuário
+* users - usuários
+* webpage - página web
+* website - #
+* workshop - #
 
