@@ -49,6 +49,7 @@ Human Resources
 - [[Managing-Editor-Handover]]
 - [[Checklist-for-Sabbaticals]]
 - [[New Publications Policy]]
+- [[Parental-Leave-Policy]]
 
 Project Management
 - [[Meeting Report Template]]
