@@ -17,6 +17,7 @@ Technical Guidance
 - [[Technical Tutorial on Search]]
 - [[Twitter Bot]]
 - [[Achieving-Accessibility-Alt-text-Colour-Contrast]]
+- [[Achieving-Accessibility:-Training-Options]]
 
 Editorial Guidance
 - [[Achieving Sustainability: Copyediting, Typesetting, Archival Links, Copyright Agreements]]
