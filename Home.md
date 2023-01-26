@@ -65,6 +65,7 @@ Processes and Policies for Spending or Raising Money
 * [[Managing-Editor-Handover]]
 * [[Checklist-for-Sabbaticals]]
 * [[New Publications Policy]]
+* [[Parental Leave Policy]]
 
 ## Project Structure - 'Publications'
 
