@@ -73,6 +73,9 @@ We create public-facing content so it is important that we learn to follow best-
 **University of British Columbia**
 - University of British Columbia's OER Accessibility Toolkit: https://open.ubc.ca/oer-accessibility-toolkit/
 
+**University College London**
+- UCL's Digital Accessibility resource includes a guide to accessible visuals and use of colour: https://www.ucl.ac.uk/isd/services/accessibility-disability-it/digital-accessibility-hub/digital-accessibility-resources-and-0
+
 **UK Home Office**
 - A poster on how design decisions affect various disabilities: https://github.com/UKHomeOffice/posters/blob/master/accessibility/dos-donts/posters_en-UK/accessibility-posters-set.pdf 
 
