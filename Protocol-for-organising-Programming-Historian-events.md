@@ -24,6 +24,12 @@ Spanish: ask for the support of the Spanish team to spread the word among their 
 Past events have been shared to: Humanidades Digitales Hispánicas (Spain) and Asociación Argentina de HD [Jenn]; LatamHD mailing list that is managed by the Red de HD http://humanidadesdigitales.net/ in Mexico [mariajoafana]; and tweeted by @HDHispanicas [Humanidades Digitales Hispánicas]
 
 English: ask for the support of the English team to spread the word among their contacts and students; Royal Historical Society newsletter, H-net, H-Soz-Kult, Digital Humanities channel in Slack
+https://sites.google.com/view/ai4lam
+Europeana Research Community (via Rebecca Kahn) https://pro.europeana.eu/page/europeana-research
+whatever we think of it, dh-humanist is still going https://dhhumanist.org/
+https://www.jiscmail.ac.uk/cgi-bin/webadmin?A0=DIGITALSCHOLARSHIP
+
+Possibly sending information to some of the listservs listed [here](https://wiki.code4lib.org/List_of_Listservs) and [here](https://wiki.code4lib.org/MailingList)
 
 Digital Humanities Summer Institute mailing list - email event to [institute@lists.uvic.ca](mailto:institute@lists.uvic.ca)
 
