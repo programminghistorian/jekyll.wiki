@@ -1,4 +1,4 @@
-Steps to put together Programming Historian events:
+Steps to organise events:
 
 - Create a ticket to share information about the event with the team.
 - Check if the Zoom account is free on the date. If guest speakers will be invited, check if the date is suitable for everyone at least 3 months in advance.
