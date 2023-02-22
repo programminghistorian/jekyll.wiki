@@ -55,6 +55,7 @@ Human Resources
 Project Management
 - [[Meeting Report Template]]
 - [[Meeting Minutes Template]]
+- [[Protocol for organising Programming Historian events]]
 
 Project Structure
 - [[Editorial Team]]
