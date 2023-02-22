@@ -95,7 +95,7 @@ Description and remit of the subteams that form the 'publisher', providing infra
 * [[Managing-Editor-Handover]] - guidance for the transition between Managing Editors.
 * [[Checklist-for-Sabbaticals]] - for members of the editorial board considering a sabbatical from the project.
 * [[New Publications Policy]] - information for anyone seeking to put together a new team focused on another language.
-* [[Protocol for organising Programming Historian events]] - information on how to organise and promote events.
+* [[Protocol for organising events]] - information on how to organise and promote events.
 
 
 
