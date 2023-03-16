@@ -2,8 +2,8 @@ The Editorial Team is responsible for managing the respective publications of th
 
 It consists of the following roles:
  - Managing Editor, English (Alex Wermer Colan)
- - Managing Editor, Spanish (Riva Quiroga)
- - Managing Editor, French (Sofia Papastamkou)
+ - Managing Editor, Spanish (Jennifer Isasi)
+ - Managing Editor, French (Marie Flesch)
  - Managing Editor, Portuguese (Daniel Alves)
  - Editors (many and various)
 
