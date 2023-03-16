@@ -115,7 +115,8 @@ English:
 Spanish:
 * Antonio Rojas (2017-2018)
 * Maria José Afanador-Llach (2018-2019)
-* Riva Quiroga (2019-Present)
+* Riva Quiroga (2019-2023)
+* Jennifer Isasi (2023-Present)
 
 French
 * Sofia Papastamkou (2018-2022)
