@@ -1,15 +1,24 @@
-The following is a list of actions that need to be taken when a team member steps down from the project
+### The following can be used as an 'off-boarding' Issue template
 
-* Remove Google Groups access (@anisa-hawes)
-* Remove Google Analytics access (@acrymble) - only applicable to longer-serving members
-* Remove Github Jekyll access (@acrymble) - only applicable to longer-serving members
-* Remove Github ph-submissions access (@anisa-hawes)
-* Remove yourself from the Project Team Member list https://github.com/orgs/programminghistorian/teams/project-team/members (@NAME)
-* Remove from ProgHist Ltd register of members (@drjwbaker)
-* Remove Twitter access (@anisa-hawes)
-* Change team: true to team: false, and add team_end: YYYY to the  _data/ph_authors.yml file to remove the person from the Project Team page (@anisa-hawes)
-* Check that they have no open issues assigned to them on either the Jekyll repository or the Submissions Repository (team leader).
-* Review service integrations page to ensure that they do not have any associated integrations tied to their accounts (@anisa-hawes). 
-* If they hold any other team roles, inform @anisa-hawes that a replacement is needed.
+---
 
-Wish them well, and invite them to keep in touch.
+@editor is stepping down for the EN/ES/FR/PT team. 
+
+The following is a list of actions that need to be taken:
+
+- [ ] Reassign any open issues assigned to @editor (@managingeditor)
+- [ ] Remove from our Github organisation Jekyll (@ZoeLeBlanc)
+- [ ] Remove Write access to ph_submissions (@anisa-hawes)
+- [ ] Remove from ProgHist Ltd register of members (@drjwbaker)
+- [ ] Remove from the Project Team pages of our website (@anisa-hawes)
+- [ ] Remove Google Groups + social channels access (@anisa-hawes)
+- [ ] Review service integrations (@anisa-hawes)
+
+Thank you for your contributions to _Programming Historian_. We wish you well, and hope you will keep in touch.
+
+---
+
+
+> Notes:
+> To remove from Project Team pages: Change `team: true` to `team: false`, and add `team_end: YYYY` to the  `_data/ph_authors.yml`
+
