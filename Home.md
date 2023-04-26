@@ -1,16 +1,16 @@
 # New Wiki
 
 ## Section A
-[Page A1](https://github.com/programminghistorian/jekyll/wiki/Page-A1)  
-[Page A2](https://github.com/programminghistorian/jekyll/wiki/Page-A2)  
-[Page A3](https://github.com/programminghistorian/jekyll/wiki/Page-A3)  
-[Page A4](https://github.com/programminghistorian/jekyll/wiki/Page-A4)  
+[Page-A1](https://github.com/programminghistorian/jekyll/wiki/Page-A1)  
+[Page-A2](https://github.com/programminghistorian/jekyll/wiki/Page-A2)  
+[Page-A3](https://github.com/programminghistorian/jekyll/wiki/Page-A3)  
+[Page-A4](https://github.com/programminghistorian/jekyll/wiki/Page-A4)  
 
 ## Section B
-[Page B1](https://github.com/programminghistorian/jekyll/wiki/Page-B1)  
-[Page B2](https://github.com/programminghistorian/jekyll/wiki/Page-B2)  
-[Page B3](https://github.com/programminghistorian/jekyll/wiki/Page-B3)  
-[Page B4](https://github.com/programminghistorian/jekyll/wiki/Page-B4)  
+[Page-B1](https://github.com/programminghistorian/jekyll/wiki/Page-B1)  
+[Page-B2](https://github.com/programminghistorian/jekyll/wiki/Page-B2)  
+[Page-B3](https://github.com/programminghistorian/jekyll/wiki/Page-B3)  
+[Page-B4](https://github.com/programminghistorian/jekyll/wiki/Page-B4)  
 
 # Welcome to the Programming Historian wiki
 
