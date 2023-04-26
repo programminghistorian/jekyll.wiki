@@ -1,15 +1,21 @@
-## Publishing Tasks
+## New Wiki (in-progress)
 
-Phase 1 Submission 
-[[New-Materials]]  
-[[New-Issue]]  
+### Publishing Tasks  
 
-Phase 6 Sustainability Accessibility  
-[[Copyediting]]  
-[[Typesetting]]  
-[[Archival-Hyperlinks]]  
-[[Copyright]]
-[[DOI]]
+Phase 1 Submission     
+[[New-Materials]]      
+[[New-Issue]]    
+
+Phase 6 Sustainability Accessibility     
+[[Copyediting]]    
+[[Typesetting]]    
+[[Archival-Hyperlinks]]    
+[[Copyright]]  
+[[DOI]]  
+
+----
+
+## Old Wiki
 
 Training
 - [[Onboarding-Process-for-New-Editors]]
