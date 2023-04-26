@@ -121,21 +121,21 @@ Code blocks are created with three backticks above ```, and three backticks belo
 
 #### Notes
 
-1. The `slug:` needs to match the lesson-file-name **exactly**
+**1**. The `slug:` needs to match the lesson-file-name exactly
 
-2. The `date:` is the date of publication
+**2**. The `date:` is the date of publication
 
-3. The `difficulty:` is either 1, 2 or 3.
+**3**. The `difficulty:` is either 1, 2 or 3.
 `difficulty: 1` =Beginner; `difficulty: 2` =Intermediate; `difficulty: 3` =Advanced.
 
-4. The `activity:` field is completed with **one** of the following words:
+**4**. The `activity:` field is completed with **one** of the following words:
 `acquiring`, `transforming`, `analyzing`, `presenting`, `sustaining`
 
-5. The `topic:` field is completed using a choice of topics from those listed in `/jekyll/_data/topics.yml`. Topics need to be enclosed within square brackets. Topic names cannot include spaces, so use hyphens instead: data-manipulation. More than one topic can be chosen, simply separate with commas: `[lod, data-manipulation]`
+**5**. The `topic:` field is completed using a choice of topics from those listed in `/jekyll/_data/topics.yml`. Topics need to be enclosed within square brackets. Topic names cannot include spaces, so use hyphens instead: data-manipulation. More than one topic can be chosen, simply separate with commas: `[lod, data-manipulation]`
 
-6. If the lesson uses formulas, add another field to the YAML `mathjax: true` so that mathematical formulas will display correctly.
+**6**. If the lesson uses formulas, add another field to the YAML `mathjax: true` so that mathematical formulas will display correctly.
 
-7. This is how to add sequence logic to the YAML:
+**7**. This is how to add sequence logic to the YAML:
 
 ```
 sequence: 1
@@ -143,7 +143,7 @@ next: lesson-file-name-here
 series_total: 2 lessons
 ```
 
-8. This is how to add partnership logic to the YAML:
+**8**. This is how to add partnership logic to the YAML:
 
 ```
 lesson-partners: [Jisc, The National Archives]
@@ -158,16 +158,18 @@ partnership-url: /fr/jisc-tna-partenariat
 partnership-url: /pt/jisc-tna-parceria
 ```
 
-9. This is how to solve a problem that occurs where there are elements (links or images) interrupt a numbered sequence. We want the sequence to continue, and the solution is to add a backslash after the number like this:  `1\.` `2\.` etc.
+**9**. This is how to solve a problem that occurs where there are elements (links or images) interrupt a numbered sequence. We want the sequence to continue, and the solution is to add a backslash after the number like this:  `1\.` `2\.` etc.
 
-10. To make wide tables scrollable width-ways:
+**10**. To make wide tables scrollable width-ways:
 
 ```
 <div class="table-wrapper" markdown="block">
 </div>
 ```
 
-11. All figures must be accompanied by descriptive alt-text and concise captions. We use liquid syntax following this format:
+**11**. All figures must be accompanied by descriptive alt-text and concise captions. We use liquid syntax following this format:
 
-`{% include figure.html filename="file-name-1.png" alt="Visual description of figure image" caption="Figure 1. Caption text to display" %}`
+```
+{% include figure.html filename="file-name-1.png" alt="Visual description of figure image" caption="Figure 1. Caption text to display" %}
+```
  
