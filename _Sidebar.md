@@ -3,15 +3,15 @@
 ### Publishing Tasks  
 
 Phase 1 Submission     
-[[New-Materials]]      
-[[New-Issue]]    
+- [[New-Materials]]      
+- [[New-Issue]]    
 
 Phase 6 Sustainability Accessibility     
-[[Copyediting]]    
-[[Typesetting]]    
-[[Archival-Hyperlinks]]    
-[[Copyright]]  
-[[DOI]]  
+- [[Copyediting]]    
+- [[Typesetting]]    
+- [[Archival-Hyperlinks]]    
+- [[Copyright]]  
+- [[DOI]]  
 
 ----
 
