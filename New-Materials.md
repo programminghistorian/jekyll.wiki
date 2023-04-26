@@ -2,4 +2,167 @@
 
 ### New Materials
      
- 
+#### YAML template: original
+
+```
+---
+title: "Lesson Title"
+slug: lesson-file-name
+layout: lesson
+collection: lessons
+date: YYYY-MM-DD
+authors:
+- Forename Surname
+- Forename Surname
+reviewers:
+- Forename Surname
+- Forename Surname
+editors:
+- Forename Surname
+review-ticket: https://github.com/programminghistorian/ph-submissions/issues/XXX
+difficulty: 3
+activity: analyzing
+topics: [python, data-manipulation]
+abstract: Short abstract of this lesson
+avatar_alt: Visual description of lesson image
+doi: XX.XXXXX/phen0000
+---
+
+{% include toc.html %}
+
+```
+
+#### YAML template: translation
+
+```
+---
+title: "Lesson Title Here"
+slug: lesson-file-name-here
+original: original-lesson-file-name-here
+layout: lesson
+collection: lessons
+date: YYYY-MM-DD
+translation_date: YYYY-MM-DD
+authors:
+- Forename Surname
+- Forename Surname
+reviewers:
+- Forename Surname
+- Forename Surname
+editor:
+- Forename Surname
+translators:
+- Forename Surname
+- Forename Surname
+translation-editor:
+- Forename Surname
+translation-reviewers:
+- Forename Surname
+- Forename Surname
+review-ticket: https://github.com/programminghistorian/ph-submissions/issues/XXX
+difficulty: 2
+activity: analyzing
+topics: [python, data-manipulation]
+abstract: Short abstract of this lesson
+avatar_alt: Visual description of lesson image
+doi:
+---
+
+{% include toc.html %}
+
+```
+
+#### Lesson body template
+
+```
+# Section Title: Use Header One
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.[^1] Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+
+<div class="alert alert-info">
+Information or warning boxes can be created using HTML. We use <a href='https://getbootstrap.com/docs/4.0/components/alerts/'>Bootstrap Alerts</a> formatting. Information boxes are blue, and warning boxes are yellow.
+</div>
+
+Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+
+{% include figure.html filename="file-name-1.png" alt="Visual description of figure image" caption="Caption text to display" %}
+
+## Subsection Title: Use Header Two
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.[^2] Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.[^3]
+
+| Column | Column   | Column | Column |
+|--------|----------|--------|--------|
+| Row 1  | content  | TRUE   | 1      |
+| Row 2  | content  | TRUE   | 2      |
+| Row 3  | content  | TRUE   | 3      |
+
+
+## Subsection Title: Use Header Two
+
+Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur `inline code is created within single backticks`. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.[^4]
+
+{% include figure.html filename="file-name-2.png" alt="Visual description of figure image" caption="Caption text to display" %}
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua:
+
+
+Code blocks are created with three backticks above ```, and three backticks below ```.
+
+# Endnotes
+
+[^1]: Note1 Use [Chicago Manual of Style](https://www.chicagomanualofstyle.org/tools_citationguide/citation-guide-1.html) to format endnotes.    
+[^2]: Note2 This [practical guide from the University of York](https://subjectguides.york.ac.uk/referencing-style-guides/chicago) is useful.  
+[^3]: Note3  
+[^4]: Note4
+
+```
+
+
+#### Notes
+
+1. The `slug:` needs to match the lesson-file-name **exactly**
+
+2. The `date:` is the date of publication
+
+3. The `difficulty:` is either 1, 2 or 3.
+`difficulty: 1` =Beginner; `difficulty: 2` =Intermediate; `difficulty: 3` =Advanced.
+
+4. The `activity:` field is completed with **one** of the following words:
+`acquiring`, `transforming`, `analyzing`, `presenting`, `sustaining`
+
+5. The `topic:` field is completed using a choice of topics from those listed in `/jekyll/_data/topics.yml`. Topics need to be enclosed within square brackets. Topic names cannot include spaces, so use hyphens instead: data-manipulation. More than one topic can be chosen, simply separate with commas: `[lod, data-manipulation]`
+
+6. If the lesson uses formulas, add another field to the YAML `mathjax: true` so that mathematical formulas will display correctly.
+
+7. This is how to add sequence logic to the YAML:
+
+```
+sequence: 1
+next: lesson-file-name-here
+series_total: 2 lessons
+```
+
+8. This is how to add partnership logic to the YAML:
+
+```
+lesson-partners: [Jisc, The National Archives]
+partnership-url: /jisc-tna-partnership
+```
+
+Choose the URL appropriate to the language you are publishing in:
+
+```
+partnership-url: /es/jisc-tna-colaboracion
+partnership-url: /fr/jisc-tna-partenariat
+partnership-url: /pt/jisc-tna-parceria
+```
+
+9. This is how to solve a problem that occurs where there are elements (links or images) interrupt a numbered sequence. We want the sequence to continue, and the solution is to add a backslash after the number like this:  `1\.` `2\.` etc.
+
+10. To make wide tables scrollable width-ways:
+
+```
+<div class="table-wrapper" markdown="block">
+</div>
+```
