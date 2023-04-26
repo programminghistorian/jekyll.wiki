@@ -2,6 +2,11 @@
 
 ### DOI 
 
+#### [How to request a Digital Object Identifier (DOI)](#how-to-request-a-digital-object-identifier-doi-1)
+#### [The Programming Historian Digital Object Identifier Policy](#the-programming-historian-digital-object-identifier-policy-1)
+
+--- 
+
 #### How to request a Digital Object Identifier (DOI)
 
 1. Our Publishing Manager will email `library.cataloguing@sussex.ac.uk` cc-ing `Tim Haillay <t.haillay@sussex.ac.uk>` and `Annette Moore <a.moore@sussex.ac.uk>` 
@@ -47,7 +52,8 @@ When the Pull Request has been merged **VERY IMPORTANT**:
     - In the unlikely event there are validation errors, they will email you as well as our shared programminghistorian@gmail.com account. 
     - If they reply that the upload was successful, confirm that the DOI correctly redirects to the published lesson. Then celebrate!
 
-#### The Programming Historian Digital Object Identifier Policy (May 2020)
+#### The Programming Historian Digital Object Identifier Policy
+
 
 1.	From May 2020, every article published by the Programming Historian will be assigned (or be in the process of being assigned) a DOI. The assigned DOI will resolve to the published URL at https://programminghistorian.org (e.g. https://programminghistorian.org/fr/lecons/analyse-corpus-antconc)
 2.	DOIs are unique identifiers for objects, meaning that the content of the object is expected to be largely consistent over time. If we wish to publish a new object that significantly updates the content of the former object, that means creating a new DOI.
