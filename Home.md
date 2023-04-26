@@ -1,10 +1,10 @@
-# New Wiki
+## New Wiki
 
-## Section A
-[Page-A1](https://github.com/programminghistorian/jekyll/wiki/Page-A1)  
-[Page-A2](https://github.com/programminghistorian/jekyll/wiki/Page-A2)  
-[Page-A3](https://github.com/programminghistorian/jekyll/wiki/Page-A3)  
-[Page-A4](https://github.com/programminghistorian/jekyll/wiki/Page-A4)  
+### Publishing Tasks  
+
+Phase 1 Submission  
+[New Materials](https://github.com/programminghistorian/jekyll/wiki/New-Materials)  
+[New Issue](https://github.com/programminghistorian/jekyll/wiki/New-Issue)  
 
 ## Section B
 [Page-B1](https://github.com/programminghistorian/jekyll/wiki/Page-B1)  
