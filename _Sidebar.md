@@ -1,14 +1,14 @@
-Section A
-[[Page-A1]]
-[[Page-A2]]
-[[Page-A3]]
-[[Page-A4]]
+Section A  
+[[Page-A1]]  
+[[Page-A2]]  
+[[Page-A3]]  
+[[Page-A4]]  
 
-## Section B
-[[Page-B1]]
-[[Page-B2]]
-[[Page-B3]]
-[[Page-B4]]
+Section B  
+[[Page-B1]]  
+[[Page-B2]]  
+[[Page-B3]]  
+[[Page-B4]]  
 
 Training
 - [[Onboarding-Process-for-New-Editors]]
