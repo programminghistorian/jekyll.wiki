@@ -1,6 +1,12 @@
 ## Publishing Tasks: Phase 1 Submission  
 
 ### New Materials
+
+Contents of this page:
+- [YAML template: original](#yaml-template-original)
+- [YAML template: translation](#yaml-template-translation)
+- [Lesson body template](#lesson-body-template)
+- [Typesetting notes](#typesetting-notes)
      
 #### YAML template: original
 
@@ -119,7 +125,7 @@ Code blocks are created with three backticks above ```, and three backticks belo
 ```
 
 
-#### Notes
+#### Typesetting notes
 
 **1**. The `slug:` needs to match the lesson-file-name exactly
 
