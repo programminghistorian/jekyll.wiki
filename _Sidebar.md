@@ -1,14 +1,13 @@
-Section A  
-[[Page-A1]]  
-[[Page-A2]]  
-[[Page-A3]]  
-[[Page-A4]]  
+Publishing-Tasks-Phase-1-Submission 
+[[New-Materials]]  
+[[New-Issue]]  
 
-Section B  
-[[Page-B1]]  
-[[Page-B2]]  
-[[Page-B3]]  
-[[Page-B4]]  
+Publishing-Tasks-Phase-6-Sustainability-Accessibility  
+[[Copyediting]]  
+[[Typesetting]]  
+[[Archival-Hyperlinks]]  
+[[Copyright]]
+[[DOI]]
 
 Training
 - [[Onboarding-Process-for-New-Editors]]
