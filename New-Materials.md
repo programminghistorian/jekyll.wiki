@@ -166,3 +166,8 @@ partnership-url: /pt/jisc-tna-parceria
 <div class="table-wrapper" markdown="block">
 </div>
 ```
+
+11. All figures must be accompanied by descriptive alt-text and concise captions. We use liquid syntax following this format:
+
+`{% include figure.html filename="file-name-1.png" alt="Visual description of figure image" caption="Figure 1. Caption text to display" %}`
+ 
