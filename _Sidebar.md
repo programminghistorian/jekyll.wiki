@@ -1,8 +1,10 @@
-Publishing-Tasks-Phase-1-Submission 
+## Publishing Tasks
+
+Phase 1 Submission 
 [[New-Materials]]  
 [[New-Issue]]  
 
-Publishing-Tasks-Phase-6-Sustainability-Accessibility  
+Phase 6 Sustainability Accessibility  
 [[Copyediting]]  
 [[Typesetting]]  
 [[Archival-Hyperlinks]]  
