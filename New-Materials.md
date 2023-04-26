@@ -1,13 +1,18 @@
-## Publishing Tasks: Phase 1 Submission  
+## New Materials  
+### Publishing Tasks: Phase 1 Submission
 
-### New Materials
+---
 
 Contents of this page:
 - [YAML template: original](#yaml-template-original)
 - [YAML template: translation](#yaml-template-translation)
 - [Lesson body template](#lesson-body-template)
 - [Typesetting notes](#typesetting-notes)
-     
+- [Images: naming + sizing](#images)
+- [Directory locations](#directory-locations)
+
+---
+
 #### YAML template: original
 
 ```
