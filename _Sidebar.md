@@ -12,8 +12,8 @@ Phase 6 Sustainability Accessibility
 - [[Copyright]]  
 - [[DOI]]  
 
-Lesson Maintenance  
-- [[Triage]]
+Lessons  
+- [[Maintenance workflow]]
 
 #### Guidance on Language and Writing Style
 Agreed terminology
