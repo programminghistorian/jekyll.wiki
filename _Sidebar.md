@@ -13,6 +13,10 @@ Phase 6 Sustainability Accessibility
 - [[Copyright]]  
 - [[DOI]]  
 
+Agreed terminology
+- [[PH en français]]
+- [[PH em português]]
+
 ----
 
 ## Old Wiki
