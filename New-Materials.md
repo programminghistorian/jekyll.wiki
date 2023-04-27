@@ -8,8 +8,6 @@ Contents of this page:
 - [YAML template: translation](#yaml-template-translation)
 - [Lesson body template](#lesson-body-template)
 - [Notes](#notes)
-- [Images: naming + sizing](#images)
-- [Directory locations](#directory-locations)
 
 ---
 
