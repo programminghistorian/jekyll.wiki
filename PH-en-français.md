@@ -1,3 +1,7 @@
+## Agreed Terminology  
+
+### PH en français 
+
 La traduction des pages principales du site web (notamment celles accessibles depuis les parties du menu intitulées A propos et Contribuer) a nécessité des choix devant la multitude des possibilités offertes en français. Cette page a vocation de documenter ces choix afin de servir d'appui à l'équipe du _Programming Historian en français_. La première partie présente les choix faits pour traduire les termes de base liés à l'édition scientifique, tels les rôles des contributeurs et contributrices, la seconde porte porte sur l'écriture inclusive. 
 
 #### Termes de base de l'édition scientifique   
