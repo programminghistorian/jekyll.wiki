@@ -4,7 +4,8 @@
 Phase 1 Submission     
 - [[New Materials]]      
 - [[New Issue]]  
-- [[File Management]]  
+- [[File Management]] 
+- [[Image Naming Convention]] 
 
 Phase 6 Sustainability Accessibility     
 - [[Copyediting]]    
