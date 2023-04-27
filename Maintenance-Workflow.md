@@ -1,6 +1,6 @@
-## Lesson Maintenance  
+## Lessons  
 
-### Triage 
+### Maintenance Workflow
 
 Any user/PH Team member/Editor/Editor of Translation/Managing Editor may report a bug. The options for how to do so, are outlined [here]( https://programminghistorian.org/en/feedback).
 
