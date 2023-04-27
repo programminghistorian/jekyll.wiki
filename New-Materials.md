@@ -134,7 +134,7 @@ Code blocks are created with three backticks above ```, and three backticks belo
 
 **1**. The `slug:` needs to match the lesson-file-name exactly
 
-**2**. The `date:` is the date of publication
+**2**. The `date:` is the date of publication. The `translation_date:` is the date of publication of the translation.
 
 **3**. The `difficulty:` is either 1, 2 or 3.
 `difficulty: 1` =Beginner; `difficulty: 2` =Intermediate; `difficulty: 3` =Advanced.
