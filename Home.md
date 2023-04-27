@@ -11,7 +11,10 @@ Phase 6 Sustainability + Accessibility
 [Typesetting](https://github.com/programminghistorian/jekyll/wiki/Typesetting)  
 [Archival Hyperlinks](https://github.com/programminghistorian/jekyll/wiki/Archival-Hyperlinks)  
 [Copyright](https://github.com/programminghistorian/jekyll/wiki/Copyright)  
-[DOI](https://github.com/programminghistorian/jekyll/wiki/DOI)
+[DOI](https://github.com/programminghistorian/jekyll/wiki/DOI)  
+
+Lesson Maintenance  
+[Triage](
 
 ### Guidance on Language and Writing Style
 Agreed terminology   
