@@ -14,7 +14,7 @@ Phase 6 Sustainability Accessibility
 - [[Copyright]]  
 - [[DOI]]  
 
-Lessons  
+#### Lessons  
 - [[Defining Difficulty]]  
 - [[Maintenance workflow]]
 
