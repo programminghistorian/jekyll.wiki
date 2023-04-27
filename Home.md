@@ -14,7 +14,7 @@ Phase 6 Sustainability + Accessibility
 [DOI](https://github.com/programminghistorian/jekyll/wiki/DOI)  
 
 Lesson Maintenance  
-[Triage](https://github.com/programminghistorian/jekyll/wiki/Triage)
+[Triage](https://github.com/programminghistorian/jekyll/wiki/Maintenance-workflow)
 
 ### Guidance on Language and Writing Style
 Agreed terminology   
