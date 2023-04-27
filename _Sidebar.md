@@ -13,6 +13,7 @@ Phase 6 Sustainability Accessibility
 - [[DOI]]  
 
 Lessons  
+- [[Defining Difficulty]]  
 - [[Maintenance workflow]]
 
 #### Guidance on Language and Writing Style
