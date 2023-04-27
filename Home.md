@@ -24,6 +24,9 @@ Agreed terminology
 [PH en français](https://github.com/programminghistorian/jekyll/wiki/PH-en-français)  
 [PH em português](https://github.com/programminghistorian/jekyll/wiki/PH-em-português)
 
+### Accessibility
+[Descriptive Alt-text](
+
 # Welcome to the Programming Historian wiki
 
 This wiki contains Project Documentation for _The Programming Historian_, as well as pages concerning policies agreed by the Project Team Board, and generally of use only to the project team. These documents are currently only available in English.
