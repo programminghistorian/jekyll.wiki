@@ -6,11 +6,12 @@ Phase 1 Submission
 [New Materials](https://github.com/programminghistorian/jekyll/wiki/New-Materials)  
 [New Issue](https://github.com/programminghistorian/jekyll/wiki/New-Issue)  
 
-## Section B
-[Page-B1](https://github.com/programminghistorian/jekyll/wiki/Page-B1)  
-[Page-B2](https://github.com/programminghistorian/jekyll/wiki/Page-B2)  
-[Page-B3](https://github.com/programminghistorian/jekyll/wiki/Page-B3)  
-[Page-B4](https://github.com/programminghistorian/jekyll/wiki/Page-B4)  
+## Phase 6 Sustainability + Accessibility    
+[Copyediting](https://github.com/programminghistorian/jekyll/wiki/Copyediting)  
+[Typesetting](https://github.com/programminghistorian/jekyll/wiki/Typesetting)  
+[Archival Hyperlinks](https://github.com/programminghistorian/jekyll/wiki/Archival-Hyperlinks)  
+[Copyright](https://github.com/programminghistorian/jekyll/wiki/Copyright)  
+[DOI](https://github.com/programminghistorian/jekyll/wiki/DOI)  
 
 # Welcome to the Programming Historian wiki
 
