@@ -14,8 +14,8 @@ Phase 6 Sustainability + Accessibility
 [DOI](https://github.com/programminghistorian/jekyll/wiki/DOI)
 
 ### Agreed terminology
-[PH en français](https://github.com/programminghistorian/jekyll/wiki/PH-en-francais)  
-[PH em português](https://github.com/programminghistorian/jekyll/wiki/PH-em-portugues)
+[PH en français](https://github.com/programminghistorian/jekyll/wiki/PH-en-français)  
+[PH em português](https://github.com/programminghistorian/jekyll/wiki/PH-em-português)
 
 # Welcome to the Programming Historian wiki
 
