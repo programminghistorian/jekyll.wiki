@@ -18,7 +18,7 @@ Phase 6 Sustainability Accessibility
 - [[Defining Difficulty]]  
 - [[Maintenance workflow]]
 
-#### Guidance on Language and Writing Style
+#### Language and Writing Style
 Agreed terminology
 - [[PH en français]]
 - [[PH em português]]
