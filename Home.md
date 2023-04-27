@@ -13,8 +13,9 @@ Phase 6 Sustainability + Accessibility
 [Copyright](https://github.com/programminghistorian/jekyll/wiki/Copyright)  
 [DOI](https://github.com/programminghistorian/jekyll/wiki/DOI)  
 
-Lesson Maintenance  
-[Maintenance workflow](https://github.com/programminghistorian/jekyll/wiki/Maintenance-workflow)
+Lessons
+[Defining Difficulty](https://github.com/programminghistorian/jekyll/wiki/defining-difficulty) 
+[Maintenance Workflow](https://github.com/programminghistorian/jekyll/wiki/maintenance-workflow)
 
 ### Guidance on Language and Writing Style
 Agreed terminology   
