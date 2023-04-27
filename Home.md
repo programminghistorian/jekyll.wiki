@@ -13,8 +13,7 @@ Phase 6 Sustainability + Accessibility
 [Copyright](https://github.com/programminghistorian/jekyll/wiki/Copyright)  
 [DOI](https://github.com/programminghistorian/jekyll/wiki/DOI)
 
-### Guidance on Language and Style
-
+### Guidance on Language and Writing Style
 Agreed terminology
 [PH en français](https://github.com/programminghistorian/jekyll/wiki/PH-en-français)  
 [PH em português](https://github.com/programminghistorian/jekyll/wiki/PH-em-português)
