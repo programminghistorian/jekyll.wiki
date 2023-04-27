@@ -23,6 +23,9 @@ Agreed terminology
 - [[PH en français]]
 - [[PH em português]]
 
+#### Accessibility 
+- [[Descriptive Alt-text]]
+
 ----
 
 ## Old Wiki
