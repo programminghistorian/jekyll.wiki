@@ -7,7 +7,7 @@ Contents of this page:
 - [YAML template: original](#yaml-template-original)
 - [YAML template: translation](#yaml-template-translation)
 - [Lesson body template](#lesson-body-template)
-- [Typesetting notes](#typesetting-notes)
+- [Notes](#notes)
 - [Images: naming + sizing](#images)
 - [Directory locations](#directory-locations)
 
@@ -130,7 +130,7 @@ Code blocks are created with three backticks above ```, and three backticks belo
 ```
 
 
-#### Typesetting notes
+#### Notes
 
 **1**. The `slug:` needs to match the lesson-file-name exactly
 
