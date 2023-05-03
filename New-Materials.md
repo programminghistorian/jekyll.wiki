@@ -74,7 +74,7 @@ activity: analyzing
 topics: [python, data-manipulation]
 abstract: Short abstract of this lesson
 avatar_alt: Visual description of lesson image
-doi:
+doi: XX.XXXXX/phen0000
 ---
 
 {% include toc.html %}
