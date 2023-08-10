@@ -4,7 +4,7 @@ The following can be used as a template for our final comment in an original les
 
 Hello @ManagingEditor,
 
-This is lesson is ready for your final review + transfer to Jekyll.
+This lesson is ready for your final review ahead of transfer to Jekyll.
 
 - Preview: 
 
@@ -51,7 +51,7 @@ Editorial input to YAML:
 Files to be transferred to Jekyll:
 
 **EN:**  
-- .md file: [/en/drafts/originals/lesson-file-name-here.md](https://github.com/programminghistorian/ph-submissions/blob/gh-pages/en/drafts/translations/lesson-file-name-here.md)
+- .md file: [/en/drafts/originals/lesson-file-name-here.md](https://github.com/programminghistorian/ph-submissions/blob/gh-pages/en/drafts/originals/lesson-file-name-here.md)
 - images: [/images/lesson-file-name-here](https://github.com/programminghistorian/ph-submissions/tree/gh-pages/images/lesson-file-name-here)
 - assets: [/assets/lesson-file-name-here](https://github.com/programminghistorian/ph-submissions/tree/gh-pages/assets/lesson-file-name-here) 
 - gallery avatar: [/gallery/lesson-file-name-here](https://github.com/programminghistorian/ph-submissions/tree/gh-pages/gallery/lesson-file-name-here)
