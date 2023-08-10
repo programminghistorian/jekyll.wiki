@@ -15,7 +15,9 @@ Our declaration form is available in English, Spanish, French and Portuguese:
 **FR**: [formulaire de déclaration](https://programminghistorian.org/assets/forms/Droit-d-auteur-et-authorisation-de-publication.pdf)  
 **PT**: [formulário de declaração](https://programminghistorian.org/assets/forms/Direitos-autorais-e-permissao-para-publicar.pdf)  
 
-For lessons that are co-authored/translated, we only require one lead author/translator to complete the form. Copyright forms are filed within sub-directories which match the `lesson-file-name` inside our private Project and Business repository:
+For lessons that are co-authored/translated, we only require one lead author/translator to complete the form.   
+
+Copyright forms are filed within sub-directories which match the `lesson-file-name` inside our private Project and Business repository:
 
 **EN**: https://github.com/programminghistorian/project-and-business-archive/tree/master/project/Copyright/en  
 **ES**: https://github.com/programminghistorian/project-and-business-archive/tree/master/project/Copyright/es  
