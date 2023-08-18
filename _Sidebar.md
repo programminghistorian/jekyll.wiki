@@ -15,7 +15,7 @@ Phase 6 Sustainability Accessibility
 - [[DOI]]  
 - [[Gallery image]]
 - [[Checklists originals]]
-- [[Checklists: translations]]
+- [[Checklists translations]]
 
 #### Lesson Production and Development  
 - [[Defining Difficulty]]  
