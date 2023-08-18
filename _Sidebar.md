@@ -13,6 +13,7 @@ Phase 6 Sustainability Accessibility
 - [[Archival Hyperlinks]]    
 - [[Copyright]]  
 - [[DOI]]  
+- [[Gallery image]]
 - [[Checklists: originals]]
 - [[Checklists: translations]]
 
