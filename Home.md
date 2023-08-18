@@ -14,6 +14,8 @@ Phase 6 Sustainability + Accessibility
 [Archival Hyperlinks](https://github.com/programminghistorian/jekyll/wiki/Archival-Hyperlinks)  
 [Copyright](https://github.com/programminghistorian/jekyll/wiki/Copyright)  
 [DOI](https://github.com/programminghistorian/jekyll/wiki/DOI)  
+[Checklists originals](https://github.com/programminghistorian/jekyll/wiki/Checklists-originals)  
+[Checklists translations](https://github.com/programminghistorian/jekyll/wiki/Checklists-translations)  
 
 ### Lesson Production and Development   
 [Defining Difficulty](https://github.com/programminghistorian/jekyll/wiki/defining-difficulty)   
