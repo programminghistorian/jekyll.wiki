@@ -2,11 +2,13 @@
 
 ### DOI 
 
-Contents of this page:
-- [How to request a Digital Object Identifier (DOI)](#how-to-request-a-digital-object-identifier-doi-1)
-- [The Programming Historian Digital Object Identifier Policy](#the-programming-historian-digital-object-identifier-policy-1)
-
 --- 
+
+Contents of this page:
+- [How to request a Digital Object Identifier (DOI)](#how-to-request-a-digital-object-identifier-doi)
+- [The Programming Historian Digital Object Identifier Policy](#the-programming-historian-digital-object-identifier-policy)
+
+---
 
 #### How to request a Digital Object Identifier (DOI)
 
