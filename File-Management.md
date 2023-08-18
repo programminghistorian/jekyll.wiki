@@ -2,9 +2,18 @@
 
 ### File Management
 
+---
+
+Contents of this page:
+- [1. Markdown files](#1-markdown-files)
+- [2. Assets](#2-assets)
+- [3. Images](#3-images)
+
+---
+
 Lesson materials are saved in the following directories on ph-submissions:
 
-**1\. Markdown files**
+#### 1. Markdown files
 
 **EN:**
 
@@ -47,14 +56,14 @@ Lesson materials are saved in the following directories on ph-submissions:
 [/pt/publicadas/traducoes](https://github.com/programminghistorian/ph-submissions/tree/gh-pages/pt/publicadas/traducoes)  
 
 
-**2\. Assets**
+#### 2. Assets
 
 Sub-directories should be named to match the lesson-file-name (`slug:`) exactly.
 
 [/assets](https://github.com/programminghistorian/ph-submissions/tree/gh-pages/assets)
 
 
-**3\. Images**
+#### 3. Images
 
 Images for translations need to be saved within the original lesson's sub-directory (named to match the original lesson-file-name `original:` exactly).
 
