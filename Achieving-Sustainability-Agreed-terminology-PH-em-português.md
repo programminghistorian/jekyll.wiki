@@ -31,6 +31,7 @@ Organização: para cada termo em inglês, segue o termo a utilizar em portuguê
 * control points - pontos de controlo
 * database - base de dados
 * datasets - #
+* download - #
 * e-mail - email
 * feature - elemento/recurso (dependendo do contexto)
 * feedback - #
@@ -62,6 +63,7 @@ Organização: para cada termo em inglês, segue o termo a utilizar em portuguê
 * printscreen - captura de tela
 * pull request - #
 * query - # ("to query" pode ser traduzido como "consultar")
+* record - registo
 * report - relatar
 * research - pesquisa
 * researcher - pesquisador
@@ -69,9 +71,11 @@ Organização: para cada termo em inglês, segue o termo a utilizar em portuguê
 * slug - # 
 * site - #
 * small caps - versaletes
+* snapshot = #
 * snippet - trecho de código
 * software - #
 * spreadsheet - tabela de dados
+* spreadsheet software - software de dados tabulares
 * standard - padrão
 * string - #
 * tag - #
@@ -86,5 +90,6 @@ Organização: para cada termo em inglês, segue o termo a utilizar em portuguê
 * users - usuários
 * webpage - página web
 * website - #
+* workflow - fluxo de trabalho
 * workshop - #
 
