@@ -2,6 +2,7 @@
 
 The following can be used as a template for our final comment in a translated lesson's Issue on ph-submissions:
 
+```
 Hello @ManagingEditor,
 
 This lesson is ready for your final review + transfer to Jekyll.
@@ -57,3 +58,4 @@ Files to be transferred to Jekyll:
 Promotion:
 - [ ] Prepare announcement post (using template)
 - [ ] Prepare x2 future posts for our Twitter/Mastodon Bot 
+```
