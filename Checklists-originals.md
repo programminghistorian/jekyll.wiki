@@ -32,6 +32,7 @@ Editorial input to YAML:
 - [ ] Addition of `difficulty:`
 - [ ] Addition of `topics:`
 - [ ] Creation of author(s) bio for `ph_authors.yml` using this template (translations of the `bio:` are not required in the first instance – delete as appropriate):
+```
 
 ```
 - name: Forename Surname
@@ -48,7 +49,7 @@ Editorial input to YAML:
       Forename Surname é professor assistente no Departamento de Assunto da Universidade da Cidade.
 ```
 
-
+```
 Files to be transferred to Jekyll:
 
 **EN:**  
