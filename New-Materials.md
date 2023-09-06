@@ -65,7 +65,7 @@ translators:
 - Forename Surname
 translation-editor:
 - Forename Surname
-translation-reviewers:
+translation-reviewer:
 - Forename Surname
 - Forename Surname
 review-ticket: https://github.com/programminghistorian/ph-submissions/issues/XXX
