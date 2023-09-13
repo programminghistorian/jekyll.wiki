@@ -4,7 +4,6 @@
 
 Phase 1 Submission  
 [New Materials](https://github.com/programminghistorian/jekyll/wiki/New-Materials)  
-[New Issue](https://github.com/programminghistorian/jekyll/wiki/New-Issue)  
 [File Management](https://github.com/programminghistorian/jekyll/wiki/File-Management)  
 [Image Naming Convention](https://github.com/programminghistorian/jekyll/wiki/Image-Naming-Convention)
 
