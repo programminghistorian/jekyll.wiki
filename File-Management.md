@@ -6,8 +6,8 @@
 
 Contents of this page:
 - [1. Markdown files](#1-markdown-files)
-- [2. Assets](#2-assets)
-- [3. Images](#3-images)
+- [2. Images](#2-images)
+- [3. Assets](#3-assets)
 
 ---
 
@@ -56,15 +56,28 @@ Lesson materials are saved in the following directories on ph-submissions:
 [/pt/publicadas/traducoes](https://github.com/programminghistorian/ph-submissions/tree/gh-pages/pt/publicadas/traducoes)  
 
 
-#### 2. Assets
+#### 2. Images
+
+As part of our commitment to global accessibility, we keep content on our site 'light' to avoid slow-loading for readers with lower internet speeds or less computing power. We've agreed on a maximum image size of 840 pixels on the longest edge.
+
+**Originals**
+
+- Create a directory named to match the `lesson-slug`
+- Note of the order of images, rename each one in sequence following our [Image Naming Conventions](https://github.com/programminghistorian/jekyll/wiki/Image-Naming-Convention)
+- Check image sizes, resize if necessary (max. 840px on longest edge)
+- Upload directory to [/images](https://github.com/programminghistorian/ph-submissions/tree/gh-pages/images)
+- Return to the Markdown file, update filenames in liquid syntax as necessary
+
+**Translations**
+
+- Navigate to the original lesson's /images directory 
+- Note any new images created for the translation, rename each one in sequence following our [Image Naming Conventions](https://github.com/programminghistorian/jekyll/wiki/Image-Naming-Convention)
+- Check any new image sizes, resize if necessary (max. 840px on longest edge)
+- Add new images to the original lesson's /images directory (named to match the `original-lesson-slug`)
+- Return to the Markdown file, update filenames in liquid syntax as necessary
+
+#### 3. Assets
 
 Sub-directories should be named to match the lesson-file-name (`slug:`) exactly.
 
 [/assets](https://github.com/programminghistorian/ph-submissions/tree/gh-pages/assets)
-
-
-#### 3. Images
-
-Images for translations need to be saved within the original lesson's sub-directory (named to match the original lesson-file-name `original:` exactly).
-
-[/images](https://github.com/programminghistorian/ph-submissions/tree/gh-pages/images)
