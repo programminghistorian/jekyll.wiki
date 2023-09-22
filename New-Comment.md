@@ -62,7 +62,7 @@ Pode consultar a pré-visualização da lição aqui:
 - <http://programminghistorian.github.io/ph-submissions/pt/esbocos/originais/lesson-slug>
 ```
 
-#### New Comment templates (translations)
+#### New Comment templates: translations
 
 **EN**
 ```
