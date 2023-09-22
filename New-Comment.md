@@ -15,7 +15,7 @@ Contents of this page:
 Hello @editor and @author,
 
 You can find the key files here:
-- .md file: [/en/drafts/originals/lesson-slug.md](https://github.com/programminghistorian/ph-submissions/blob/gh-pages/en/drafts/originals/lesson-slug.md)
+- .md: [/en/drafts/originals/lesson-slug.md](https://github.com/programminghistorian/ph-submissions/blob/gh-pages/en/drafts/originals/lesson-slug.md)
 - images: [/images/lesson-slug](https://github.com/programminghistorian/ph-submissions/tree/gh-pages/images/lesson-slug)
 - assets: [/assets/lesson-slug](https://github.com/programminghistorian/ph-submissions/tree/gh-pages/assets/lesson-slug)
 
@@ -41,7 +41,7 @@ Puedes revisar la vista previa de la lección aquí:
 Bonjour @editor et @author,
 
 Vous trouverez les fichiers ici : 
-- .md file: [/fr/en-cours/originales/lesson-slug.md](https://github.com/programminghistorian/ph-submissions/blob/gh-pages/fr/en-cours/originales/lesson-slug.md)
+- .md: [/fr/en-cours/originales/lesson-slug.md](https://github.com/programminghistorian/ph-submissions/blob/gh-pages/fr/en-cours/originales/lesson-slug.md)
 - images: [/images/lesson-slug](https://github.com/programminghistorian/ph-submissions/tree/gh-pages/images/lesson-slug)
 - assets: [/assets/lesson-slug](https://github.com/programminghistorian/ph-submissions/tree/gh-pages/assets/lesson-slug)
 
@@ -69,7 +69,7 @@ Pode consultar a pré-visualização da lição aqui:
 Hello @editor and @translator,
 
 You can find the key files here:
-- .md file: [/en/drafts/translations/lesson-slug.md](https://github.com/programminghistorian/ph-submissions/blob/gh-pages/en/drafts/translations/lesson-slug.md)
+- .md: [/en/drafts/translations/lesson-slug.md](https://github.com/programminghistorian/ph-submissions/blob/gh-pages/en/drafts/translations/lesson-slug.md)
 - images: [/images/original-lesson-slug](https://github.com/programminghistorian/ph-submissions/tree/gh-pages/images/original-lesson-slug)
 - assets: [/assets/lesson-slug](https://github.com/programminghistorian/ph-submissions/tree/gh-pages/assets/lesson-slug)
 
@@ -96,7 +96,7 @@ Puedes revisar la vista previa de la lección aquí:
 Bonjour @editor et @translator,
 
 Vous trouverez les fichiers ici : 
-- .md file: [/fr/en-cours/traductions/lesson-slug.md](https://github.com/programminghistorian/ph-submissions/blob/gh-pages/fr/en-cours/traductions/lesson-slug.md)
+- .md: [/fr/en-cours/traductions/lesson-slug.md](https://github.com/programminghistorian/ph-submissions/blob/gh-pages/fr/en-cours/traductions/lesson-slug.md)
 - images: [/images/original-lesson-slug](https://github.com/programminghistorian/ph-submissions/tree/gh-pages/images/original-lesson-slug)
 - assets: [/assets/lesson-slug](https://github.com/programminghistorian/ph-submissions/tree/gh-pages/assets/lesson-slug)
 
