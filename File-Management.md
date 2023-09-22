@@ -62,18 +62,18 @@ As part of our commitment to global accessibility, we keep content on our site '
 
 **Originals**
 
-- Create a directory named to match the `lesson-slug`
-- Note of the order of images, rename each one in sequence following our [Image Naming Conventions](https://github.com/programminghistorian/jekyll/wiki/Image-Naming-Convention)
+- Create an images directory named to match the `lesson-slug` exactly
+- Note of the order of images in the lesson, rename each one in sequence following our [Image Naming Conventions](https://github.com/programminghistorian/jekyll/wiki/Image-Naming-Convention)
 - Check image sizes, resize if necessary (max. 840px on longest edge)
 - Upload directory to [/images](https://github.com/programminghistorian/ph-submissions/tree/gh-pages/images)
 - Return to the Markdown file, update filenames in liquid syntax as necessary
 
 **Translations**
 
-- Navigate to the original lesson's /images directory 
+- Navigate to the original lesson's /images directory (named to match the `original-lesson-slug`)
 - Note any new images created for the translation, rename each one in sequence following our [Image Naming Conventions](https://github.com/programminghistorian/jekyll/wiki/Image-Naming-Convention)
 - Check any new image sizes, resize if necessary (max. 840px on longest edge)
-- Add new images to the original lesson's /images directory (named to match the `original-lesson-slug`)
+- Upload new images to the original lesson's /images directory 
 - Return to the Markdown file, update filenames in liquid syntax as necessary
 
 #### 3. Assets
