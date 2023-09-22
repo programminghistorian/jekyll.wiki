@@ -2,7 +2,8 @@
 
 #### Publishing Tasks  
 Phase 1 Submission     
-- [[New Materials]]      
+- [[New Materials]]     
+- [[New Comment]] 
 - [[File Management]] 
 - [[Image Naming Convention]] 
 
