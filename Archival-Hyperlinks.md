@@ -1,6 +1,6 @@
 ## Publishing Tasks: Phase 6 Sustainability + Accessibility  
 
-### Archival Hyperlinks 
+### Archival Hyperlinks (all lessons)
 
 - Make a list of all external links included in the lesson
 - Review each link to ensure that it is correct/that the webpage is still available
