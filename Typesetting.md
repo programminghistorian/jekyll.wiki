@@ -2,7 +2,7 @@
 
 ### Typesetting (all lessons)
 
-Ahead of publication, our Publishing Manager will review each lesson’s Markdown file, paying particularly close attention to layout and structure. This step aims to ensure that each new lesson is structurally and visually consistent with those we’ve published previously.
+Ahead of publication, we review each lesson’s Markdown file, paying particularly close attention to layout and structure. This step aims to ensure that each new lesson is structurally and visually consistent with those we’ve published previously.
 
 Be alert to the presentation of:
 - YAML
