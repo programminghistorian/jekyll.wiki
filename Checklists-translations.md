@@ -57,5 +57,5 @@ Files to be transferred to Jekyll:
 
 Promotion:
 - [ ] Prepare announcement post (using template)
-- [ ] Prepare x2 future posts for our Twitter/Mastodon Bot 
+- [ ] Prepare x2 posts for future promotion via our social media channels
 ```
