@@ -58,7 +58,7 @@ authors:
 reviewers:
 - Forename Surname
 - Forename Surname
-editor:
+editors:
 - Forename Surname
 translators:
 - Forename Surname
