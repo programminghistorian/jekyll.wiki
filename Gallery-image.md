@@ -36,4 +36,4 @@ Prepare the duplicate image for our gallery:
 **Step 5. Upload** 
 
 - Upload Version 2 to the directory [/gallery](https://github.com/programminghistorian/ph-submissions/tree/gh-pages/gallery)  
-• Upload Version 1 to the sub-directory [/gallery/originals](https://github.com/programminghistorian/ph-submissions/tree/gh-pages/gallery/originals)
+- Upload Version 1 to the sub-directory [/gallery/originals](https://github.com/programminghistorian/ph-submissions/tree/gh-pages/gallery/originals)
