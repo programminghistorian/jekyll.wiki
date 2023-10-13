@@ -20,6 +20,7 @@ Phase 6 Sustainability Accessibility
 #### Lesson Production and Development  
 - [[Defining Difficulty]]  
 - [[Maintenance workflow]]
+- [[Announcing New Lessons]]
 
 #### Language and Writing Style
 Agreed terminology
