@@ -29,17 +29,17 @@ Authorial / editorial input to YAML:
 - [ ] Provide a short `abstract:` for the lesson
 - [ ] Agree an avatar (thumbnail image) to accompany the lesson
 
-The image must be:
-- copyright-free
-- non-offensive
-- an illustration (not a photograph)
-- at least 200 pixels width and height
-Image collections of the British Library, Internet Archive Book Images, Library of Congress Maps or the Virtual Manuscript Library of Switzerland are useful places to search
+>The image must be:
+>- copyright-free
+>- non-offensive
+>- an illustration (not a photograph)
+>- at least 200 pixels width and height
+>Image collections of the British Library, Internet Archive Book Images, Library of Congress Maps or the Virtual Manuscript Library of >Switzerland are useful places to search
 
 - [ ] Provide `avatar_alt:` (visual description of that thumbnail image)
 - [ ] Provide author(s) bio for `ph_authors.yml` using this template:
 
-`
+[REPLACE WITH THREE BACKTICKS ```]
 - name: Forename Surname
   orcid: 0000-0000-0000-0000
   team: false
@@ -52,7 +52,7 @@ Image collections of the British Library, Internet Archive Book Images, Library 
       Forename Surname est professeur assistant au département des matières à l'université de City.
     pt: |
       Forename Surname é professor assistente no Departamento de Assunto da Universidade da Cidade.
-`
+[REPLACE WITH THREE BACKTICKS ```]
 
 
 Files to prepare for transfer to Jekyll:
