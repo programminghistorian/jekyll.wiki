@@ -16,11 +16,11 @@ Phase 6 Sustainability Accessibility
 - [[Gallery image]]
 - [[Checklists originals]]
 - [[Checklists translations]]
+- [[Announcing New Lessons]]
 
 #### Lesson Production and Development  
 - [[Defining Difficulty]]  
 - [[Maintenance workflow]]
-- [[Announcing New Lessons]]
 
 #### Language and Writing Style
 Agreed terminology
