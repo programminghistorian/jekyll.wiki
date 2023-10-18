@@ -182,3 +182,12 @@ partnership-url: /pt/jisc-tna-parceria
 {% include figure.html filename="file-name-1.png" alt="Visual description of figure image" caption="Figure 1. Caption text to display" %}
 ```
  
+**12.** "Straight quotation marks" cannot be included anywhere inside alt-text or captions.  They disrupt the code, making it unclear where the liquid syntax begins and ends. The work-around is to add a backslash in front of each `\"` within the  alt-text or caption, like this: 
+
+```
+{% include figure.html filename="file-name-1.png" alt="Visual description of figure image" caption="Figure 1. Caption text including a \"quotation\" to display" %}
+```
+
+Adding `\` in front of the `"` is called 'escaping' the quotations marks. That means instructing the code to ignore them as liquid syntax or active code, and simply display them as written.
+
+However, in my experience this _doesn't always work_. The alternative is to replace with angled quotation marks, or 'single quotation marks'.
