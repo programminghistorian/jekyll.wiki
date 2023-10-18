@@ -27,7 +27,7 @@ Agreed terminology
 [PH em português](https://github.com/programminghistorian/jekyll/wiki/PH-em-português)
 
 ### Accessibility
-[Descriptive Alt-text](
+[Descriptive Alt-text](https://github.com/programminghistorian/jekyll/wiki/Descriptive-Alt-text)
 
 # Welcome to the Programming Historian wiki
 
