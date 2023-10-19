@@ -1,5 +1,7 @@
-## Active Tasks  
-### Charlotte's log
+## Active Tasks log
+### Charlotte
+
+This is a log of Charlotte's active and completed tasks:
 
 ---
 
