@@ -1,0 +1,66 @@
+## Active Tasks  
+### Charlotte's log
+
+---
+
+Contents of this page:
+- [Focus area 1: Publications support](#focus-area-1-publications-support)
+- [Focus area 2: Documentation and record-keeping support](#focus-area-2-documentation-and-record-keeping-support)
+- [Focus area 3: Communications support](#focus-area-3-communications-support)
+
+
+---
+
+#### Focus area 1: Publications support
+
+
+##### Phase 1 Submission
+
+- [x] FR TR [#582](https://github.com/programminghistorian/ph-submissions/issues/582)
+- [x] FR TR [#568](https://github.com/programminghistorian/ph-submissions/issues/568)
+- [x] ES OR [#567](https://github.com/programminghistorian/ph-submissions/issues/567)
+
+
+##### Phase 6 Sustainability + Accessibility
+
+- [x] EN OR typesetting + perma.cc + checks [#546](https://github.com/programminghistorian/ph-submissions/issues/546)
+- [x] ES OR typesetting + perma.cc + checks [#517](https://github.com/programminghistorian/ph-submissions/issues/517)
+- [ ] EN OR copyedit [#511](https://github.com/programminghistorian/ph-submissions/issues/511)
+- [ ] EN OR typesetting + perma.cc + checks [#511](https://github.com/programminghistorian/ph-submissions/issues/511)
+
+##### Lesson Maintenance
+
+- [ ]
+- [ ]
+
+
+#### Focus area 2: Documentation and record-keeping support
+
+##### Minute-taking
+
+- [x] 09_2023_ManagingEditorsMeeting
+
+##### Documentation
+
+- [ ] Collaborate with Anisa to devise some more specific [typesetting guidance](https://github.com/programminghistorian/jekyll/wiki/Typesetting) (following our conversations) which we can share with the Managing Editors at their next meeting (**1st December 2023**).
+
+
+#### Focus area 3: Communications support
+
+##### Updating Research Pages (quarterly)
+
+- [x] 3rd quarter Jul-Sep [#3007](https://github.com/programminghistorian/jekyll/issues/3007)
+- [ ] 4th quarter Oct-Dec
+
+##### Updating Events Pages (quarterly)
+
+- [ ] 3rd quarter Aug-Oct [#3006](https://github.com/programminghistorian/jekyll/issues/3006)
+- [ ] 4th quarter Oct-Dec
+
+##### Updating DOAJ (quarterly)
+
+- [x] September 2023
+    - (James already did this)
+- [ ] December 2023
+- [ ] March 2024
+- [ ] June 2024
