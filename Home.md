@@ -29,6 +29,10 @@ Agreed terminology
 ### Accessibility
 [Descriptive Alt-text](https://github.com/programminghistorian/jekyll/wiki/Descriptive-Alt-text)
 
+### Active Task Logs
+[Charlotte](https://github.com/programminghistorian/jekyll/wiki/Charlotte)
+
+
 # Welcome to the Programming Historian wiki
 
 This wiki contains Project Documentation for _The Programming Historian_, as well as pages concerning policies agreed by the Project Team Board, and generally of use only to the project team. These documents are currently only available in English.
