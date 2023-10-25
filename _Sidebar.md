@@ -15,7 +15,6 @@ Phase 6 Sustainability Accessibility
 - [[DOI]]  
 - [[Gallery image]]
 - [[Checklists originals]]
-- [[Checklists translations]]
 - [[Handover comment]]     
 - [[Announcing New Lessons]]   
 
