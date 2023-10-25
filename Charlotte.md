@@ -29,10 +29,11 @@ Contents of this page:
 - [x] ES OR typesetting + perma.cc + checks [#517](https://github.com/programminghistorian/ph-submissions/issues/517)
 - [ ] EN OR copyedit [#511](https://github.com/programminghistorian/ph-submissions/issues/511)
 - [ ] EN OR typesetting + perma.cc + checks [#511](https://github.com/programminghistorian/ph-submissions/issues/511)
+- [ ] ES OR typesetting + perma.cc + checks [#547](https://github.com/programminghistorian/ph-submissions/issues/547)
 
 ##### Lesson Maintenance
 
-- [ ]
+- [ ] 
 - [ ]
 
 
@@ -48,6 +49,13 @@ Contents of this page:
 
 
 #### Focus area 3: Communications support
+
+##### Social Media activities
+
+- [ ] Clean, revise + update the (deprecated) Twitter Bot Spreadsheet
+- [ ] Expand our templates for announcement posts to include 'recently published'
+- [ ] Devise a routine timeline for regular scheduled posts about lessons from our directories
+- [ ] Consider options for consolidating the revised Twitter Bot Spreadsheet and draft Mastodon Bot Spreadsheet 
 
 ##### Updating Research Pages (quarterly)
 
