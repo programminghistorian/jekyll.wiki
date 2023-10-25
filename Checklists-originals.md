@@ -61,29 +61,29 @@ Files to prepare for transfer to Jekyll:
 - .md file: [/en/drafts/originals/lesson-slug.md](https://github.com/programminghistorian/ph-submissions/blob/gh-pages/en/drafts/originals/lesson-slug.md)
 - images: [/images/lesson-slug](https://github.com/programminghistorian/ph-submissions/tree/gh-pages/images/lesson-slug)
 - assets: [/assets/lesson-slug](https://github.com/programminghistorian/ph-submissions/tree/gh-pages/assets/lesson-slug) 
-- original avatar: [/gallery/originals](https://github.com/programminghistorian/ph-submissions/tree/gh-pages/gallery/originals/lesson-slug.png)
-- gallery avatar: [/gallery](https://github.com/programminghistorian/ph-submissions/tree/gh-pages/gallery/lesson-slug.png)
+- original avatar: [/gallery/originals](https://github.com/programminghistorian/ph-submissions/blob/gh-pages/gallery/originals/lesson-slug-original.png)
+- gallery avatar: [/gallery](https://github.com/programminghistorian/ph-submissions/blob/gh-pages/gallery/lesson-slug.png)
 
 **ES:**  
 - .md file: [/es/borradores/originales/lesson-slug.md](https://github.com/programminghistorian/ph-submissions/blob/gh-pages/es/borradores/originales/lesson-slug.md)
 - images: [/images/lesson-slug](https://github.com/programminghistorian/ph-submissions/tree/gh-pages/images/lesson-slug)
 - assets: [/assets/lesson-slug](https://github.com/programminghistorian/ph-submissions/tree/gh-pages/assets/lesson-slug) 
-- original avatar: [/gallery/originals](https://github.com/programminghistorian/ph-submissions/tree/gh-pages/gallery/originals/lesson-slug.png)
-- gallery avatar: [/gallery](https://github.com/programminghistorian/ph-submissions/tree/gh-pages/gallery/lesson-slug.png)
+- original avatar: [/gallery/originals](https://github.com/programminghistorian/ph-submissions/blob/gh-pages/gallery/originals/lesson-slug-original.png)
+- gallery avatar: [/gallery](https://github.com/programminghistorian/ph-submissions/blob/gh-pages/gallery/lesson-slug.png)
 
 **FR:**  
 - .md file: [/en-cours/originales/lesson-slug.md](https://github.com/programminghistorian/ph-submissions/blob/gh-pages/fr/en-cours/originales/lesson-slug.md)
 - images: [/images/lesson-slug](https://github.com/programminghistorian/ph-submissions/tree/gh-pages/images/lesson-slug)
 - assets: [/assets/lesson-slug](https://github.com/programminghistorian/ph-submissions/tree/gh-pages/assets/lesson-slug) 
-- original avatar: [/gallery/originals](https://github.com/programminghistorian/ph-submissions/tree/gh-pages/gallery/originals/lesson-slug.png)
-- gallery avatar: [/gallery](https://github.com/programminghistorian/ph-submissions/tree/gh-pages/gallery/lesson-slug.png)
+- original avatar: [/gallery/originals](https://github.com/programminghistorian/ph-submissions/blob/gh-pages/gallery/originals/lesson-slug-original.png)
+- gallery avatar: [/gallery](https://github.com/programminghistorian/ph-submissions/blob/gh-pages/gallery/lesson-slug.png)
 
 **PT:**  
 - .md file: [/esbocos/originais/lesson-slug.md](https://github.com/programminghistorian/ph-submissions/blob/gh-pages/pt/esbocos/originais/lesson-slug.md)
 - images: [/images/lesson-slug](https://github.com/programminghistorian/ph-submissions/tree/gh-pages/images/lesson-slug)
 - assets: [/assets/lesson-slug](https://github.com/programminghistorian/ph-submissions/tree/gh-pages/assets/lesson-slug) 
-- original avatar: [/gallery/originals](https://github.com/programminghistorian/ph-submissions/tree/gh-pages/gallery/originals/lesson-slug.png)
-- gallery avatar: [/gallery](https://github.com/programminghistorian/ph-submissions/tree/gh-pages/gallery/lesson-slug.png)
+- original avatar: [/gallery/originals](https://github.com/programminghistorian/ph-submissions/blob/gh-pages/gallery/originals/lesson-slug-original.png)
+- gallery avatar: [/gallery](https://github.com/programminghistorian/ph-submissions/blob/gh-pages/gallery/lesson-slug.png)
 
 Promotion:
 - [ ] Prepare announcement post (using template)
