@@ -4,7 +4,7 @@
 ---
 
 Contents of this page:
-- [Originlas](#originals)
+- [Originals](#originals)
 - [Translations](#translations)
 
 ---
