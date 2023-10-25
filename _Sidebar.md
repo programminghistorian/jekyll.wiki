@@ -16,7 +16,7 @@ Phase 6 Sustainability Accessibility
 - [[Gallery image]]
 - [[Checklists comment]]
 - [[Handover comment]]     
-- [[Announcing New Lessons]]   
+- [[Lesson announcements on social media]]   
 
 #### Lesson Production and Development  
 - [[Defining Difficulty]]  
