@@ -16,8 +16,7 @@ Phase 6 Sustainability + Accessibility
 [DOI](https://github.com/programminghistorian/jekyll/wiki/DOI)  
 [Checklists originals](https://github.com/programminghistorian/jekyll/wiki/Checklists-originals)  
 [Checklists translations](https://github.com/programminghistorian/jekyll/wiki/Checklists-translations)   
-[Handover comment originals](https://github.com/programminghistorian/jekyll/wiki/Handover-comment-originals)   
-[Handover comment translations](https://github.com/programminghistorian/jekyll/wiki/Handover-comment-translations)   
+[Handover comment originals](https://github.com/programminghistorian/jekyll/wiki/Handover-comment-originals)     
 [Announcing New Lessons](https://github.com/programminghistorian/jekyll/wiki/Announcing-New-Lessons)  
 
 ### Lesson Production and Development   
