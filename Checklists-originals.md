@@ -1,9 +1,9 @@
-The following can be used as a template for our final comment in an original lesson's Issue on ph-submissions:
+The following can be used as a template for our sustainability + accessibility checklist (original lessons):
 
 ```
 Hello @Managaing-Editor,
 
-This lesson is ready for your final review + transfer to Jekyll.
+This lesson's sustainability + accessibility checks are in progress.
 
 - Preview: 
 
