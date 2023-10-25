@@ -1,3 +1,4 @@
+```
 **ES:**  
 - author(s) bio for `ph_authors.yml`
 > [insert the bio the author has supplied]
@@ -10,3 +11,4 @@
 Promotion:
 - [x] Template announcement posts
 - [ ] Prepare x2 posts for future promotion via our social media channels
+```
