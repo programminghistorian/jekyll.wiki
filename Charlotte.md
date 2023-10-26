@@ -27,7 +27,7 @@ Contents of this page:
 
 - [x] EN OR typesetting + perma.cc + checks [#546](https://github.com/programminghistorian/ph-submissions/issues/546)
 - [x] ES OR typesetting + perma.cc + checks [#517](https://github.com/programminghistorian/ph-submissions/issues/517)
-- [ ] EN OR copyedit [#511](https://github.com/programminghistorian/ph-submissions/issues/511)
+- [x] EN OR copyedit [#511](https://github.com/programminghistorian/ph-submissions/issues/511)
 - [ ] EN OR typesetting + perma.cc + checks [#511](https://github.com/programminghistorian/ph-submissions/issues/511)
 - [ ] ES OR typesetting + perma.cc + checks [#547](https://github.com/programminghistorian/ph-submissions/issues/547)
 
@@ -53,8 +53,8 @@ Contents of this page:
 ##### Social Media activities
 
 - [ ] Clean, revise + update the (deprecated) Twitter Bot Spreadsheet
-- [ ] Devise a routine timeline for regular scheduled posts about lessons from our directories
-- [ ] Expand our templates for announcement posts to include 'recently published'
+- [x] Devise a routine timeline for regular scheduled posts about lessons from our directories
+- [x] Expand our templates for announcement posts to include 'recently published'
 - [ ] Consider options for consolidating the revised Twitter Bot Spreadsheet and draft Mastodon Bot Spreadsheet 
 
 ##### Updating Research Pages (quarterly)
