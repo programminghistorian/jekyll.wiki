@@ -53,6 +53,10 @@ Contents of this page:
 ##### Social Media activities
 
 - [ ] Clean, revise + update the (deprecated) Twitter Bot Spreadsheet
+  - [x] FR
+  - [ ] PT 
+  - [ ] ES
+  - [ ] EN
 - [x] Devise a routine timeline for regular scheduled posts about lessons from our directories
 - [x] Expand our templates for announcement posts to include 'recently published'
 - [ ] Consider options for consolidating the revised Twitter Bot Spreadsheet and draft Mastodon Bot Spreadsheet 
