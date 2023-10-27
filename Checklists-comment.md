@@ -47,7 +47,8 @@ Authorial / editorial input to YAML:
 >- non-offensive
 >- an illustration (not a photograph)
 >- at least 200 pixels width and height
->Image collections of the British Library, Internet Archive Book Images, Library of Congress Maps or the Virtual Manuscript Library of >Switzerland are useful places to search
+>Image collections of the [British Library](https://www.flickr.com/photos/britishlibrary/albums), [Internet Archive Book Images](https://www.flickr.com/photos/internetarchivebookimages/), [Library of Congress Maps](https://www.loc.gov/maps/collections/) as well as their [Photos/Prints/Drawings](https://www.loc.gov/photos/collections/) or the [Virtual Manuscript Library of 
+>Switzerland](https://www.e-codices.unifr.ch/en) are useful places to search
 
 - [ ] Provide `avatar_alt:` (visual description of that thumbnail image)
 - [ ] Provide author(s) bio for `ph_authors.yml` using this template:
