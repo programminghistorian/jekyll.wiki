@@ -30,6 +30,8 @@ Contents of this page:
 - [x] EN OR copyedit [#511](https://github.com/programminghistorian/ph-submissions/issues/511)
 - [ ] EN OR typesetting + perma.cc + checks [#511](https://github.com/programminghistorian/ph-submissions/issues/511)
 - [ ] ES OR typesetting + perma.cc + checks [#547](https://github.com/programminghistorian/ph-submissions/issues/547)
+- [ ] EN OR copyedit [#518](https://github.com/programminghistorian/ph-submissions/issues/518)
+- [ ] EN OR typesetting + perma.cc + checks [#518](https://github.com/programminghistorian/ph-submissions/issues/518)
 
 ##### Lesson Maintenance
 
