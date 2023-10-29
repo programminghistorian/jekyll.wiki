@@ -18,6 +18,9 @@ Phase 6 Sustainability + Accessibility
 [Handover comment](https://github.com/programminghistorian/jekyll/wiki/Handover-comment)     
 [Lesson announcements on social media](https://github.com/programminghistorian/jekyll/wiki/Lesson-announcements-on-social-media)  
 
+#### Administration and Documentation
+[Meeting Minutes](https://github.com/programminghistorian/jekyll/wiki/meeting-minutes)
+
 ### Lesson Production and Development   
 [Defining Difficulty](https://github.com/programminghistorian/jekyll/wiki/defining-difficulty)   
 [Maintenance Workflow](https://github.com/programminghistorian/jekyll/wiki/maintenance-workflow)
