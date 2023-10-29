@@ -18,6 +18,9 @@ Phase 6 Sustainability Accessibility
 - [[Handover comment]]     
 - [[Lesson announcements on social media]]   
 
+#### Administration and Documentation
+- [[Templates for Meeting Minutes]]
+
 #### Lesson Production and Development  
 - [[Defining Difficulty]]  
 - [[Maintenance workflow]]
