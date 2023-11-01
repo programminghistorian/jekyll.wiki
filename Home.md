@@ -10,7 +10,7 @@ Phase 1 Submission
 
 Phase 6 Sustainability + Accessibility    
 [Copyediting](https://github.com/programminghistorian/jekyll/wiki/Copyediting)  
-[Copyedit Pull Request comment](https://github.com/programminghistorian/jekyll/wiki/copyedit-pull-request-comment)
+[Copyedit Pull Request comment](https://github.com/programminghistorian/jekyll/wiki/copyedit-pull-request-comment)    
 [Typesetting](https://github.com/programminghistorian/jekyll/wiki/Typesetting)  
 [Archival Hyperlinks](https://github.com/programminghistorian/jekyll/wiki/Archival-Hyperlinks)  
 [Copyright](https://github.com/programminghistorian/jekyll/wiki/Copyright)  
