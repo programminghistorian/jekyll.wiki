@@ -30,6 +30,6 @@ You can respond to any of my suggestions via the comments if there are any, or c
 
 ![image](https://github.com/programminghistorian/jekyll/assets/143802849/6a73acb9-215d-4fe1-8ab7-247921a3e6a4)
 
-If you want to make edits, please work [here](https://github.com/programminghistorian/ph-submissions/pull/XXX/files), accessing the _edit file_ facility by clicking the three dots at the upper right of the file:
+If you want to make edits, please work [here](https://github.com/programminghistorian/ph-submissions/pull/XXX/files) by clicking the three dots at the upper right of the file, then _Edit file_:
 
 #Take screenshot of relevant lesson
