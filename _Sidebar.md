@@ -9,6 +9,7 @@ Phase 1 Submission
 
 Phase 6 Sustainability Accessibility     
 - [[Copyediting]]    
+- [[Copyedit Pull Request comment]]
 - [[Typesetting]]    
 - [[Archival Hyperlinks]]    
 - [[Copyright]]  
