@@ -1,5 +1,5 @@
 ## Publishing Tasks: Phase 6 Sustainability Accessibility
-### Copyedit Pull Request comment
+### Copyedit comments
 
 ---
 
