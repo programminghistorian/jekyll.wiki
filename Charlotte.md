@@ -32,6 +32,7 @@ Contents of this page:
 - [ ] ES OR typesetting + perma.cc + checks [#547](https://github.com/programminghistorian/ph-submissions/issues/547)
 - [ ] EN OR copyedit [#518](https://github.com/programminghistorian/ph-submissions/issues/518)
 - [ ] EN OR typesetting + perma.cc + checks [#518](https://github.com/programminghistorian/ph-submissions/issues/518)
+- [ ] FR TR typesetting + perma.cc + checks [#584](https://github.com/programminghistorian/ph-submissions/issues/584)
 
 ##### Lesson Maintenance
 
