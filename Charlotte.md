@@ -58,7 +58,7 @@ Contents of this page:
 - [ ] Clean, revise + update the (deprecated) Twitter Bot Spreadsheet
   - [x] FR
   - [x] PT 
-  - [x] ES
+  - [ ] ES
   - [ ] EN
 - [x] Devise a routine timeline for regular scheduled posts about lessons from our directories
 - [x] Expand our templates for announcement posts to include 'recently published'
