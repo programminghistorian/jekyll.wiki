@@ -30,13 +30,13 @@ Contents of this page:
 - [x] EN OR copyedit [#511](https://github.com/programminghistorian/ph-submissions/issues/511)
 - [x] EN OR typesetting + perma.cc + checks [#511](https://github.com/programminghistorian/ph-submissions/issues/511)
 - [x] ES OR typesetting + perma.cc + checks [#547](https://github.com/programminghistorian/ph-submissions/issues/547)
-- [ ] EN OR copyedit [#518](https://github.com/programminghistorian/ph-submissions/issues/518)
+- [x] EN OR copyedit [#518](https://github.com/programminghistorian/ph-submissions/issues/518)
 - [ ] EN OR typesetting + perma.cc + checks [#518](https://github.com/programminghistorian/ph-submissions/issues/518)
-- [ ] FR TR typesetting + perma.cc + checks [#584](https://github.com/programminghistorian/ph-submissions/issues/584)
+- [x] FR TR typesetting + perma.cc + checks [#584](https://github.com/programminghistorian/ph-submissions/issues/584)
 
 ##### Lesson Maintenance
 
-- [ ] 
+- [ ] 'Audit' the open Lesson Maintenance issues to determine which can be solved internally and which need external support
 - [ ]
 
 
@@ -49,7 +49,7 @@ Contents of this page:
 ##### Documentation
 
 - [ ] Collaborate with Anisa to devise some more specific [typesetting guidance](https://github.com/programminghistorian/jekyll/wiki/Typesetting) (following our conversations) which we can share with the Managing Editors at their next meeting (**1st December 2023**).
-
+- [x] Collaborate with Anisa to create a spreadsheet recording the number of 'unique contributors' who have played the role of author, reviewer, editor or translator since the start of the project.
 
 #### Focus area 3: Communications support
 
@@ -57,8 +57,8 @@ Contents of this page:
 
 - [ ] Clean, revise + update the (deprecated) Twitter Bot Spreadsheet
   - [x] FR
-  - [ ] PT 
-  - [ ] ES
+  - [x] PT 
+  - [x] ES
   - [ ] EN
 - [x] Devise a routine timeline for regular scheduled posts about lessons from our directories
 - [x] Expand our templates for announcement posts to include 'recently published'
