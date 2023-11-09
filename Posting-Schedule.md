@@ -1,5 +1,5 @@
 ## Communications
-### Posting Schedule
+### Social Media
 
 ---
 
