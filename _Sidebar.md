@@ -21,7 +21,7 @@
 ### Communications   
 #### Social Media   
 - [[Lesson announcements]]    
-- [[Future promotion]]   
+- [[Workflow Guidance]]   
 - [[Posting schedule]]   
 
 ### Administration and Documentation
