@@ -20,7 +20,7 @@
 
 ### Communications    
 #### Social Media Documentation    
-[Lesson announcements on social media](https://github.com/programminghistorian/jekyll/wiki/Lesson-announcements-on-social-media)  
+[Lesson announcements](https://github.com/programminghistorian/jekyll/wiki/Lesson-announcements)  
 [Future promotion](https://github.com/programminghistorian/jekyll/wiki/future-promotion)  
 [Posting schedule](https://github.com/programminghistorian/jekyll/wiki/posting-schedule)  
 
