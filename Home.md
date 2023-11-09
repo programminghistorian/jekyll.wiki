@@ -26,7 +26,6 @@
 
 ### Administration and Documentation
 [Meeting Minutes](https://github.com/programminghistorian/jekyll/wiki/meeting-minutes)     
-[Social Media Documentation](https://github.com/programminghistorian/jekyll/wiki/social-media-documentation)
 
 ### Lesson Production and Development   
 [Defining Difficulty](https://github.com/programminghistorian/jekyll/wiki/defining-difficulty)   
