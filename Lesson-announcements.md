@@ -4,10 +4,10 @@ These templates can be adapted to announce new lessons via our social media chan
 ---
 
 Contents of this page:
-- [New lesson announcement template: originals](#new-lesson-announcement-template-originals)
-- [New lesson announcement template: translations](#new-lesson-announcement-template-translations)
-- [Recent lesson announcement template: originals](#recent-lesson-announcement-template-originals)
-- [Recent lesson announcement template: translations](#recent-lesson-announcement-template-translations)
+- [New: originals](#new-lesson-announcement-template-originals)
+- [New: translations](#new-lesson-announcement-template-translations)
+- [Recent: originals](#recent-lesson-announcement-template-originals)
+- [Recent: translations](#recent-lesson-announcement-template-translations)
 ---
 
 #### New lesson announcement template: originals
