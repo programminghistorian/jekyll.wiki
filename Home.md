@@ -20,7 +20,7 @@ Phase 6 Sustainability + Accessibility
 [Lesson announcements on social media](https://github.com/programminghistorian/jekyll/wiki/Lesson-announcements-on-social-media)  
 
 #### Administration and Documentation
-[Meeting Minutes](https://github.com/programminghistorian/jekyll/wiki/meeting-minutes)
+[Meeting Minutes](https://github.com/programminghistorian/jekyll/wiki/meeting-minutes)    
 [Social Media Documentation](https://github.com/programminghistorian/jekyll/wiki/social-media-documentation)
 
 ### Lesson Production and Development   
