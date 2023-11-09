@@ -17,11 +17,10 @@
 - [[Gallery image]]
 - [[Checklists comment]]
 - [[Handover comment]]     
-- [[Lesson announcements on social media]]   
 
 ### Communications   
 #### Social Media   
-- [[Lesson announcements on social media]]    
+- [[Lesson announcements]]    
 - [[Future promotion]]   
 - [[Posting schedule]]   
 
