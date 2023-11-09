@@ -23,7 +23,7 @@
 #### Social Media   
 - [[Lesson announcements on social media]]    
 - [[Future promotion]]   
-- [Posting schedule]]   
+- [[Posting schedule]]   
 
 ### Administration and Documentation
 - [[Meeting Minutes]]
