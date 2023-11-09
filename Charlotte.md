@@ -71,7 +71,7 @@ Contents of this page:
 
 ##### Updating Events Pages (quarterly)
 
-- [ ] 3rd quarter Aug-Oct [#3006](https://github.com/programminghistorian/jekyll/issues/3006)
+- [x] 3rd quarter Aug-Oct [#3006](https://github.com/programminghistorian/jekyll/issues/3006)
 - [ ] 4th quarter Oct-Dec
 
 ##### Updating DOAJ (quarterly)
