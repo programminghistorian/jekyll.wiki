@@ -1,13 +1,13 @@
 ## New Wiki (in-progress)
 
-#### Publishing Tasks  
-Phase 1 Submission     
+### Publishing Tasks  
+#### Phase 1 Submission     
 - [[New Materials]]     
 - [[New Comment]] 
 - [[File Management]] 
 - [[Image Naming Convention]] 
 
-Phase 6 Sustainability Accessibility     
+#### Phase 6 Sustainability Accessibility     
 - [[Copyediting]]    
 - [[Copyedit comments]]
 - [[Typesetting]]    
@@ -19,23 +19,29 @@ Phase 6 Sustainability Accessibility
 - [[Handover comment]]     
 - [[Lesson announcements on social media]]   
 
-#### Administration and Documentation
+### Communications   
+#### Social Media   
+[[Lesson announcements on social media]]    
+[[Future promotion]]   
+[[Posting schedule]]   
+
+### Administration and Documentation
 - [[Meeting Minutes]]
 - [[Social Media Documentation]]   
 
-#### Lesson Production and Development  
+### Lesson Production and Development  
 - [[Defining Difficulty]]  
 - [[Maintenance workflow]]
 
-#### Language and Writing Style
+### Language and Writing Style
 Agreed terminology
 - [[PH en français]]
 - [[PH em português]]
 
-#### Accessibility 
+### Accessibility 
 - [[Descriptive Alt-text]]
 
-#### Active Task Logs
+### Active Task Logs
 - [[Charlotte]]
 
 ----
