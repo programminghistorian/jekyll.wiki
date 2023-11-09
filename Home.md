@@ -2,13 +2,13 @@
 
 ### Publishing Tasks  
 
-Phase 1 Submission  
+#### Phase 1 Submission  
 [New Materials](https://github.com/programminghistorian/jekyll/wiki/New-Materials)  
 [New Comment](https://github.com/programminghistorian/jekyll/wiki/New-Comment)  
 [File Management](https://github.com/programminghistorian/jekyll/wiki/File-Management)  
 [Image Naming Convention](https://github.com/programminghistorian/jekyll/wiki/Image-Naming-Convention)
 
-Phase 6 Sustainability + Accessibility    
+#### Phase 6 Sustainability + Accessibility    
 [Copyediting](https://github.com/programminghistorian/jekyll/wiki/Copyediting)  
 [Copyedit comments](https://github.com/programminghistorian/jekyll/wiki/copyedit-comments)    
 [Typesetting](https://github.com/programminghistorian/jekyll/wiki/Typesetting)  
@@ -17,9 +17,14 @@ Phase 6 Sustainability + Accessibility
 [DOI](https://github.com/programminghistorian/jekyll/wiki/DOI)  
 [Checklists comment](https://github.com/programminghistorian/jekyll/wiki/Checklists-comment)   
 [Handover comment](https://github.com/programminghistorian/jekyll/wiki/Handover-comment)     
-[Lesson announcements on social media](https://github.com/programminghistorian/jekyll/wiki/Lesson-announcements-on-social-media)  
 
-#### Administration and Documentation
+### Communications    
+#### Social Media Documentation    
+[Lesson announcements on social media](https://github.com/programminghistorian/jekyll/wiki/Lesson-announcements-on-social-media)  
+[Future promotion](https://github.com/programminghistorian/jekyll/wiki/future-promotion)  
+[Posting schedule](https://github.com/programminghistorian/jekyll/wiki/posting-schedule)  
+
+### Administration and Documentation
 [Meeting Minutes](https://github.com/programminghistorian/jekyll/wiki/meeting-minutes)     
 [Social Media Documentation](https://github.com/programminghistorian/jekyll/wiki/social-media-documentation)
 
