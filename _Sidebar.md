@@ -21,13 +21,12 @@
 
 ### Communications   
 #### Social Media   
-[[Lesson announcements on social media]]    
-[[Future promotion]]   
-[[Posting schedule]]   
+- [[Lesson announcements on social media]]    
+- [[Future promotion]]   
+- [Posting schedule]]   
 
 ### Administration and Documentation
 - [[Meeting Minutes]]
-- [[Social Media Documentation]]   
 
 ### Lesson Production and Development  
 - [[Defining Difficulty]]  
