@@ -21,7 +21,7 @@
 ### Communications    
 #### Social Media Documentation    
 [Lesson announcements](https://github.com/programminghistorian/jekyll/wiki/Lesson-announcements)  
-[Future promotion](https://github.com/programminghistorian/jekyll/wiki/future-promotion)  
+[Workflow Guidance](https://github.com/programminghistorian/jekyll/wiki/workflow-guidance)  
 [Posting schedule](https://github.com/programminghistorian/jekyll/wiki/posting-schedule)  
 
 ### Administration and Documentation
