@@ -45,6 +45,7 @@ Contents of this page:
 ##### Minute-taking
 
 - [x] 09_2023_ManagingEditorsMeeting
+- [x] 2023-11-10_BoT.md 
 
 ##### Documentation
 
@@ -63,6 +64,15 @@ Contents of this page:
 - [x] Devise a routine timeline for regular scheduled posts about lessons from our directories
 - [x] Expand our templates for announcement posts to include 'recently published'
 - [ ] Consider options for consolidating the revised Twitter Bot Spreadsheet and draft Mastodon Bot Spreadsheet 
+
+##### Bulletin // Boletín // Bulletin // Boletim
+
+- [ ] Brainstorm ideas for layout, visuals, and content
+- Collate, draft and send out (quarterly)
+  - [ ] 4th quarter Dec
+  - [ ] 1st quarter Mar
+  - [ ] 2nd quarter Jun
+  - [ ] 3rd quarter Sep
 
 ##### Updating Research Pages (quarterly)
 
