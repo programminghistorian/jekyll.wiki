@@ -31,14 +31,17 @@ Contents of this page:
 - [x] EN OR typesetting + perma.cc + checks [#511](https://github.com/programminghistorian/ph-submissions/issues/511)
 - [x] ES OR typesetting + perma.cc + checks [#547](https://github.com/programminghistorian/ph-submissions/issues/547)
 - [x] EN OR copyedit [#518](https://github.com/programminghistorian/ph-submissions/issues/518)
-- [ ] EN OR typesetting + perma.cc + checks [#518](https://github.com/programminghistorian/ph-submissions/issues/518)
+- [x] EN OR typesetting + perma.cc + checks [#518](https://github.com/programminghistorian/ph-submissions/issues/518)
 - [x] FR TR typesetting + perma.cc + checks [#584](https://github.com/programminghistorian/ph-submissions/issues/584)
 
 ##### Lesson Maintenance
 
 - [ ] 'Audit' the open Lesson Maintenance issues to determine which can be solved internally and which need external support
-- [ ]
-
+- [ ] Collaborate with Anisa to close the following issues
+  - [x] 2531
+  - [ ] 2836
+  - [ ] 2840
+  - [ ] 2868
 
 #### Focus area 2: Documentation and record-keeping support
 
