@@ -313,6 +313,21 @@ These Minutes were APPROVED by the Board of Trustees on [YYYY-MM-DD](https://git
 _Programming Historian_ is administered by ProgHist Ltd, Charity Number [119587](https://register-of-charities.charitycommission.gov.uk/charity-search/-/charity-details/5181272/charity-overview) and Company Number [12192946](https://find-and-update.company-information.service.gov.uk/company/12192946).
 ```
 
+Here are the two images to be saved:    
+`Logo`: 
+
+
+
+
+
+
+
+![ph-logo](https://github.com/programminghistorian/jekyll/assets/143802849/46db8067-782e-4a93-96ef-2e50fed80287)
+
+`Stamp of approval`: 
+<img width="70" alt="APPROVED" src="https://github.com/programminghistorian/jekyll/assets/143802849/3f31f41f-fb40-46c7-ba8b-4392fb4a06a6">
+
+
 #### Managing Editors Meetings
 
 ```
