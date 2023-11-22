@@ -9,6 +9,9 @@ We currently have four core meeting sequences:
 - Project Team Meetings (bi-annual)
 
 The Publishing Manager and Publishing Assistant are responsible for creating clear and timely meeting minutes.  
+
+At each meeting, the Board of Trustees needs to approve the Meeting Minutes of the previous meeting. The Minutes must then be formatted using an "Approved" template and uploaded to the directory as a `.pdf` file.
+
 This page provides template Markdown files for each:
 
 ---
@@ -16,6 +19,7 @@ This page provides template Markdown files for each:
 Contents of this page:
 - [Annual General Meetings](#annual-general-meetings)
 - [Board of Trustees Meetings](#board-of-trustees-meetings)
+- [BoT Approved Minutes](#bot-approved-minutes)
 - [Managing Editors Meetings](#managing-editors-meetings)
 - [Project Team Meetings](#project-team-meetings)
 
@@ -223,6 +227,93 @@ Next Meeting: **YYYY-MM-DD**
 - File BoT minutes inside the appropriate subdirectory at [/charity/Board-of-Trustees-Meetings](https://github.com/programminghistorian/project-and-business-archive/tree/master/charity/Board-of-Trustees-Meetings)
 
 ---
+
+#### BoT Approved Minutes
+
+This template is used to generate a pdf for the "Approved" version of the Meeting Minutes. This must be written and transformed into a pdf using text editor on a local computer.
+
+```
+![Logo](ph-logo.png)
+
+## Board of Trustees Meeting Minutes
+YYYY-MM-DD, 00:00 UTC
+
+**PRESENT:**
+[Names and initials]
+
+**APOLOGIES:**
+[Names and initials]
+
+See also : [Issue XXXX](https://github.com/programminghistorian/jekyll/issues/XXXX)
+
+---
+**Notes**
+
+- Quorum is 3 (Article 9.1) and our max size 7 (Article 13)
+- we vote, and in split decisions the chair has the casting vote (Article 10.1)
+- we keep records of decisions (Article 12) and resolutions [GovUK](https://www.gov.uk/running-a-limited-company/company-and-accounting-records)
+---
+
+**1. Approval of [Minutes from last meeting](https://github.com/programminghistorian/project-and-business-archive/blob/master/charity/Board-of-Trustees-Meetings/YYYY/filename.md)**
+
+-  
+
+**2. Actions status**
+
+- 
+
+**3. ProgHist Directors administration (e.g., changes of address)**
+
+- 
+
+**4. Publishing Managers' Report**
+
+- 
+
+**5. Agenda item**
+
+- 
+
+**6. Agenda item**
+
+- 
+
+**7. Agenda itemH**
+
+- 
+
+**8. Agenda item**
+
+- 
+
+
+**9. Any Other Business**
+
+- 
+
+> **10. Actions to take Forward**
+> - 
+> - 
+> - 
+
+Next Meeting: **YYYY-MM-DD**
+
+To be discussed:
+- 
+
+--  
+**END**
+
+----------------------------
+
+These Minutes were APPROVED by the Board of Trustees on [YYYY-MM-DD](https://github.com/programminghistorian/project-and-business-archive/blob/master/charity/Board-of-Trustees-Meetings/YYYY/filename.md). ![Stamp of approval](APPROVED.png)
+
+----------------------------
+
+_Programming Historian_ is administered by ProgHist Ltd, Charity Number [119587](https://register-of-charities.charitycommission.gov.uk/charity-search/-/charity-details/5181272/charity-overview) and Company Number [12192946](https://find-and-update.company-information.service.gov.uk/company/12192946).
+```
+
+>The logo and stamp of approval must be linked to a file stored on one's own computer, so the filename may have to be adapted.
 
 #### Managing Editors Meetings
 
