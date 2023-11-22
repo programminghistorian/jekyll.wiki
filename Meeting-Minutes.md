@@ -230,7 +230,7 @@ Next Meeting: **YYYY-MM-DD**
 
 #### BoT Approved Minutes
 
-This template is used to generate a pdf for the "Approved" version of the Meeting Minutes. This must be written and transformed into a pdf using text editor on a local computer.
+This template is used to generate the "Approved" version of the Board of Trustees Meeting Minutes. This must be written and transformed into a `.pdf` file using a text editor on a local computer, then uploaded to the relevant directory. Because the `Logo` and `Stamp of approval` are linked to a file stored on one's own computer, the filename may have to be adapted.
 
 ```
 ![Logo](ph-logo.png)
@@ -312,8 +312,6 @@ These Minutes were APPROVED by the Board of Trustees on [YYYY-MM-DD](https://git
 
 _Programming Historian_ is administered by ProgHist Ltd, Charity Number [119587](https://register-of-charities.charitycommission.gov.uk/charity-search/-/charity-details/5181272/charity-overview) and Company Number [12192946](https://find-and-update.company-information.service.gov.uk/company/12192946).
 ```
-
->The logo and stamp of approval must be linked to a file stored on one's own computer, so the filename may have to be adapted.
 
 #### Managing Editors Meetings
 
