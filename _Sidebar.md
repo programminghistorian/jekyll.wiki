@@ -31,9 +31,8 @@
 - [[Defining Difficulty]]  
 - [[Maintenance workflow]]
 
-### Language and Writing Style
-Agreed terminology
-- [[PH en français]]
+### Language and Writing    
+- [[Agreed Terminology for PH en français]]
 - [[PH em português]]
 - [[Typographical Guidelines]]
 
