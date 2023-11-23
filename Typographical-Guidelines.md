@@ -56,5 +56,5 @@ They are also used to indicate:
 ## Particularities or Exceptions
 - Headings should never contain inline code font or style formatting such as bold, italic, or code font.
 - Underline is never used.
-- Other _Programming Historian_ lesson titles should neither be underlined nor in quotation marks, rather formatted as [links](https://github.com/programminghistorian/jekyll/wiki/Typographical-Guidelines/): they will show as blue and underlined.
+- References to other _Programming Historian_ lesson titles should neither be underlined nor in quotation marks, rather formatted as [links](https://github.com/programminghistorian/jekyll/wiki/Typographical-Guidelines/): they will show as blue and underlined.
 
