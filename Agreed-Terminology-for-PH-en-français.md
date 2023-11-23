@@ -1,4 +1,4 @@
-## Agreed Terminology  
+## Guidance on Language and Writing Style  
 
 ### PH en français 
 
