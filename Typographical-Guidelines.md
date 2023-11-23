@@ -48,7 +48,7 @@ They are also used to indicate:
 
 
 ## Particularities or Exceptions
-- Straight double quotation marks interfere with the liquid syntax. Use backslash followed by angled quotations marks or, ideally, single quotation marks.
+- Angled double quotation marks interfere with the liquid syntax. Use backslash followed by angled quotations marks or, ideally, single quotation marks.
 - French guillemets.
 - Headings should not contain inline code font or style formatting such as bold, italic, or code font.
 - Underline is never used.
