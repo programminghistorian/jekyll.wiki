@@ -19,8 +19,6 @@ Bold is formatted using `**double asterisks**`. It is used to help readers with 
 - Column headings
 - Labelled category
 
-
-
 ## Italics
 
 Italics are formatted using `*single asterisks*` or `_single underline_`. They are used primarily to indicate a keystroke or button which generates an action (e.g. _Enter_, _Run_).
@@ -32,6 +30,8 @@ They are also used for book titles, films, TV programmes, paintings, songs, albu
 Round Brackets are used to follow a word with its direct translation. They can be used both to give a translation from the original language, or the translated language.
 - OR (TR): 
 - TR (OR):
+
+They can also be used to introduce an abbreviation. The first time any abbreviation is introduced, it is first written in its Full Capitalised Form, followed by the abbreviation in brackets (FCF).
 
 ## Backticks
 
@@ -46,11 +46,15 @@ They are also used to indicate:
 - Extension formats on their own (e.g. `.pdf`).
 - Reserved Words which part of a programming language (e.g. `else`, `for` (R); `import`, `False` (Python 3); `arguments`, `export` (Javascript).
 
+## Quotation marks
+
+- "Double quotation marks" are used exclusively for speech or direct quotes inside the text, but also for titles of academic articles in a citation.
+- 'Single quotation marks' are used to highlight coined terms or technical words, ideally followed by an explanation. 
+- French &laquo;&nbsp;guillemets&nbsp;&raquo; are used for any and all instances of quotation marks in French. 
+> Angled double quotation marks interfere with the liquid syntax. Use backslash followed by angled quotations marks or, ideally, single quotation marks.
 
 ## Particularities or Exceptions
-- Angled double quotation marks interfere with the liquid syntax. Use backslash followed by angled quotations marks or, ideally, single quotation marks.
-- French guillemets.
-- Headings should not contain inline code font or style formatting such as bold, italic, or code font.
+- Headings should never contain inline code font or style formatting such as bold, italic, or code font.
 - Underline is never used.
-- Lesson titles are not underlines or in quotation marks, just links.
-- For citations: use the chevrons for FR (with the non-breaking spaces) but "double quotation" marks in citations for EN, ES and PT.
+- Other _Programming Historian_ lesson titles should neither be underlined nor in quotation marks, rather formatted as [links](https://github.com/programminghistorian/jekyll/wiki/Typographical-Guidelines/): they will show as blue and underlined.
+
