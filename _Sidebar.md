@@ -33,7 +33,7 @@
 
 ### Language and Writing    
 - [[Agreed Terminology for PH en français]]
-- [[PH em português]]
+- [[Agreed Terminology for PH em português]]
 - [[Typographical Guidelines]]
 
 ### Accessibility 
