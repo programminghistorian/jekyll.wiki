@@ -8,22 +8,24 @@ Contents of this page:
 - [Italics](#italics)   
 - [Round Brackets](#round-brackets)   
 - [Backticks](#backticks)   
+- [Quotation Marks](#quotation-marks)
+- [Headings](#headings)
 - [Particularities or Exceptions](#particularities-or-exceptions)
 
 ---
 ## Bold
 
-Bold is formatted using `**double asterisks**`. It is used to help readers with their navigation around the items on the screen:
+Bold is formatted using `**double asterisks**`. It is used to help readers with their navigation around an interface or workspace. This includes:
 - Menu items (e.g. in a dropdown)
-- Tab names
-- Column headings
-- Labelled category
+- Tab or window names
+- Column headings (e.g. in a spreadsheet)
+- Labelled categories (e.g. in a dataset)
 
 ## Italics
 
-Italics are formatted using `*single asterisks*` or `_single underline_`. They are used primarily to indicate a keystroke or button which generates an action (e.g. _Enter_, _Run_).
+Italics are formatted using `*single asterisks*` or `_single underscore_`. They are used primarily to indicate a keystroke or button which generates an action (e.g. _Enter_, _Run_).
 
-They are also used for book titles, films, TV programmes, paintings, songs, albums, and websites.
+They are also used for book titles, plays, films, TV programmes, paintings, songs, albums.
 
 ## Round Brackets
 
@@ -35,25 +37,38 @@ They can also be used to introduce an abbreviation. The first time any abbreviat
 
 ## Backticks
 
-\`Backticks`\ are used to indicate any parts of the text which are code to distinguish them clearly from prose. 
-- Multi-line code blocks should be enclosed in three ```back-ticks```.
+\`Backticks\` are used to indicate any parts of the text which are code, to distinguish them clearly from the prose. 
+- Multi-line code blocks should be enclosed in three backticks
+```
+Multi-line code blocks should be enclosed in three backticks
+```
 - Inline code can be enclosed in single `backticks`.   
 
 They are also used to indicate:
-- Variable names (e.g. `age`).
-- Function names (e.g. `createFile`)
+- Variables (e.g. `num`).
+- Functions (e.g. `createFile`)
 - Filenames, including their extension (e.g. `typographical-guidelines.md`).
-- Extension formats on their own (e.g. `.pdf`).
-- Reserved Words which part of a programming language (e.g. `else`, `for` (R); `import`, `False` (Python 3); `arguments`, `export` (Javascript).
+- File extensions on their own (e.g. `.pdf`).
+- Reserved Words which are part of a programming language (e.g. `else`, `for` (R); `import`, `False` (Python 3); `arguments`, `export` (Javascript).
 
 ## Quotation marks
 
 - "Double quotation marks" are used for speech or quotes, but also for titles of academic articles in a citation.
 - 'Single quotation marks' are used to highlight coined terms or technical words, ideally followed by an explanation. 
-- French &laquo;&nbsp;guillemets&nbsp;&raquo; are used for any and all instances of quotation marks in French. 
-> Angled double quotation marks interfere with the liquid syntax. Use backslash followed by angled quotations marks or, ideally, single quotation marks.
+- French &laquo;&nbsp;guillemets&nbsp;&raquo; (chevrons) are used for any and all instances of quotation marks in French. 
+&laquo;&nbsp; and &nbsp;&raquo; can be written using the HTML codes `&laquo;&nbsp;` for a left-pointing guillemet and `&nbsp;&raquo;` for a right-pointing guillemet.
+> Straight double quotation marks interfere with the liquid syntax. Use backslash `\` followed by straight double quotation marks or single quotation marks, if needed in figure captions. Ideally, avoid altogether in the alt-text.
+
+## Headings
+- Largest heading size: `## Header 2`
+- Smallest heading size: `#### Header 4`
+> Headings should never contain inline code font or style formatting such as bold, italic, or code font.
 
 ## Particularities or Exceptions
-- Headings should never contain inline code font or style formatting such as bold, italic, or code font.
-- Underline is never used.
 - References to other _Programming Historian_ lesson titles within the text (but not when in a citation) should not appear in quotation marks, rather formatted as links (e.g. "see _Programming Historian_’s excellent article on [Computer Vision for the Humanities](https://programminghistorian.org/en/lessons/computer-vision-deep-learning-pt1")).
+
+## Commonly Used Reserved Words
+A list of reserved words in common programming languages include:
+[take list from author guidelines markdown]
+
+## Citations including sample examples
