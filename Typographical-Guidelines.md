@@ -48,9 +48,9 @@ They are also used to indicate:
 
 
 ## Particularities or Exceptions
-- Straight double quotation marks mess up liquid syntax. Use backslash & angled, or single quotation marks
-- French guillemets
+- Straight double quotation marks interfere with the liquid syntax. Use backslash followed by angled quotations marks or, ideally, single quotation marks.
+- French guillemets.
 - Headings should not contain inline code font or style formatting such as bold, italic, or code font.
-- Underline is never used
-- Lesson titles are not underlines or in quotation marks, just links
+- Underline is never used.
+- Lesson titles are not underlines or in quotation marks, just links.
 - For citations: use the chevrons for FR (with the non-breaking spaces) but "double quotation" marks in citations for EN, ES and PT.
