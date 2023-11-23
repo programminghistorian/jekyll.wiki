@@ -48,7 +48,7 @@ They are also used to indicate:
 
 ## Quotation marks
 
-- "Double quotation marks" are used exclusively for speech or direct quotes inside the text, but also for titles of academic articles in a citation.
+- "Double quotation marks" are used for speech or quotes, but also for titles of academic articles in a citation.
 - 'Single quotation marks' are used to highlight coined terms or technical words, ideally followed by an explanation. 
 - French &laquo;&nbsp;guillemets&nbsp;&raquo; are used for any and all instances of quotation marks in French. 
 > Angled double quotation marks interfere with the liquid syntax. Use backslash followed by angled quotations marks or, ideally, single quotation marks.
@@ -56,5 +56,4 @@ They are also used to indicate:
 ## Particularities or Exceptions
 - Headings should never contain inline code font or style formatting such as bold, italic, or code font.
 - Underline is never used.
-- References to other _Programming Historian_ lesson titles should neither be underlined nor in quotation marks, rather formatted as [links](https://github.com/programminghistorian/jekyll/wiki/Typographical-Guidelines/): they will show as blue and underlined.
-
+- References to other _Programming Historian_ lesson titles within the text (but not when in a citation) should not appear in quotation marks, rather formatted as links (e.g. "see _Programming Historian_’s excellent article on [Computer Vision for the Humanities](https://programminghistorian.org/en/lessons/computer-vision-deep-learning-pt1")).
