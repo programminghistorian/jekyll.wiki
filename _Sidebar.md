@@ -35,6 +35,7 @@
 Agreed terminology
 - [[PH en français]]
 - [[PH em português]]
+- [[Typographical Guidelines]]
 
 ### Accessibility 
 - [[Descriptive Alt-text]]
