@@ -70,7 +70,7 @@ Contents of this page:
 
 ##### Bulletin // Boletín // Bulletin // Boletim
 
-- [ ] Brainstorm ideas for layout, visuals, and content
+- [x] Brainstorm ideas for layout, visuals, and content
 - Collate, draft and send out (quarterly)
   - [ ] 4th quarter Dec
   - [ ] 1st quarter Mar
