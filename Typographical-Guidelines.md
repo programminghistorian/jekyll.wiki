@@ -1,4 +1,4 @@
-## Guidance on Language and Writing Style
+## Language and Writing
 ### Typographical Guidelines
 
 ---
