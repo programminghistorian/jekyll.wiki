@@ -31,9 +31,8 @@
 [Defining Difficulty](https://github.com/programminghistorian/jekyll/wiki/defining-difficulty)   
 [Maintenance Workflow](https://github.com/programminghistorian/jekyll/wiki/maintenance-workflow)
 
-### Guidance on Language and Writing Style
-Agreed terminology   
-[PH en français](https://github.com/programminghistorian/jekyll/wiki/PH-en-français)  
+### Language and Writing  
+[Agreed Terminology for PH en français](https://github.com/programminghistorian/jekyll/wiki/Agreed-Terminology-for-PH-en-français)  
 [PH em português](https://github.com/programminghistorian/jekyll/wiki/PH-em-português)   
 [Typographical Guidelines](https://github.com/programminghistorian/jekyll/wiki/typographical-guidelines)   
 
