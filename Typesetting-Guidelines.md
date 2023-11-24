@@ -1,5 +1,5 @@
 ## Language and Writing
-### Typographical Guidelines
+### Typesetting Guidelines
 
 ---
 
