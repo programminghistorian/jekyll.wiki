@@ -4,15 +4,48 @@
 ---
 
 Contents of this page:
+- [Table of features](#table-of-features)
 - [Bold](#bold)  
 - [Italics](#italics)   
 - [Round Brackets](#round-brackets)   
 - [Backticks](#backticks)   
 - [Quotation Marks](#quotation-marks)
 - [Headings](#headings)
-- [Particularities or Exceptions](#particularities-or-exceptions)
+- [Citations](#Citations)
+- [Commonly Used Reserved Words](#commonly-used-reserved-words)
 
 ---
+## Table of features
+
+| Feature | Typesetting   | Example |
+|--------|----------|--------|
+| Abbreviations  | Round brackets following the Full Capitalised Form  | Natural Language Processing (NLP)   |
+| Arguments | Backticks | You can define the `colour` and `title` arguments |
+| Buttons  | Italics  |  Click the _Upload to session storage_ button  |
+| Citations | Article name in double quotation marks (or &laquo;&nbsp; guillemets&nbsp;&raquo; in French) | Tobler, W. R. (1970), “A computer movie simulating urban growth in the Detroit region”, *Economic Geography*, 46:234-240. |
+| Code (inline)  | Backticks – one on each side  | You can type bundle show minima from the command line   |
+| Code (multiline blocks)  | Backticks – three above and three below  | TRUE   |
+| Coined terms  | Single quotation marks (or &laquo;&nbsp; guillemets&nbsp;&raquo; in French) | TRUE   |
+| Column heading  | Bold  | TRUE   |
+| File extensions  | Backticks  | We will export this file in a `.pdf` format   |
+| File or folder names  | Backticks  | Next, we analyze the `DNP_ancient_authors.csv` dataset   |
+| Functions  | Backticks  | Let us next apply the `PCA()` function   |
+| Headings  | Sizes range from ## to ####  | \## Header 2 and \#### Header 4   |
+| Icons | Bold | Click the **Files** icon on the left of the window |
+| Keystroke  | Button  | press _Enter_   |
+| Labelled category  | Bold  | TRUE   |
+| Lesson titles  | Links  | See _Programming Historian_’s excellent article on [Computer Vision for the Humanities](https://programminghistorian.org/en/lessons/computer-vision-deep-learning-pt1)   |
+| Menu items  | Bold  | Click **File** > **New Notebook** in the menu  |
+| Quotes  | Double quotation marks (or &laquo;&nbsp; guillemets&nbsp;&raquo; in French) | TRUE   |
+| Reserved Words  | Backticks  | `import` these modules at the start of your new notebook   |
+| Speech  | Double quotation marks (or &laquo;&nbsp; guillemets&nbsp;&raquo; in French) | TRUE   |
+| Tab name  | Bold  | Go to the **Basics** tab   |
+| Technical words  | Single quotation marks (or &laquo;&nbsp; guillemets&nbsp;&raquo; in French) | This will replace any missing numeric values as a 'non-number'   |
+| Titles  | Italics  | _Las bizarrías de Belisa_ is a comedy written by Lope de Vega (1562-1635) en 1634  |
+| Translations  | Round brackets  | Se anota el nodo de origen (source)   |
+| Variables  | Backticks  | This time, call the function using the `fig` variable   |
+| Window or page name  | Bold  | You can find this on the **Keys and Endpoint** page   |
+
 ## Bold
 
 Bold is formatted using `**double asterisks**`. It is used to help readers with their navigation around an interface or workspace. This includes:
@@ -64,11 +97,12 @@ They are also used to indicate:
 - Smallest heading size: `#### Header 4`
 > Headings should never contain inline code font or style formatting such as bold, italic, or code font.
 
-## Particularities or Exceptions
-- References to other _Programming Historian_ lesson titles within the text (but not when in a citation) should not appear in quotation marks, rather formatted as links (e.g. "see _Programming Historian_’s excellent article on [Computer Vision for the Humanities](https://programminghistorian.org/en/lessons/computer-vision-deep-learning-pt1")).
+## Citations
+
+We use the Chicago referencing style for all our citations.
+- Book and journal titles are in italics, whereas article names are in double quotation marks.
+- Where references to other _Programming Historian_ lesson titles are made within the text (but in a citation), these should formatted as links without quotation marks around the title (e.g. "see _Programming Historian_’s excellent article on [Computer Vision for the Humanities](https://programminghistorian.org/en/lessons/computer-vision-deep-learning-pt1")).
 
 ## Commonly Used Reserved Words
 A list of reserved words in common programming languages include:
 [take list from author guidelines markdown]
-
-## Citations including sample examples
