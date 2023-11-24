@@ -63,8 +63,8 @@ They are also used for book titles, plays, films, TV programmes, paintings, song
 ## Round Brackets
 
 Round Brackets are used to follow a word with its direct translation. They can be used both to give a translation from the original language, or the translated language.
-- OR (TR): 
-- TR (OR):
+- OR (TR) 
+- TR (OR)
 
 They can also be used to introduce an abbreviation. The first time any abbreviation is introduced, it is first written in its Full Capitalised Form, followed by the abbreviation in brackets (FCF).
 
