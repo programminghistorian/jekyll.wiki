@@ -11,6 +11,7 @@ Contents of this page:
 - [Backticks](#backticks)   
 - [Quotation Marks](#quotation-marks)
 - [Headings](#headings)
+- [Lists](#lists)
 - [Citations](#Citations)
 - [Commonly Used Reserved Words](#commonly-used-reserved-words)
 
@@ -35,6 +36,7 @@ Contents of this page:
 | Keystroke  | Italic  | press _Enter_   |
 | Labelled category  | Bold  | TRUE   |
 | Lesson titles  | Links  | See _Programming Historian_’s excellent article on [Computer Vision for the Humanities](https://programminghistorian.org/en/lessons/computer-vision-deep-learning-pt1)   |
+| Lists | Numbered or bulleted; sentence-capped; no punctuation | See section on [Lists](#Lists) |
 | Menu items  | Bold  | Click **File** > **New Notebook** in the menu  |
 | Quotes  | Double quotation marks (or &laquo;&nbsp;guillemets&nbsp;&raquo; in French) | TRUE   |
 | [Reserved Words](#Commonly-Used-Reserved-Words)  | Backticks  | `import` these modules at the start of your new notebook   |
@@ -96,6 +98,22 @@ They are also used to indicate:
 - Largest heading size: `## Header 2`
 - Smallest heading size: `#### Header 4`
 > Headings should never contain inline code font or style formatting such as bold, italic, or code font.
+
+## Lists 
+
+Typically, we use numbered lists and bulleted lists. List items are sentence-capped. List items should be treated as separate items and should not be strung together with punctuation or conjunctions.
+
+For example:
+
+* Here is an item
+* Here is another item
+* Here is the final item
+
+Or:
+
+1. Here is an item
+2. Here is another item
+3. Here is the final item
 
 ## Citations
 
