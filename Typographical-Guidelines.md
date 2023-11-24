@@ -37,7 +37,7 @@ Contents of this page:
 | Lesson titles  | Links  | See _Programming Historian_’s excellent article on [Computer Vision for the Humanities](https://programminghistorian.org/en/lessons/computer-vision-deep-learning-pt1)   |
 | Menu items  | Bold  | Click **File** > **New Notebook** in the menu  |
 | Quotes  | Double quotation marks (or &laquo;&nbsp; guillemets&nbsp;&raquo; in French) | TRUE   |
-| Reserved Words  | Backticks  | `import` these modules at the start of your new notebook   |
+| [Reserved Words](#Commonly-Used-Reserved-Words)  | Backticks  | `import` these modules at the start of your new notebook   |
 | Speech  | Double quotation marks (or &laquo;&nbsp; guillemets&nbsp;&raquo; in French) | TRUE   |
 | Tab name  | Bold  | Go to the **Basics** tab   |
 | Technical words  | Single quotation marks (or &laquo;&nbsp; guillemets&nbsp;&raquo; in French) | This will replace any missing numeric values as a 'non-number'   |
@@ -82,7 +82,7 @@ They are also used to indicate:
 - Functions (e.g. `createFile`)
 - Filenames, including their extension (e.g. `typographical-guidelines.md`).
 - File extensions on their own (e.g. `.pdf`).
-- Reserved Words which are part of a programming language (e.g. `else`, `for` (R); `import`, `False` (Python 3); `arguments`, `export` (Javascript).
+- [Reserved Words](#Commonly-Used-Reserved-Words) which are part of a programming language (e.g. `else`, `for` (R); `import`, `False` (Python 3); `arguments`, `export` (Javascript).
 
 ## Quotation marks
 
@@ -99,10 +99,22 @@ They are also used to indicate:
 
 ## Citations
 
-We use the Chicago referencing style for all our citations.
+We use the [*The Chicago Manual of Style*, 17th Edition](https://www.chicagomanualofstyle.org/tools_citationguide/citation-guide-1.html) for all our citations.
 - Book and journal titles are in italics, whereas article names are in double quotation marks.
 - Where references to other _Programming Historian_ lesson titles are made within the text (but in a citation), these should formatted as links without quotation marks around the title (e.g. "see _Programming Historian_’s excellent article on [Computer Vision for the Humanities](https://programminghistorian.org/en/lessons/computer-vision-deep-learning-pt1")).
 
 ## Commonly Used Reserved Words
 A list of reserved words in common programming languages include:
-[take list from author guidelines markdown]
+
+#### JavaScript:
+
+`abstract`, `arguments`, `await`, `Boolean`, `break`, `byte`, `case`, `catch`, `char`, `class`, `const`, `continue`, `debugger`, `default`, `delete`, `do`, `double`, `else`, `enum`, `eval`, `export`, `extends`, `false`, `final`, `finally`, `float`, `for`, `function`, `goto`, `if`, `implements`, `import`, `in`, `instanceof`, `int`, `interface`, `let`, `long`, `native`, `new`, `null`, `package`, `private`, `protected`, `public`, `return`, `short`, `static`, `super`, `switch`, `synchronized`, `this`, `throw`, `throws`, `transient`, `true`, `try`, `typeof`, `var`, `void`, `volatile`, `while`, `with`, `yield`.
+
+#### Python 2:
+`and`, `as`, `assert`, `break`, `class`, `continue`, `def`, `del`, `elif`, `else`, `except`, `exec`, `finally`, `for`, `from`, `global`, `if`, `import`, `in`, `is`, `lambda`, `not`, `or`, `pass`, `print`, `raise`, `return`, `try`, `while`, `with`, `yield`.
+
+#### Python 3:
+`and`, `as`, `assert`, `break`, `class`, `continue`, `def`, `del`, `elif`, `else`, `except`, `False`, `finally`, `for`, `from`, `global`, `if`, `import`, `in`, `is`, `lambda`, `nonlocal`, `None`, `not`, `or`, `pass`, `raise`, `return`, `True`, `try`, `while`, `with`, `yield`.
+
+#### R:
+`break`, `else`, `for`, `FALSE`, `function`, `if`, `in`, `Inf`, `NA`, `NA_character_`, `NA_complex_`, `NA_integer_`, `NA_real_`, `NaN`, `next`, `NULL`, `repeat`, `TRUE`, `while`.
