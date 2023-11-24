@@ -22,26 +22,26 @@ Contents of this page:
 | Abbreviations  | Round brackets following the Full Capitalised Form  | Natural Language Processing (NLP)   |
 | Arguments | Backticks | You can define the `colour` and `title` arguments |
 | Buttons  | Italics  |  Click the _Upload to session storage_ button  |
-| Citations | Article name in double quotation marks (or &laquo;&nbsp; guillemets&nbsp;&raquo; in French) | Tobler, W. R. (1970), “A computer movie simulating urban growth in the Detroit region”, *Economic Geography*, 46:234-240. |
+| Citations | Article name in double quotation marks (or &laquo;&nbsp;[guillemets](#quotation-marks)&nbsp;&raquo; in French) | Tobler, W. R. (1970), “A computer movie simulating urban growth in the Detroit region”, *Economic Geography*, 46:234-240. |
 | Code (inline)  | Backticks – one on each side  | You can type `bundle show minima` from the command line   |
 | Code (multiline blocks)  | Backticks – three above and three below  | TRUE   |
-| Coined terms  | Single quotation marks (or &laquo;&nbsp; guillemets&nbsp;&raquo; in French) | TRUE   |
+| Coined terms  | Single quotation marks (or &laquo;&nbsp;guillemets&nbsp;&raquo; in French) | TRUE   |
 | Column heading  | Bold  | TRUE   |
 | File extensions  | Backticks  | We will export this file in a `.pdf` format   |
 | File or folder names  | Backticks  | Next, we analyze the `DNP_ancient_authors.csv` dataset   |
 | Functions  | Backticks  | Let us next apply the `PCA()` function   |
 | Headings  | Sizes range from ## to ####  | \## Header 2 and \#### Header 4   |
 | Icons | Bold | Click the **Files** icon on the left of the window |
-| Keystroke  | Button  | press _Enter_   |
+| Keystroke  | Italic  | press _Enter_   |
 | Labelled category  | Bold  | TRUE   |
 | Lesson titles  | Links  | See _Programming Historian_’s excellent article on [Computer Vision for the Humanities](https://programminghistorian.org/en/lessons/computer-vision-deep-learning-pt1)   |
 | Menu items  | Bold  | Click **File** > **New Notebook** in the menu  |
-| Quotes  | Double quotation marks (or &laquo;&nbsp; guillemets&nbsp;&raquo; in French) | TRUE   |
+| Quotes  | Double quotation marks (or &laquo;&nbsp;guillemets&nbsp;&raquo; in French) | TRUE   |
 | [Reserved Words](#Commonly-Used-Reserved-Words)  | Backticks  | `import` these modules at the start of your new notebook   |
-| Speech  | Double quotation marks (or &laquo;&nbsp; guillemets&nbsp;&raquo; in French) | TRUE   |
+| Speech  | Double quotation marks (or &laquo;&nbsp;guillemets&nbsp;&raquo; in French) | TRUE   |
 | Tab name  | Bold  | Go to the **Basics** tab   |
-| Technical words  | Single quotation marks (or &laquo;&nbsp; guillemets&nbsp;&raquo; in French) | This will replace any missing numeric values as a 'non-number'   |
-| Titles  | Italics  | _Las bizarrías de Belisa_ is a comedy written by Lope de Vega (1562-1635) en 1634  |
+| Technical words  | Single quotation marks (or &laquo;&nbsp;guillemets&nbsp;&raquo; in French) | This will replace any missing numeric values as a 'non-number'   |
+| Titles  | Italics  | _Las bizarrías de Belisa_ is a comedy written by Lope de Vega (1562-1635) in 1634  |
 | Translations  | Round brackets  | Se anota el nodo de origen (source)   |
 | Variables  | Backticks  | This time, call the function using the `fig` variable   |
 | Window or page name  | Bold  | You can find this on the **Keys and Endpoint** page   |
