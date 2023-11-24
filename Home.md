@@ -34,7 +34,7 @@
 ### Language and Writing  
 [Agreed Terminology for PH en français](https://github.com/programminghistorian/jekyll/wiki/Agreed-Terminology-for-PH-en-français)  
 [Agreed Terminology for PH em português](https://github.com/programminghistorian/jekyll/wiki/Agreed-Terminology-for-PH-em-português)   
-[Typographical Guidelines](https://github.com/programminghistorian/jekyll/wiki/typographical-guidelines)   
+[Typesetting Guidelines](https://github.com/programminghistorian/jekyll/wiki/typesetting-guidelines)   
 
 ### Accessibility
 [Descriptive Alt-text](https://github.com/programminghistorian/jekyll/wiki/Descriptive-Alt-text)
