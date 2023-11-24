@@ -118,7 +118,7 @@ Or:
 ## Citations
 
 We use the [*The Chicago Manual of Style*, 17th Edition](https://www.chicagomanualofstyle.org/tools_citationguide/citation-guide-1.html) for all our citations.
-- Book and journal titles are in italics, whereas article names are in double quotation marks ((or &laquo;&nbsp;guillemets&nbsp;&raquo; in French).
+- Book and journal titles are in italics, whereas article names are in double quotation marks (or &laquo;&nbsp;guillemets&nbsp;&raquo; in French).
 - Where references to other _Programming Historian_ lesson titles are made within the text (but in a citation), these should formatted as links without quotation marks around the title (e.g. "see _Programming Historian_’s excellent article on [Computer Vision for the Humanities](https://programminghistorian.org/en/lessons/computer-vision-deep-learning-pt1")).
 
 ## Commonly Used Reserved Words
