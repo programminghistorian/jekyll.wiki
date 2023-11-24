@@ -23,7 +23,7 @@ Contents of this page:
 | Arguments | Backticks | You can define the `colour` and `title` arguments |
 | Buttons  | Italics  |  Click the _Upload to session storage_ button  |
 | Citations | Article name in double quotation marks (or &laquo;&nbsp; guillemets&nbsp;&raquo; in French) | Tobler, W. R. (1970), “A computer movie simulating urban growth in the Detroit region”, *Economic Geography*, 46:234-240. |
-| Code (inline)  | Backticks – one on each side  | You can type bundle show minima from the command line   |
+| Code (inline)  | Backticks – one on each side  | You can type `bundle show minima` from the command line   |
 | Code (multiline blocks)  | Backticks – three above and three below  | TRUE   |
 | Coined terms  | Single quotation marks (or &laquo;&nbsp; guillemets&nbsp;&raquo; in French) | TRUE   |
 | Column heading  | Bold  | TRUE   |
