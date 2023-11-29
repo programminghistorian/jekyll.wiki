@@ -15,6 +15,11 @@ The following can be used as a template for our handover comment in an original 
 
 ```
 **EN:**  
+
+Hello @Managaing-Editor,
+
+This lesson's sustainability + accessibility checks are now complete.
+
 - author(s) bio for `ph_authors.yml`
 [REPLACE WITH THREE BACKTICKS ```]
 - name: Forename Surname
@@ -44,6 +49,11 @@ Promotion:
 
 ```
 **ES:**  
+
+Hello @Managaing-Editor,
+
+This lesson's sustainability + accessibility checks are now complete.
+
 - author(s) bio for `ph_authors.yml`
 [REPLACE WITH THREE BACKTICKS ```]
 - name: Forename Surname
@@ -72,6 +82,11 @@ Promotion:
 
 ```
 **FR:**  
+
+Hello @Managaing-Editor,
+
+This lesson's sustainability + accessibility checks are now complete.
+
 - author(s) bio for `ph_authors.yml`
 [REPLACE WITH THREE BACKTICKS ```]
 - name: Forename Surname
@@ -100,6 +115,11 @@ Promotion:
 
 ```
 **PT:**  
+
+Hello @Managaing-Editor,
+
+This lesson's sustainability + accessibility checks are now complete.
+
 - author(s) bio for `ph_authors.yml`
 [REPLACE WITH THREE BACKTICKS ```]
 - name: Forename Surname
@@ -132,6 +152,11 @@ The following can be used as a template for our handover comment in a translated
 
 ```
 **EN:**  
+
+Hello @Managaing-Editor,
+
+This lesson's sustainability + accessibility checks are now complete.
+
 - translation of original author(s) bio for `ph_authors.yml`
 [REPLACE WITH THREE BACKTICKS ```]
 - name: Forename Surname
@@ -160,6 +185,11 @@ Promotion:
 
 ```
 **ES:**  
+
+Hello @Managaing-Editor,
+
+This lesson's sustainability + accessibility checks are now complete.
+
 - translation of original author(s) bio for `ph_authors.yml`
 [REPLACE WITH THREE BACKTICKS ```]
 - name: Forename Surname
@@ -188,6 +218,11 @@ Promotion:
 
 ```
 **FR:**  
+
+Hello @Managaing-Editor,
+
+This lesson's sustainability + accessibility checks are now complete.
+
 - translation of original author(s) bio for `ph_authors.yml`
 [REPLACE WITH THREE BACKTICKS ```]
 - name: Forename Surname
@@ -216,6 +251,11 @@ Promotion:
 
 ```
 **PT:**  
+
+Hello @Managaing-Editor,
+
+This lesson's sustainability + accessibility checks are now complete.
+
 - translation of original author(s) bio for `ph_authors.yml`
 [REPLACE WITH THREE BACKTICKS ```]
 - name: Forename Surname
