@@ -28,9 +28,9 @@ Contents of this page:
 | Buttons  | Italics  |  Click the _Upload to session storage_ button  |
 | Citations | Article name in double quotation marks (or &laquo;&nbsp;[guillemets](#quotation-marks)&nbsp;&raquo; in French) | Tobler, W. R. (1970), “A computer movie simulating urban growth in the Detroit region”, *Economic Geography*, 46:234-240. |
 | Code (inline)  | Backticks – one on each side  | You can type `bundle show minima` from the command line   |
-| Code (multiline blocks)  | Backticks – three above and three below  | TRUE   |
+| Code (multiline blocks)  | Backticks – three above and three below  | See section on [Backticks](#backticks) for an example    |
 | Coined terms  | Single quotation marks (or &laquo;&nbsp;guillemets&nbsp;&raquo; in French) | TRUE   |
-| Column heading  | Bold  | TRUE   |
+| Column heading  | Bold  | This represents the data in the column **Year**   |
 | File extensions  | Backticks  | We will export this file in a `.pdf` format   |
 | File or folder names  | Backticks  | Next, we analyze the `DNP_ancient_authors.csv` dataset   |
 | Functions  | Backticks  | Let us next apply the `PCA()` function   |
@@ -41,7 +41,7 @@ Contents of this page:
 | Lesson titles  | Links  | See _Programming Historian_’s excellent article on [Computer Vision for the Humanities](https://programminghistorian.org/en/lessons/computer-vision-deep-learning-pt1)   |
 | Lists | Numbered or bulleted; sentence-capped; no punctuation | See section on [Lists](#Lists) |
 | Menu items  | Bold  | Click **File** > **New Notebook** in the menu  |
-| Quotes  | Double quotation marks (or &laquo;&nbsp;guillemets&nbsp;&raquo; in French) | TRUE   |
+| Quotes  | Double quotation marks (or &laquo;&nbsp;guillemets&nbsp;&raquo; in French) | The program has transcribed "prote Inier" instead of "wrote Izie" // Le programme a écrit &laquo;&nbsp;prote Inier&nbsp;&raquo; au lieu de &laquo;&nbsp;wrote Izie&nbsp;&raquo;.  |
 | [Reserved Words](#Commonly-Used-Reserved-Words)  | Backticks  | `import` these modules at the start of your new notebook   |
 | Speech  | Double quotation marks (or &laquo;&nbsp;guillemets&nbsp;&raquo; in French) | TRUE   |
 | Tab name  | Bold  | Go to the **Basics** tab   |
