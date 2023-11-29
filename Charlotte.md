@@ -66,7 +66,7 @@ Contents of this page:
   - [ ] EN
 - [x] Devise a routine timeline for regular scheduled posts about lessons from our directories
 - [x] Expand our templates for announcement posts to include 'recently published'
-- [ ] Consider options for consolidating the revised Twitter Bot Spreadsheet and draft Mastodon Bot Spreadsheet 
+- [x] Consider options for consolidating the revised Twitter Bot Spreadsheet and draft Mastodon Bot Spreadsheet 
 
 ##### Bulletin // Boletín // Bulletin // Boletim
 
