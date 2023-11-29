@@ -26,7 +26,7 @@ Contents of this page:
 | Abbreviations  | Round brackets following the Full Capitalised Form  | Natural Language Processing (NLP)   |
 | Arguments | Backticks | You can define the `colour` and `title` arguments |
 | Buttons  | Italics  |  Click the _Upload to session storage_ button  |
-| Citations | Article name in double quotation marks (or &laquo;&nbsp;[guillemets](#quotation-marks)&nbsp;&raquo; in French) | Tobler, W. R. (1970), “A computer movie simulating urban growth in the Detroit region”, *Economic Geography*, 46:234-240. |
+| Citations | Article name in double quotation marks (or &laquo;&nbsp;[guillemets](#quotation-marks)&nbsp;&raquo; in French) | Tobler, W. R. (1970), “A computer movie simulating urban growth in the Detroit region”, *Economic Geography*, 46:234-240. // Taryn Dewar, « Analyser des données tabulaires avec R », traduction par Marie Flesch, Programming Historian en français 5 (2023), https://doi.org/10.46430/phfr0027.|
 | Code (inline)  | Backticks – one on each side  | You can type `bundle show minima` from the command line   |
 | Code (multiline blocks)  | Backticks – three above and three below  | See section on [Backticks](#backticks) for an example    |
 | Coined terms  | Single quotation marks (or &laquo;&nbsp;guillemets&nbsp;&raquo; in French) | TRUE   |
@@ -45,7 +45,7 @@ Contents of this page:
 | [Reserved Words](#Commonly-Used-Reserved-Words)  | Backticks  | `import` these modules at the start of your new notebook   |
 | Speech  | Double quotation marks (or &laquo;&nbsp;guillemets&nbsp;&raquo; in French) | TRUE   |
 | Tab name  | Bold  | Go to the **Basics** tab   |
-| Technical words  | Single quotation marks (or &laquo;&nbsp;guillemets&nbsp;&raquo; in French) | This will replace any missing numeric values as a 'non-number'   |
+| Technical words  | Single quotation marks (or &laquo;&nbsp;guillemets&nbsp;&raquo; in French) | This will replace any missing numeric values as a 'non-number' // Nous allons réaliser des « affectations », c’est-à-dire attribuer une valeur à une variable.    |
 | Titles  | Italics  | _Las bizarrías de Belisa_ is a comedy written by Lope de Vega (1562-1635) in 1634  |
 | Translations  | Round brackets  | Se anota el nodo de origen (source)   |
 | Variables  | Backticks  | This time, call the function using the `fig` variable   |
@@ -76,9 +76,10 @@ They can also be used to introduce an abbreviation. The first time any abbreviat
 ## Backticks
 
 \`Backticks\` are used to indicate any parts of the text which are code, to distinguish them clearly from the prose. 
-- Multi-line code blocks should be enclosed in three backticks
+- Multi-line code blocks should be enclosed in three backticks:
 ```
-Multi-line code blocks should be enclosed in three backticks
+# hello-world.py
+print('hello world')
 ```
 - Inline code can be enclosed in single `backticks`.   
 
@@ -87,7 +88,7 @@ They are also used to indicate:
 - Functions (e.g. `createFile`)
 - Filenames, including their extension (e.g. `typographical-guidelines.md`).
 - File extensions on their own (e.g. `.pdf`).
-- [Reserved Words](#Commonly-Used-Reserved-Words) which are part of a programming language (e.g. `else`, `for` (R); `import`, `False` (Python 3); `arguments`, `export` (Javascript).
+- Reserved Words which are part of a programming language (e.g. See our list of [commonly used reserved words](#Commonly-Used-Reserved-Words)).
 
 ## Quotation marks
 
