@@ -4,13 +4,42 @@
 ---
 
 Contents of this page:
+- [Pre-copyedit comment](#pre-copyedit-comment)
 - [Issue comment](#issue-comment)
 - [Pull Request comment](#pull-request-comment)
 
 ---
 
+#### Pre-copyedit comment
+This comment can be used as a template to post in the **Issue** comment thread before copyediting begins. 
+
+**EN**
+
+```
+Hello @author,
+
+This lesson is now with our copyeditor @copyeditor who aims to complete the work by ~[DATE].
+
+@author please note that you won't have direct access to make further edits to your files during this Phase.
+
+Any further revisions can be discussed with your editor @editor after copyedits are complete. Thank you for your understanding.
+```
+
+**PT**
+
+```
+Olá @autor,
+
+Neste momento, esta lição encontra-se com o revisor do texto / copyeditor @copyeditor, que completará o trabalho até ~[DATA].
+
+@autor, não poderá realizar mais alterações aos seus ficheiros durante esta Fase.
+
+As revisões adicionais poderão ser debatidas com o seu editor @editor, após o fim da revisão do texto. Agradecemos a compreensão.
+```
+
+
 #### Issue comment
-This comment can be use as a template to post in the **Issue** comment thread when the copyedits are ready to be reviewed by the author and editor:
+This comment can be used as a template to post in the **Issue** comment thread when the copyedits are ready to be reviewed by the author and editor:
 
 ```
 Hello @author and @editor, I've prepared a [PR with the copyedits for your review](https://github.com/programminghistorian/ph-submissions/pull/XXX).
