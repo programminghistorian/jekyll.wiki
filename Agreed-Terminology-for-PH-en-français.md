@@ -10,12 +10,15 @@ Les rôles principaux rencontrés dans le cadre du _Programming Historian_, et d
 * author => auteur, auteure 
 * reviewer => évaluateur, évaluatrice
 * editor => rédacteur, rédactrice
+* copyeditor => correcteur, correctrice
 
 La traduction du terme "author" pour auteur n'a posé aucun problème particulier.   
 
 Nous avons opté pour traduire le terme "reviewer" par "évaluateur, évaluatrice" afin de s'aligner sur la traduction en français de "open peer review": évaluation ouverte par les pairs. Nous l'avons donc préféré au terme ["lecteur", lié au comité de lecture](http://revues.enssib.fr/titre/1ed/4organisation/2procedure.htm), ou encore "expert". Toutefois, par souci d'éviter les répétitions du seul terme "évaluateur" dans les textes, celui-ci peut se trouver alterné avec le terme "relecteur", couramment utilisé, ou encore "expert".  
 
-Enfin, concernant le terme "editor", s'il est vrai qu'il est souvent traduit en français comme "éditeur", pour désigner le responsable de la direction d'un ouvrage collectif ou d'une revue, il s'agit là d'un anglicisme. En français, le mot éditeur désigne l'équivalent du mot anglais "publisher". C'est pourquoi nous avons retenu le terme de ["rédacteur"](http://revues.enssib.fr/titre/1ed/1editeur/1definition.htm) dont l'utilisation est courante dans le monde de l'édition.  
+Concernant le terme "editor", s'il est vrai qu'il est souvent traduit en français comme "éditeur", pour désigner le responsable de la direction d'un ouvrage collectif ou d'une revue, il s'agit là d'un anglicisme. En français, le mot éditeur désigne l'équivalent du mot anglais "publisher". C'est pourquoi nous avons retenu le terme de ["rédacteur"](http://revues.enssib.fr/titre/1ed/1editeur/1definition.htm) dont l'utilisation est courante dans le monde de l'édition.  
+
+Le terme "correcteur" est parfois connu sous d'autres appellations ("relecteur", "lecteur-correcteur", réviseur"), mais nous avons opté pour le terme le plus simple et évocateur.   
 
 #### Écriture inclusive  
 
