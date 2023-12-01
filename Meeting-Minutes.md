@@ -153,7 +153,7 @@ See also : [Issue XXXX](https://github.com/programminghistorian/jekyll/issues/XX
 
 **Fixed Agenda Items**
 
-**1. Approval of [Minutes from last meeting](https://github.com/programminghistorian/project-and-business-archive/blob/master/charity/Board-of-Trustees-Meetings/2023/BoT-DD-MM-YYYY.md)**
+**1. Approval of [Minutes from last meeting](https://github.com/programminghistorian/project-and-business-archive/blob/master/charity/Board-of-Trustees-Meetings/YYYY/YYYY-MM-DD_BoT.md)**
 
 -
 
