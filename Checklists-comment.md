@@ -37,7 +37,7 @@ Publisher's sustainability + accessibility actions:
 Authorial / editorial input to YAML:
 - [ ] Define `difficulty:`, based on [the criteria set out here](https://github.com/programminghistorian/jekyll/wiki/defining-difficulty)
 - [ ] Define the research `activity:` this lesson supports (acquiring, transforming, analysing, presenting, or sustaining) **Choose one**
-- [ ] Define the lesson's `topics:` (api, python, data-management, data-manipulation, distant-reading, get-ready, linked-open-data, mapping, network-analysis, web-scraping, digital-publishing, r, or maching-learning) **Choose one or more. Let us know if you'd like us to add a new topic**
+- [ ] Define the lesson's `topics:` (api, python, data-management, data-manipulation, distant-reading, get-ready, linked-open-data, mapping, network-analysis, web-scraping, digital-publishing, r, or machine-learning) **Choose one or more. Let us know if you'd like us to add a new topic**
 - [ ] Provide `alt-text` for all figures
 - [ ] Provide a short `abstract:` for the lesson
 - [ ] Agree an avatar (thumbnail image) to accompany the lesson
