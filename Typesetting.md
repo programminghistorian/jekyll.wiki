@@ -44,7 +44,7 @@ Contents of this page:
 | Menu items  | Bold  | Click **File** > **New Notebook** in the menu  |
 | Quotes  | Double quotation marks (or &laquo;&nbsp;guillemets&nbsp;&raquo; in French) | The program has transcribed "prote Inier" instead of "wrote Izie" // Le programme a écrit &laquo;&nbsp;prote Inier&nbsp;&raquo; au lieu de &laquo;&nbsp;wrote Izie&nbsp;&raquo;.  |
 | [Reserved Words](#Commonly-Used-Reserved-Words)  | Backticks  | `import` these modules at the start of your new notebook   |
-| Speech  | Double quotation marks (or &laquo;&nbsp;guillemets&nbsp;&raquo; in French) | TRUE   |
+| Speech  | Double quotation marks (or &laquo;&nbsp;guillemets&nbsp;&raquo; in French) | You could ask your corpus the following question: "How do people in nineteenth-century novels use the word _bread_ when they aren't referring to food?"   |
 | Tab name  | Bold  | Go to the **Basics** tab   |
 | Technical words  | Single quotation marks (or &laquo;&nbsp;guillemets&nbsp;&raquo; in French) | This will replace any missing numeric values as a 'non-number' // Nous allons réaliser des « affectations », c’est-à-dire attribuer une valeur à une variable.    |
 | Titles  | Italics  | _Las bizarrías de Belisa_ is a comedy written by Lope de Vega (1562-1635) in 1634  |
