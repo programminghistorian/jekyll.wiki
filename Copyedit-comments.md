@@ -27,6 +27,19 @@ Any further revisions can be discussed with your editor @editor after copyedits 
 Thank you for your understanding.
 ```
 
+**ES**
+```
+Hola @autor,
+
+Esta lección está ahora con nuestro/a corrector/a de estilo @copyeditor, cuyo objetivo es completar el trabajo antes del ~[FECHA].
+
+@autor, tenga en cuenta que no tendrá acceso directo para realizar más ediciones en sus archivos durante esta fase.
+
+Cualquier revisión adicional se puede discutir con su editor/a @editor una vez completadas las correcciones. 
+
+Gracias por su comprensión.
+```
+
 **FR**
 
 ```
