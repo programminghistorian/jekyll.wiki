@@ -29,8 +29,9 @@ Contents of this page:
 | Citations | Article name in double quotation marks (or &laquo;&nbsp;[guillemets](#quotation-marks)&nbsp;&raquo; in French) | Tobler, W. R. (1970), “A computer movie simulating urban growth in the Detroit region”, *Economic Geography*, 46:234-240. // Taryn Dewar, « Analyser des données tabulaires avec R », traduction par Marie Flesch, Programming Historian en français 5 (2023), https://doi.org/10.46430/phfr0027.|
 | Code (inline)  | Backticks – one on each side  | You can type `bundle show minima` from the command line   |
 | Code (multiline blocks)  | Backticks – three above and three below  | See section on [Backticks](#backticks) for an example    |
-| Coined terms  | Single quotation marks (or &laquo;&nbsp;guillemets&nbsp;&raquo; in French) |  There is no 'one size fits all' approach   |
+| Coined terms or phrases  | Single quotation marks (or &laquo;&nbsp;guillemets&nbsp;&raquo; in French) |  There is no 'one size fits all' approach   |
 | Column heading  | Bold  | This represents the data in the column **Year**   |
+| Extracted term | Italics |  Most languages are heavily dependent on function words like the, as, of, to, and from   |
 | File extensions  | Backticks  | We will export this file in a `.pdf` format   |
 | File or folder names  | Backticks  | Next, we analyze the `DNP_ancient_authors.csv` dataset   |
 | Functions  | Backticks  | Let us next apply the `PCA()` function   |
@@ -61,9 +62,10 @@ Bold is formatted using `**double asterisks**`. It is used to help readers with 
 
 ## Italics
 
-Italics are formatted using `*single asterisks*` or `_single underscore_`. They are used primarily to indicate a keystroke or button which generates an action (e.g. _Enter_, _Run_).
-
-They are also used for book titles, plays, films, TV programmes, paintings, songs, albums.
+Italics are formatted using `*single asterisks*` or `_single underscore_`. They are used primarily to indicate:
+- a keystroke or button which generates an action (e.g. _Enter_, _Run_)
+- a term extracted from a dataset, usually to perform textual analysis
+- book titles, plays, films, TV programmes, paintings, songs, albums
 
 ## Round Brackets
 
