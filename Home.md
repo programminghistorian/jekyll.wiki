@@ -16,7 +16,8 @@
 [Copyright](https://github.com/programminghistorian/jekyll/wiki/Copyright)  
 [DOI](https://github.com/programminghistorian/jekyll/wiki/DOI)  
 [Checklists comment](https://github.com/programminghistorian/jekyll/wiki/Checklists-comment)   
-[Handover comment](https://github.com/programminghistorian/jekyll/wiki/Handover-comment)     
+[Handover comment](https://github.com/programminghistorian/jekyll/wiki/Handover-comment)   
+[Closing comment](https://github.com/programminghistorian/jekyll/wiki/Closing-comment)  
 
 ### Communications    
 #### Social Media Documentation    
