@@ -17,6 +17,7 @@
 - [[Gallery image]]
 - [[Checklists comment]]
 - [[Handover comment]]     
+- [[Closing comment]]
 
 ### Communications   
 #### Social Media   
