@@ -26,7 +26,7 @@ Contents of this page:
 | Abbreviations  | Round brackets following the Full Capitalised Form  | Natural Language Processing (NLP)   |
 | Arguments | Backticks | You can define the `colour` and `title` arguments |
 | Buttons  | Italics  |  Click the _Upload to session storage_ button  |
-| Citations | Article name in double quotation marks (or &laquo;&nbsp;[guillemets](#quotation-marks)&nbsp;&raquo; in French) | Tobler, W. R. (1970), “A computer movie simulating urban growth in the Detroit region”, *Economic Geography*, 46:234-240. // Taryn Dewar, « Analyser des données tabulaires avec R », traduction par Marie Flesch, Programming Historian en français 5 (2023), https://doi.org/10.46430/phfr0027.|
+| Citations | Article name in double quotation marks (or &laquo;&nbsp;[guillemets](#quotation-marks)&nbsp;&raquo; in French) | Tobler, W. R. (1970), “A computer movie simulating urban growth in the Detroit region”, *Economic Geography*, 46:234-240. // Taryn Dewar, « Analyser des données tabulaires avec R », traduction par Marie Flesch, Programming Historian en français 5 (2023), https://doi.org/10.46430/phfr0027. See more examples under [Citations](#citations)|
 | Code (inline)  | Backticks – one on each side  | You can type `bundle show minima` from the command line   |
 | Code (multiline blocks)  | Backticks – three above and three below  | See section on [Backticks](#backticks) for an example    |
 | Coined terms or phrases  | Single quotation marks (or &laquo;&nbsp;guillemets&nbsp;&raquo; in French) |  There is no 'one size fits all' approach   |
@@ -126,6 +126,21 @@ Or:
 We use the [*The Chicago Manual of Style*, 17th Edition](https://www.chicagomanualofstyle.org/tools_citationguide/citation-guide-1.html) for all our citations.
 - Book and journal titles are in italics, whereas article names are in double quotation marks (or &laquo;&nbsp;guillemets&nbsp;&raquo; in French).
 - Where references to other _Programming Historian_ lesson titles are made within the text (but in a citation), these should formatted as links without quotation marks around the title (e.g. "see _Programming Historian_’s excellent article on [Computer Vision for the Humanities](https://programminghistorian.org/en/lessons/computer-vision-deep-learning-pt1")).
+- To cite software according to [the recommendations of Software Heritage](https://www.softwareheritage.org/save-and-reference-research-software/), please provide available elements of the following information: author, title, version, year of release, license, repository URL.
+
+Examples:
+- Article in a journal: 
+Jack Hardy and Ute Römer, “Revealing disciplinary variation in student writing: A multi-dimensional analysis of the Michigan Corpus of Upper-level Student Papers (MICUSP),” _Corpora_ 8, no. 2 (2013): 183–207. https://doi.org/10.3366/cor.2013.0040
+
+- Book:
+Carol Berkenkotter and Thomas Huckin, _Genre knowledge in disciplinary communication: Cognition/culture/power_, (Lawrence Erlbaum Associates, Inc., 1995).
+
+- Chapter in an edited book:
+Jennifer Isasi et al., “A Model for Multilingual and Multicultural Digital Scholarship Methods Publishing,” in _Multilingual Digital Humanities_, edited by Viola, L., & Spence, P., Routledge, 2023.
+
+- Software:
+Barnier, Julien, Kent Russell, Mike Bostock, Susie Lu, Speros Kokenes, Evan Wang. Scatterd3 (version 1.0.1). GPL. 2021. https://cran.r-project.org/web/packages/scatterD3/index.html.
+
 
 ## Commonly Used Reserved Words
 A list of reserved words in common programming languages include:
