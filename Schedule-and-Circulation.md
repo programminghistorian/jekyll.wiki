@@ -1,0 +1,1 @@
+Guidance for collating, writing and circulating the Bulletin
