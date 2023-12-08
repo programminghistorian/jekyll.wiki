@@ -25,6 +25,10 @@
 - [[Workflow Guidance]]   
 - [[Posting schedule]]   
 
+#### Bulletin
+- [[Markdown Template]]
+- [[Schedule and Circulation]]
+
 ### Administration and Documentation
 - [[Meeting Minutes]]
 
