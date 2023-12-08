@@ -25,6 +25,10 @@
 [Workflow Guidance](https://github.com/programminghistorian/jekyll/wiki/workflow-guidance)  
 [Posting schedule](https://github.com/programminghistorian/jekyll/wiki/posting-schedule)  
 
+#### Bulletin
+[Markdown Template](https://github.com/programminghistorian/jekyll/wiki/markdown-template)
+[Schedule and Circulation]((https://github.com/programminghistorian/jekyll/wiki/schedule-and-circulation)
+
 ### Administration and Documentation
 [Meeting Minutes](https://github.com/programminghistorian/jekyll/wiki/meeting-minutes)     
 
