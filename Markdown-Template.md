@@ -1,8 +1,8 @@
-This is the template to write our Bulletin in its Markdown format intended for the Blog page.
+This is the template for the Bulletin which we post on our website's [blog](https://programminghistorian.org/blog/) page.
 
 ```
 ---
-title: Bulletin // Boletín // Bulletin // Boletim - Issue XX
+title: Bulletin // Boletín // Bulletin // Boletim
 authors: 
 - 
 - 
@@ -12,7 +12,7 @@ categories: posts
 
 <p><figure><img src="/images/blog/ph-bulletin-banner.png" alt="Banner showing the four Programming Historian logos and the title Bulletin in each language "/><figcaption></figcaption> </figure></p>
 
-#### Month YYYY - Issue XX
+# Issue XX - Month YYYY
 
 ## Project Milestones
 
@@ -23,24 +23,20 @@ categories: posts
 ## New Lessons
 
 AUTHOR NAME, translated by TRANSLATOR NAME    
-**Lesson Title**
+[Lesson Title](DOI)
 - Short description   
-[Read the lesson](DOI)
 
 AUTHOR NAME, traducido por TRANSLATOR NAME    
-**Lesson Title**
+[Lesson Title](DOI)
 - Short description      
-[Leer la lección](DOI)
 
 AUTHOR NAME, traduite par TRANSLATOR NAME    
-**Lesson Title**
+[Lesson Title](DOI)
 - Short description   
-[Lire la leçon](DOI)
 
 AUTHOR NAME, traduzido por TRANSLATOR NAME    
-**Lesson Title**
+[Lesson Title](DOI)
 - Short description   
-[Ler a lição](DOI)
 
 ## Research and Outreach
 
@@ -70,5 +66,9 @@ Institutional Partnerships enable us to keep developing our model of sustainable
 [If any upcoming events, workshops or interesting lessons]
 
 ------    
-- Follow our social media to stay updated on our upcoming publications and events! [Twitter](https://twitter.com/ProgHist) - [Mastodon](https://hcommons.social/@proghist) - [LinkedIn](https://www.linkedin.com/company/prog-hist/)- [Patreon](https://www.patreon.com/theprogramminghistorian)
+Follow our social media to stay updated on our upcoming publications and events! 
+
+[Twitter](https://twitter.com/ProgHist) - [Mastodon](https://hcommons.social/@proghist) - [LinkedIn](https://www.linkedin.com/company/prog-hist/)- [Patreon](https://www.patreon.com/theprogramminghistorian)
+
+You can also [download](https://github.com/programminghistorian/jekyll/blob/gh-pages/assets/bulletin/2023-12-13-bulletin-issue-01) this Bulletin as a PDF.
 ```
