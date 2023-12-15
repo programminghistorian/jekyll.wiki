@@ -33,7 +33,7 @@ Contents of this page:
 - [x] EN OR copyedit [#518](https://github.com/programminghistorian/ph-submissions/issues/518)
 - [x] EN OR typesetting + perma.cc + checks [#518](https://github.com/programminghistorian/ph-submissions/issues/518)
 - [x] FR TR typesetting + perma.cc + checks [#584](https://github.com/programminghistorian/ph-submissions/issues/584)
-- [ ] EN OR copyedit [#555](https://github.com/programminghistorian/ph-submissions/issues/555)
+- [x] EN OR copyedit [#555](https://github.com/programminghistorian/ph-submissions/issues/555)
 - [ ] EN OR typesetting + perma.cc + checks [#555](https://github.com/programminghistorian/ph-submissions/issues/555)
 
 ##### Lesson Maintenance
@@ -49,12 +49,14 @@ Contents of this page:
 
 ##### Minute-taking
 
-- [x] 09_2023_ManagingEditorsMeeting
+- [x] 09_2023_ManagingEditorsMeeting.md
 - [x] 2023-11-10_BoT.md 
+- [x] 2023-12-01_Single_Issue_BoT.md
+- [x] 12_2023_ManagingEditorsMeeting.md
 
 ##### Documentation
 
-- [ ] Collaborate with Anisa to devise some more specific [typesetting guidance](https://github.com/programminghistorian/jekyll/wiki/Typesetting) (following our conversations) which we can share with the Managing Editors at their next meeting (**1st December 2023**).
+- [x] Collaborate with Anisa to devise some more specific [typesetting guidance](https://github.com/programminghistorian/jekyll/wiki/Typesetting) (following our conversations) which we can share with the Managing Editors at their next meeting (**1st December 2023**).
 - [x] Collaborate with Anisa to create a spreadsheet recording the number of 'unique contributors' who have played the role of author, reviewer, editor or translator since the start of the project.
 
 #### Focus area 3: Communications support
@@ -65,7 +67,7 @@ Contents of this page:
   - [x] FR
   - [x] PT 
   - [ ] ES
-  - [ ] EN
+  - [x] EN
 - [x] Devise a routine timeline for regular scheduled posts about lessons from our directories
 - [x] Expand our templates for announcement posts to include 'recently published'
 - [x] Consider options for consolidating the revised Twitter Bot Spreadsheet and draft Mastodon Bot Spreadsheet 
@@ -74,10 +76,10 @@ Contents of this page:
 
 - [x] Brainstorm ideas for layout, visuals, and content
 - Collate, draft and send out (quarterly)
-  - [ ] 4th quarter Dec
-  - [ ] 1st quarter Mar
-  - [ ] 2nd quarter Jun
-  - [ ] 3rd quarter Sep
+  - [x] 4th quarter Dec 2023
+  - [ ] 1st quarter Mar 2024
+  - [ ] 2nd quarter Jun 2024
+  - [ ] 3rd quarter Sep 2024
 
 ##### Updating Research Pages (quarterly)
 
