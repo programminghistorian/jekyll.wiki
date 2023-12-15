@@ -71,6 +71,11 @@ Contents of this page:
 - [x] Devise a routine timeline for regular scheduled posts about lessons from our directories
 - [x] Expand our templates for announcement posts to include 'recently published'
 - [x] Consider options for consolidating the revised Twitter Bot Spreadsheet and draft Mastodon Bot Spreadsheet 
+- [ ] Create, and translate, a bank of evergreen messages on various topics:
+  - [x] Diamond Open Access
+  - [x] CC BY 4.0 License
+  - [ ] Patreon
+  - [ ] IPPs
 
 ##### Bulletin // Boletín // Bulletin // Boletim
 
