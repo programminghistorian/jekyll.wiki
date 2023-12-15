@@ -40,7 +40,7 @@ This table gives an overview of our posting schedule on Twitter and Mastodon:
 #### Notes 
 
 **Promotion posts:**
-- Scheduling can be done directly through Twitter, but we must use Buffer to schedule our Mastodon posts)
+- Scheduling can be done directly through Twitter, but we must use Buffer to schedule our Mastodon posts
 - We must remember to manually log `X` (or `XY`) in the spreadsheets (`ph-social-media-twitter-x` and `ph-social-media-mastodon`) to record the evergreen promotion posts which have already been used.
 
 **Engagement posts:** 
