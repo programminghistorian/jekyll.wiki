@@ -30,7 +30,11 @@
 [Schedule and Circulation](https://github.com/programminghistorian/jekyll/wiki/schedule-and-circulation)
 
 ### Administration and Documentation
-[Meeting Minutes](https://github.com/programminghistorian/jekyll/wiki/meeting-minutes)     
+#### Internal Records 
+[Meeting Minutes](https://github.com/programminghistorian/jekyll/wiki/meeting-minutes)   
+
+#### Resource Indexes
+[Directory of Open Access Journals](https://github.com/programminghistorian/jekyll/wiki/directory-open-access-journals)   
 
 ### Lesson Production and Development   
 [Defining Difficulty](https://github.com/programminghistorian/jekyll/wiki/defining-difficulty)   
