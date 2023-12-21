@@ -1,6 +1,6 @@
 All four _Programming Historian_ journals are indexed by the [Directory of Open Access Journals](https://doaj.org/search/journals?ref=toc&source=%7B%22query%22%3A%7B%22bool%22%3A%7B%22must%22%3A%5B%7B%22terms%22%3A%7B%22bibjson.publisher.name.exact%22%3A%5B%22Editorial%20Board%20of%20the%20Programming%20Historian%22%5D%7D%7D%5D%7D%7D%2C%22track_total_hits%22%3Atrue%7D).
 
-We upload our article metadata manually on a quarterly basis.
+Contributing to the DOAJ makes the content we publish searchable via library catalogues. We upload our article metadata manually twice yearly, in March and September.
 
 ---
 
