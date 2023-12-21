@@ -16,8 +16,8 @@ Contents of this page:
 This MONTH YYYY, I am updating our article listings in the [Directory of Open Access Journals (DOAJ)](https://doaj.org/about/).
 
 - [ ] Programming Historian https://doaj.org/toc/2397-2068
-- [ ]  Programming Historian en Español https://doaj.org/toc/2517-5769
-- [ ]  Programming Historian en Français https://doaj.org/toc/2631-9462
+- [ ] Programming Historian en Español https://doaj.org/toc/2517-5769
+- [ ] Programming Historian en Français https://doaj.org/toc/2631-9462
 - [ ] Programming Historian em português https://doaj.org/toc/2753-9296
 
 The DOAJ provides an index of open access articles. Contributing to it makes the content we publish searchable via library catalogues.
