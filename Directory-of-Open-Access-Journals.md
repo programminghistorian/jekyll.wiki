@@ -1,12 +1,29 @@
 All four _Programming Historian_ journals are indexed by the [Directory of Open Access Journals](https://doaj.org/search/journals?ref=toc&source=%7B%22query%22%3A%7B%22bool%22%3A%7B%22must%22%3A%5B%7B%22terms%22%3A%7B%22bibjson.publisher.name.exact%22%3A%5B%22Editorial%20Board%20of%20the%20Programming%20Historian%22%5D%7D%7D%5D%7D%7D%2C%22track_total_hits%22%3Atrue%7D).
 
-Contributing to the DOAJ makes the content we publish searchable via library catalogues. We upload our article metadata manually quarterly, in March, June, September and December.
+Contributing to the DOAJ makes the content we publish searchable via library catalogues. We upload our article metadata manually and we do this quarterly, in March, June, September and December.
 
 ---
 
 Contents of this page:
+- [Issue template](#issue-template)   
 - [Sample input article metadata](#sample-input-article-metadata)
+
 ---
+
+#### Issue template
+
+```
+This MONTH YYYY, I am updating our article listings in the [Directory of Open Access Journals (DOAJ)](https://doaj.org/about/).
+
+- [ ] Programming Historian https://doaj.org/toc/2397-2068
+- [ ]  Programming Historian en Español https://doaj.org/toc/2517-5769
+- [ ]  Programming Historian en Français https://doaj.org/toc/2631-9462
+- [ ] Programming Historian em português https://doaj.org/toc/2753-9296
+
+The DOAJ provides an index of open access articles. Contributing to it makes the content we publish searchable via library catalogues.
+
+Please note that I aim to update these listings quarterly, in March, June, September and December.
+````
 
 #### Sample input article metadata
 
@@ -27,6 +44,8 @@ https://programminghistorian.org/pt/licoes/git-ferramenta-metodologica-projetos-
 **Name**
 Eric Brasil
 
+[Unfortunately, the DOAJ does not provide fields to name translators, editors or reviewers].
+
 **Affiliation**
 [DOAJ state that they are currently unable to display more than one affiliation per author. But as this is a plain-text field, I think we could use a comma to add both. If this is rejected, I'd suggest adding the first listed affiliation only].
 
@@ -45,7 +64,6 @@ https://orcid.org/0000-0001-5067-8475
 **Year**
 2023
 
-
 **ISSNs**
 **Print**
 [leave blank]
@@ -54,7 +72,6 @@ https://orcid.org/0000-0001-5067-8475
 2753-9296
 
 [all four ISSNs are provided in the notes of our Bitwarden entry]
-
 
 **Journal**
 **Volume**
@@ -82,3 +99,4 @@ If you opt to start adding keywords, use a comma to separate each one.
 
 **Add Article**
 to finish!
+```
