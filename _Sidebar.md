@@ -30,7 +30,11 @@
 - [[Schedule and Circulation]]
 
 ### Administration and Documentation
+#### Internal records 
 - [[Meeting Minutes]]
+
+#### Resource indexes
+- [[Directory of Open Access Journals]]
 
 ### Lesson Production and Development  
 - [[Defining Difficulty]]  
