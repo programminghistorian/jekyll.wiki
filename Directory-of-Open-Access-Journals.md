@@ -33,7 +33,7 @@ Eric Brasil
 Instituto de Humanidades e Letras na Universidade da Integração Internacional da Lusofonia Afro-brasileira (IHLM/UNILAB), Laboratório de Humanidades Digitais da Universidade Federal da Bahia (LABHDUFBA)
 
 **ORCID iD**
-https://orcid.org/0000-0001-5067-847
+https://orcid.org/0000-0001-5067-8475
 
 **ADD MORE AUTHORS**
 [as necessary]
