@@ -34,7 +34,7 @@ Contents of this page:
 - [x] EN OR typesetting + perma.cc + checks [#518](https://github.com/programminghistorian/ph-submissions/issues/518)
 - [x] FR TR typesetting + perma.cc + checks [#584](https://github.com/programminghistorian/ph-submissions/issues/584)
 - [x] EN OR copyedit [#555](https://github.com/programminghistorian/ph-submissions/issues/555)
-- [ ] EN OR typesetting + perma.cc + checks [#555](https://github.com/programminghistorian/ph-submissions/issues/555)
+- [x] EN OR typesetting + perma.cc + checks [#555](https://github.com/programminghistorian/ph-submissions/issues/555)
 
 ##### Lesson Maintenance
 
@@ -44,6 +44,7 @@ Contents of this page:
   - [ ] 2836
   - [ ] 2840
   - [ ] 2868
+  - [ ] 3134
 
 #### Focus area 2: Documentation and record-keeping support
 
@@ -58,6 +59,25 @@ Contents of this page:
 
 - [x] Collaborate with Anisa to devise some more specific [typesetting guidance](https://github.com/programminghistorian/jekyll/wiki/Typesetting) (following our conversations) which we can share with the Managing Editors at their next meeting (**1st December 2023**).
 - [x] Collaborate with Anisa to create a spreadsheet recording the number of 'unique contributors' who have played the role of author, reviewer, editor or translator since the start of the project.
+
+##### Resource indexes
+
+##### Updating DOAJ (quarterly)
+
+- [x] September 2023
+    - (James already did this)
+- [x] December 2023
+- [ ] March 2024
+- [ ] June 2024
+
+##### Updating DARIAH-Campus (EN only)
+
+- [x] Prepare 2022 resources  
+- [ ] Prepare 2023 resources
+
+#### Updating Florilège (FR only) (quarterly)
+
+- [x] Prepare metadata 2019-23 
 
 #### Focus area 3: Communications support
 
@@ -95,11 +115,3 @@ Contents of this page:
 
 - [x] 3rd quarter Aug-Oct [#3006](https://github.com/programminghistorian/jekyll/issues/3006)
 - [ ] 4th quarter Oct-Dec
-
-##### Updating DOAJ (quarterly)
-
-- [x] September 2023
-    - (James already did this)
-- [ ] December 2023
-- [ ] March 2024
-- [ ] June 2024
