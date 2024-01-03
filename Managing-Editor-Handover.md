@@ -123,6 +123,7 @@ French
 * Marie Flesh (2022-Present)
 
 Portuguese
-* Daniel Alves (2021-Present)
+* Daniel Alves (2021-2024)
+* Eric Brasil (2024-Present)
 
 Current Managing Editors' contact information is available on the Project Team pages across [EN](https://programminghistorian.org/en/project-team), [ES](https://programminghistorian.org/es/equipo-de-proyecto), [FR](https://programminghistorian.org/fr/equipe-projet) and [PT](https://programminghistorian.org/pt/equipe).
