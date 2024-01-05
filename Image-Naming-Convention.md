@@ -15,53 +15,53 @@ Image file names will consist of 4 parts:
 - the lesson-file-name (matching the lesson's `slug:` and, when this lesson is a translation, matching the language of the lesson it is translated to)
 - a two-digit suffix number to indicate the sequence (01, 02, 03 ...)
 
-Here's an example for an original Spanish lesson:
+Here's an example for an original English lesson:
 
 ```
-es-or-lesson-file-name-01.png
-es-or-lesson-file-name-02.png
-es-or-lesson-file-name-03.png
-es-or-lesson-file-name-04.png
+en-or-computer-vision-deep-learning-01.png
+en-or-computer-vision-deep-learning-02.png
+en-or-computer-vision-deep-learning-03.png
+en-or-computer-vision-deep-learning-04.png
 ```
 
-And for a Portuguese translation of that lesson which uses all new images:
+And for a French translation of that lesson which uses all new images:
 
 ```
-pt-tr-lesson-file-name-01.png
-pt-tr-lesson-file-name-02.png
-pt-tr-lesson-file-name-03.png
-pt-tr-lesson-file-name-04.png
+fr-tr-vision-par-ordinateur-apprentissage-profond-01.png
+fr-tr-vision-par-ordinateur-apprentissage-profond-02.png
+fr-tr-vision-par-ordinateur-apprentissage-profond-03.png
+fr-tr-vision-par-ordinateur-apprentissage-profond-04.png
 ```
 
-For a Portuguese translation which creates some new images but keeps others as original:
+For a French translation which creates some new images, but keeps others as original:
 
 ```
-es-or-lesson-file-name-01.png
-es-or-lesson-file-name-02.png
-pt-tr-lesson-file-name-02.png
-es-or-lesson-file-name-03.png
-es-or-lesson-file-name-04.png
-pt-tr-lesson-file-name-04.png
-```
-
-If you were the Portuguese Managing Editor preparing to move the files (above) over to Jekyll for publication, you would only need to move those with the `pt-tr` prefix.
-
---
-
-Here's an example of how that file list might look if the lesson is later translated into French. Again, this translation creates some new images but keeps others as they were in the Spanish original:
-
-```
-es-or-lesson-file-name-01.png
-es-or-lesson-file-name-02.png
-pt-tr-lesson-file-name-02.png
-fr-tr-lesson-file-name-02.png
-es-or-lesson-file-name-03.png
-fr-tr-lesson-file-name-03.png
-es-or-lesson-file-name-04.png
-pt-tr-lesson-file-name-04.png
-fr-tr-lesson-file-name-04.png
+en-or-computer-vision-deep-learning-01.png
+en-or-computer-vision-deep-learning-02.png
+fr-tr-vision-par-ordinateur-apprentissage-profond-02.png
+en-or-computer-vision-deep-learning-03.png
+en-or-computer-vision-deep-learning-04.png
+fr-tr-vision-par-ordinateur-apprentissage-profond-04.png
 ```
 
 If you were the French Managing Editor preparing to move the files (above) over to Jekyll for publication, you would only need to move those with the `fr-tr` prefix.
+
+--
+
+Here's an example of how that file list might look if the lesson is later translated into Spanish. Again, this translation creates some new images but keeps others as they were in the English original:
+
+```
+en-or-computer-vision-deep-learning-01.png
+en-or-computer-vision-deep-learning-02.png
+fr-tr-vision-par-ordinateur-apprentissage-profond-02.png
+es-tr-vision-artificial-para-humanidades-02.png
+en-or-computer-vision-deep-learning-03.png
+es-tr-vision-artificial-para-humanidades-03.png
+en-or-computer-vision-deep-learning-04.png
+fr-tr-vision-par-ordinateur-apprentissage-profond-04.png
+es-tr-vision-artificial-para-humanidades-04.png
+```
+
+If you were the Spanish Managing Editor preparing to move the files (above) over to Jekyll for publication, you would only need to move those with the `es-tr` prefix.
 
 --
