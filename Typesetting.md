@@ -13,6 +13,7 @@ Contents of this page:
 - [Round Brackets](#round-brackets)   
 - [Backticks](#backticks)   
 - [Quotation Marks](#quotation-marks)
+- [Non-breaking Spaces](#non-breaking-spaces)
 - [Headings](#headings)
 - [Lists](#lists)
 - [Citations](#Citations)
@@ -42,6 +43,7 @@ Contents of this page:
 | Lesson titles  | Links  | See _Programming Historian_’s excellent article on [Computer Vision for the Humanities](https://programminghistorian.org/en/lessons/computer-vision-deep-learning-pt1)   |
 | Lists | Numbered or bulleted; sentence-capped; no punctuation | See section on [Lists](#Lists) |
 | Menu items  | Bold  | Click **File** > **New Notebook** in the menu  |
+| Punctuation (French) | Non-breaking space | `&nbsp;` before `:`, `;`, `!`, `?` |
 | Quotes  | Double quotation marks (or &laquo;&nbsp;guillemets&nbsp;&raquo; in French) | The program has transcribed "prote Inier" instead of "wrote Izie" // Le programme a écrit &laquo;&nbsp;prote Inier&nbsp;&raquo; au lieu de &laquo;&nbsp;wrote Izie&nbsp;&raquo;.  |
 | [Reserved Words](#Commonly-Used-Reserved-Words)  | Backticks  | `import` these modules at the start of your new notebook   |
 | Speech  | Double quotation marks (or &laquo;&nbsp;guillemets&nbsp;&raquo; in French) | You could ask your corpus the following question: "How do people in nineteenth-century novels use the word _bread_ when they aren't referring to food?"   |
@@ -99,6 +101,11 @@ They are also used to indicate:
 - French &laquo;&nbsp;guillemets&nbsp;&raquo; (chevrons) are used for any and all instances of quotation marks in French. 
 &laquo;&nbsp; and &nbsp;&raquo; can be written using the HTML codes `&laquo;&nbsp;` for a left-pointing guillemet and `&nbsp;&raquo;` for a right-pointing guillemet.
 > Straight double quotation marks interfere with the liquid syntax. Use backslash `\` followed by straight double quotation marks or single quotation marks, if needed in figure captions. Ideally, avoid altogether in the alt-text.
+
+## Non-breaking Spaces
+
+- In French (only), certain punctuation signs need to be preceded by a space. It is important to use a 'non-breaking space' instead of the spacebar. This 'non-breaking space' groups the word and the punctuation sign as one single entity, and prevents them from being separated over a line break. 
+- The non-breaking space is written using the HTML code `&nbsp;` before a colon `:`, semi-colon `;`, exclamation mark `!` and question mark `?`.
 
 ## Headings
 - Largest heading size: `## Header 2`
