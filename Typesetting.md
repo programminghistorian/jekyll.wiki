@@ -32,7 +32,7 @@ Contents of this page:
 | Code (multiline blocks)  | Backticks – three above and three below  | See section on [Backticks](#backticks) for an example    |
 | Coined terms or phrases  | Single quotation marks (or &laquo;&nbsp;guillemets&nbsp;&raquo; in French) |  There is no 'one size fits all' approach   |
 | Column heading  | Bold  | This represents the data in the column **Year**   |
-| Extracted term | Italics |  Most languages are heavily dependent on function words like the, as, of, to, and from   |
+| Extracted term | Italics |  Most languages are heavily dependent on function words like _the_, _as_, _of_, _to_, and _from_   |
 | File extensions  | Backticks  | We will export this file in a `.pdf` format   |
 | File or folder names  | Backticks  | Next, we analyze the `DNP_ancient_authors.csv` dataset   |
 | Functions  | Backticks  | Let us next apply the `PCA()` function   |
