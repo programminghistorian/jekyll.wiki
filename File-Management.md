@@ -81,3 +81,50 @@ As part of our commitment to global accessibility, we keep content on our site '
 Sub-directories should be named to match the lesson-file-name (`slug:`) exactly.
 
 [/assets](https://github.com/programminghistorian/ph-submissions/tree/gh-pages/assets)
+
+**Codebooks**
+
+Codebooks associated with lessons are hosted within our infrastructure so that we can manage them as assets and ensure their sustainability.
+
+To support this, we’ve developed some guidelines for authors who choose to integrate codebooks in their lessons. Our aim is to support maintenance, future translatability, and flexible usability. 
+
+The guidelines are based on a key understanding that we want our readers to be able to make the choice to work in Google Colab, work in their preferred alternative cloud-based development environment, or opt to run the code locally.
+
+**If authors provide codebooks to accompany their lesson, we ask that:**
+- Codebooks consist of the code + line comments only
+- Headings and subheadings mirror those of the lesson to support readers' navigation
+- Codebooks do not extend or replicate commentary from the lesson
+
+**Notes on Codebooks in ph-submissions:**
+- Hosted in our organisational Colab, which is part of our Google Workspace 
+- Uploaded to Colab + linked directly to ph-submissions in Phase 1 Submission (Charlotte and I fully manage this as part of the work we do to process new lesson materials)
+- Located in `/assets/lesson-slug` alongside any other assets (as part of the work that Charlotte and I do to process new lesson materials)
+- Links to the asset within draft lessons will take the form: `https://github.com/programminghistorian/ph-submissions/blob/gh-pages/assets/lesson-slug/lesson-slug.ipynb`
+
+**How to Link a Codebook in Colab to GitHub:**
+
+>- File > Save a Copy in GitHub  
+>- Enter the following into the dialogue box:  
+>  
+>- Repository:  
+>`programminghistorian/ph-submissions`  
+>  
+>- Branch:  
+>`gh-pages`  
+>
+>- File path:  
+>`assets/lesson-slug/lesson-slug.ipynb`   
+>
+>- Commit message:  
+>`Create lesson-slug.ipynb`  
+>
+>- Include a link to Colaboratory:  
+>`[YES]` 
+
+
+**Notes on codebooks in Jekyll:**
+- Uploaded to `/assets/lesson-slug` in a PR that precedes the PR to publish the lesson. This is important, because we want to be able to include a live link to the rendered file in the lesson.
+- Rendered using https://nbviewer.org/ 
+- Links to the asset within published lessons will take the form:`https://nbviewer.org/github/programminghistorian/jekyll/blob/gh-pages/assets/lesson-slug/lesson-slug.ipynb`
+
+--
