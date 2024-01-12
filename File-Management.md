@@ -97,8 +97,8 @@ The guidelines are based on a key understanding that we want our readers to be a
 
 **Notes on Codebooks in ph-submissions:**
 - Hosted in our organisational Colab, which is part of our Google Workspace 
-- Uploaded to Colab + linked directly to ph-submissions in Phase 1 Submission (Charlotte and I fully manage this as part of the work we do to process new lesson materials)
-- Located in `/assets/lesson-slug` alongside any other assets (as part of the work that Charlotte and I do to process new lesson materials)
+- Uploaded to Colab + linked directly to ph-submissions in Phase 1 Submission (The Publishing Assistant and Publishing Manager fully coordinate this as part of the work done to process new lesson materials)
+- Located in `/assets/lesson-slug` alongside any other assets (as part of the work that the Publishing Assistant and Publishing Manager do to process new lesson materials)
 - Links to the asset within draft lessons will take the form: `https://github.com/programminghistorian/ph-submissions/blob/gh-pages/assets/lesson-slug/lesson-slug.ipynb`
 
 **How to Link a Codebook in Colab to GitHub:**
