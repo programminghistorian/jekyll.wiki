@@ -173,7 +173,7 @@ This lesson's sustainability + accessibility checks are now complete.
       Forename Surname é professor assistente no Departamento de Assunto da Universidade da Cidade.
 [REPLACE WITH THREE BACKTICKS ```]
 - .md file: [/en/drafts/translations/lesson-slug.md](https://github.com/programminghistorian/ph-submissions/blob/gh-pages/en/drafts/translations/lesson-slug.md)
-- images: [/images/lesson-slug](https://github.com/programminghistorian/ph-submissions/tree/gh-pages/images/lesson-slug)
+- images: [/images/original-lesson-slug](https://github.com/programminghistorian/ph-submissions/tree/gh-pages/images/original-lesson-slug)
 - assets: [/assets/lesson-slug](https://github.com/programminghistorian/ph-submissions/tree/gh-pages/assets/lesson-slug)
 
 Promotion:
@@ -204,7 +204,7 @@ This lesson's sustainability + accessibility checks are now complete.
       Forename Surname é professor assistente no Departamento de Assunto da Universidade da Cidade.
 [REPLACE WITH THREE BACKTICKS ```]
 - .md file: [/es/borradores/traducciones/lesson-slug.md](https://github.com/programminghistorian/ph-submissions/blob/gh-pages/es/borradores/traducciones/lesson-slug.md)
-- images: [/images/lesson-slug](https://github.com/programminghistorian/ph-submissions/tree/gh-pages/images/lesson-slug)
+- images: [/images/original-lesson-slug](https://github.com/programminghistorian/ph-submissions/tree/gh-pages/images/original-lesson-slug)
 - assets: [/assets/lesson-slug](https://github.com/programminghistorian/ph-submissions/tree/gh-pages/assets/lesson-slug)
 
 Promotion:
@@ -235,7 +235,7 @@ This lesson's sustainability + accessibility checks are now complete.
       Forename Surname é professor assistente no Departamento de Assunto da Universidade da Cidade.
 [REPLACE WITH THREE BACKTICKS ```]
 - .md file: [/fr/en-cours/traductions/lesson-slug.md](https://github.com/programminghistorian/ph-submissions/blob/gh-pages/fr/en-cours/traductions/lesson-slug.md)
-- images: [/images/lesson-slug](https://github.com/programminghistorian/ph-submissions/tree/gh-pages/images/lesson-slug)
+- images: [/images/original-lesson-slug](https://github.com/programminghistorian/ph-submissions/tree/gh-pages/images/original-lesson-slug)
 - assets: [/assets/lesson-slug](https://github.com/programminghistorian/ph-submissions/tree/gh-pages/assets/lesson-slug)
 
 Promotion:
@@ -266,7 +266,7 @@ This lesson's sustainability + accessibility checks are now complete.
       Forename Surname é professor assistente no Departamento de Assunto da Universidade da Cidade.
 [REPLACE WITH THREE BACKTICKS ```]
 - .md file: [/pt/esbocos/traducoes/lesson-slug.md](https://github.com/programminghistorian/ph-submissions/blob/gh-pages/pt/esbocos/traducoes/lesson-slug.md)
-- images: [/images/lesson-slug](https://github.com/programminghistorian/ph-submissions/tree/gh-pages/images/lesson-slug)
+- images: [/images/original-lesson-slug](https://github.com/programminghistorian/ph-submissions/tree/gh-pages/images/original-lesson-slug)
 - assets: [/assets/lesson-slug](https://github.com/programminghistorian/ph-submissions/tree/gh-pages/assets/lesson-slug)
 
 Promotion:
