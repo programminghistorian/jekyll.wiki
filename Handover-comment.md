@@ -175,8 +175,6 @@ This lesson's sustainability + accessibility checks are now complete.
 - .md file: [/en/drafts/translations/lesson-slug.md](https://github.com/programminghistorian/ph-submissions/blob/gh-pages/en/drafts/translations/lesson-slug.md)
 - images: [/images/lesson-slug](https://github.com/programminghistorian/ph-submissions/tree/gh-pages/images/lesson-slug)
 - assets: [/assets/lesson-slug](https://github.com/programminghistorian/ph-submissions/tree/gh-pages/assets/lesson-slug)
-- original avatar: [/gallery/originals](https://github.com/programminghistorian/ph-submissions/blob/gh-pages/gallery/originals/lesson-slug-original.png)
-- gallery avatar: [/gallery](https://github.com/programminghistorian/ph-submissions/blob/gh-pages/gallery/lesson-slug.png)
 
 Promotion:
 - [ ] Template announcement posts
@@ -208,8 +206,6 @@ This lesson's sustainability + accessibility checks are now complete.
 - .md file: [/es/borradores/traducciones/lesson-slug.md](https://github.com/programminghistorian/ph-submissions/blob/gh-pages/es/borradores/traducciones/lesson-slug.md)
 - images: [/images/lesson-slug](https://github.com/programminghistorian/ph-submissions/tree/gh-pages/images/lesson-slug)
 - assets: [/assets/lesson-slug](https://github.com/programminghistorian/ph-submissions/tree/gh-pages/assets/lesson-slug)
-- original avatar: [/gallery/originals](https://github.com/programminghistorian/ph-submissions/blob/gh-pages/gallery/originals/lesson-slug-original.png)
-- gallery avatar: [/gallery](https://github.com/programminghistorian/ph-submissions/blob/gh-pages/gallery/lesson-slug.png)
 
 Promotion:
 - [ ] Template announcement posts
@@ -241,8 +237,6 @@ This lesson's sustainability + accessibility checks are now complete.
 - .md file: [/fr/en-cours/traductions/lesson-slug.md](https://github.com/programminghistorian/ph-submissions/blob/gh-pages/fr/en-cours/traductions/lesson-slug.md)
 - images: [/images/lesson-slug](https://github.com/programminghistorian/ph-submissions/tree/gh-pages/images/lesson-slug)
 - assets: [/assets/lesson-slug](https://github.com/programminghistorian/ph-submissions/tree/gh-pages/assets/lesson-slug)
-- original avatar: [/gallery/originals](https://github.com/programminghistorian/ph-submissions/blob/gh-pages/gallery/originals/lesson-slug-original.png)
-- gallery avatar: [/gallery](https://github.com/programminghistorian/ph-submissions/blob/gh-pages/gallery/lesson-slug.png)
 
 Promotion:
 - [ ] Template announcement posts
@@ -274,8 +268,6 @@ This lesson's sustainability + accessibility checks are now complete.
 - .md file: [/pt/esbocos/traducoes/lesson-slug.md](https://github.com/programminghistorian/ph-submissions/blob/gh-pages/pt/esbocos/traducoes/lesson-slug.md)
 - images: [/images/lesson-slug](https://github.com/programminghistorian/ph-submissions/tree/gh-pages/images/lesson-slug)
 - assets: [/assets/lesson-slug](https://github.com/programminghistorian/ph-submissions/tree/gh-pages/assets/lesson-slug)
-- original avatar: [/gallery/originals](https://github.com/programminghistorian/ph-submissions/blob/gh-pages/gallery/originals/lesson-slug-original.png)
-- gallery avatar: [/gallery](https://github.com/programminghistorian/ph-submissions/blob/gh-pages/gallery/lesson-slug.png)
 
 Promotion:
 - [ ] Template announcement posts
