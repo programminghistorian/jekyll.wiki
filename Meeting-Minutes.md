@@ -217,6 +217,12 @@ See also : [Issue XXXX](https://github.com/programminghistorian/jekyll/issues/XX
 -
 -
 
+**11. Actions to take forward**
+> -
+> -
+> -
+> -
+
 Next Meeting: **YYYY-MM-DD**
 
 --  
@@ -387,6 +393,12 @@ Minutes of last meeting : [YYYY-MM-DD_ManagingEditorsMeeting.md](https://github.
 -
 -
 
+**Actions to take forward**
+> -
+> -
+> -
+> -
+
 Next Meeting: **YYYY-MM-DD**
 
 --  
@@ -442,6 +454,12 @@ Minutes of last meeting : [YYYY-MM-DD_ProjectTeamMeeting.md](https://github.com/
 -
 -
 -
+
+**Actions to take forward**
+> -
+> -
+> -
+> -
 
 Next Meeting: **YYYY-MM-DD**
 
