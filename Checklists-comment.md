@@ -33,6 +33,7 @@ Publisher's sustainability + accessibility actions:
 - [ ] Check/adjust image filenames
 - [ ] Receipt of author(s) copyright agreement
 - [ ] Request doi
+- [ ] Add all contributor names to our list of Unique Contributors
 
 Authorial / editorial input to YAML:
 - [ ] Define `difficulty:`, based on [the criteria set out here](https://github.com/programminghistorian/jekyll/wiki/defining-difficulty)
