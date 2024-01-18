@@ -132,6 +132,7 @@ Publisher's sustainability + accessibility actions:
 - [ ] Check/adjust image filenames
 - [ ] Receipt of translator's copyright agreement
 - [ ] Request doi
+- [ ] Add all contributor names to our list of Unique Contributors
 
 Editorial input to YAML:
 - [ ] Translation of `avatar_alt:`
