@@ -44,7 +44,7 @@ This lesson's sustainability + accessibility checks are now complete.
 
 Promotion:
 - [ ] Template announcement posts
-- [ ] Prepare x2 posts for future promotion via our social media channels
+- [ ] Prepare evergreen posts – @ManagingEditor, could you please provide x2 posts for future promotion via our social media channels? You can add these directly to the `ph-evergreens-twitter-x` spreadsheet that has been shared with you, or email them to me at publishing.assistant[@]programminghistorian.org.
 ```
 
 ```
@@ -77,7 +77,7 @@ This lesson's sustainability + accessibility checks are now complete.
 
 Promotion:
 - [ ] Template announcement posts
-- [ ] Prepare x2 posts for future promotion via our social media channels
+- [ ] Prepare evergreen posts – @ManagingEditor, could you please provide x2 posts for future promotion via our social media channels? You can add these directly to the `ph-evergreens-twitter-x` spreadsheet that has been shared with you, or email them to me at publishing.assistant[@]programminghistorian.org.
 ```
 
 ```
@@ -110,7 +110,7 @@ This lesson's sustainability + accessibility checks are now complete.
 
 Promotion:
 - [ ] Template announcement posts
-- [ ] Prepare x2 posts for future promotion via our social media channels
+- [ ] Prepare evergreen posts – @ManagingEditor, could you please provide x2 posts for future promotion via our social media channels? You can add these directly to the `ph-evergreens-twitter-x` spreadsheet that has been shared with you, or email them to me at publishing.assistant[@]programminghistorian.org.
 ```
 
 ```
@@ -143,7 +143,7 @@ This lesson's sustainability + accessibility checks are now complete.
 
 Promotion:
 - [ ] Template announcement posts
-- [ ] Prepare x2 posts for future promotion via our social media channels
+- [ ] Prepare evergreen posts – @ManagingEditor, could you please provide x2 posts for future promotion via our social media channels? You can add these directly to the `ph-evergreens-twitter-x` spreadsheet that has been shared with you, or email them to me at publishing.assistant[@]programminghistorian.org.
 ```
 
 #### Translated lesson  
@@ -178,7 +178,7 @@ This lesson's sustainability + accessibility checks are now complete.
 
 Promotion:
 - [ ] Template announcement posts
-- [ ] Prepare x2 posts for future promotion via our social media channels
+- [ ] Prepare evergreen posts – @ManagingEditor, could you please provide x2 posts for future promotion via our social media channels? You can add these directly to the `ph-evergreens-twitter-x` spreadsheet that has been shared with you, or email them to me at publishing.assistant[@]programminghistorian.org.
 ```
 
 ```
@@ -209,7 +209,7 @@ This lesson's sustainability + accessibility checks are now complete.
 
 Promotion:
 - [ ] Template announcement posts
-- [ ] Prepare x2 posts for future promotion via our social media channels
+- [ ] Prepare evergreen posts – @ManagingEditor, could you please provide x2 posts for future promotion via our social media channels? You can add these directly to the `ph-evergreens-twitter-x` spreadsheet that has been shared with you, or email them to me at publishing.assistant[@]programminghistorian.org.
 ```
 
 ```
@@ -240,7 +240,7 @@ This lesson's sustainability + accessibility checks are now complete.
 
 Promotion:
 - [ ] Template announcement posts
-- [ ] Prepare x2 posts for future promotion via our social media channels
+- [ ] Prepare evergreen posts – @ManagingEditor, could you please provide x2 posts for future promotion via our social media channels? You can add these directly to the `ph-evergreens-twitter-x` spreadsheet that has been shared with you, or email them to me at publishing.assistant[@]programminghistorian.org.
 ```
 
 ```
@@ -271,5 +271,5 @@ This lesson's sustainability + accessibility checks are now complete.
 
 Promotion:
 - [ ] Template announcement posts
-- [ ] Prepare x2 posts for future promotion via our social media channels
+- [ ] Prepare evergreen posts – @ManagingEditor, could you please provide x2 posts for future promotion via our social media channels? You can add these directly to the `ph-evergreens-twitter-x` spreadsheet that has been shared with you, or email them to me at publishing.assistant[@]programminghistorian.org.
 ```
