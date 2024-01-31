@@ -102,8 +102,7 @@ Files to prepare for transfer to Jekyll:
 
 Promotion:
 - [ ] Prepare announcement post (using template)
-- [ ] Prepare x2 posts for future promotion via our social media channels
-
+- [ ] Prepare evergreen posts – @ManagingEditor, could you please provide x2 posts for future promotion via our social media channels? You can add these directly to the `ph-evergreens-twitter-x` spreadsheet that has been shared with you, or email them to me at publishing.assistant[@]programminghistorian.org.
 ```
 
 
@@ -167,5 +166,5 @@ Files to be transferred to Jekyll:
 
 Promotion:
 - [ ] Prepare announcement post (using template)
-- [ ] Prepare x2 posts for future promotion via our social media channels
+- [ ] Prepare evergreen posts – @ManagingEditor, could you please provide x2 posts for future promotion via our social media channels? You can add these directly to the `ph-evergreens-twitter-x` spreadsheet that has been shared with you, reply in a comment below, or email them to me at publishing.assistant[@]programminghistorian.org.
 ```
