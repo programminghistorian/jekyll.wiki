@@ -29,6 +29,9 @@
 [Markdown Template](https://github.com/programminghistorian/jekyll/wiki/markdown-template)   
 [Schedule and Circulation](https://github.com/programminghistorian/jekyll/wiki/schedule-and-circulation)
 
+#### Events
+[Placeholder message](https://github.com/programminghistorian/jekyll/wiki/placeholder-message)
+
 ### Administration and Documentation
 #### Internal Records 
 [Meeting Minutes](https://github.com/programminghistorian/jekyll/wiki/meeting-minutes)   
