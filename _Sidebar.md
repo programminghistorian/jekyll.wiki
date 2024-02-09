@@ -29,6 +29,9 @@
 - [[Markdown Template]]
 - [[Schedule and Circulation]]
 
+#### Events
+- [[Placeholder Message]]
+
 ### Administration and Documentation
 #### Internal records 
 - [[Meeting Minutes]]
