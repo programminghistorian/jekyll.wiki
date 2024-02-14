@@ -17,7 +17,7 @@ Contents of this page:
 - [Headings](#headings)
 - [Lists](#lists)
 - [Citations](#Citations)
-- [Perma.cc](#Perma.cc)
+- [Perma Links](#Perma-Links)
 - [Commonly Used Reserved Words](#commonly-used-reserved-words)
 
 ---
@@ -152,7 +152,7 @@ Barnier, Julien, Kent Russell, Mike Bostock, Susie Lu, Speros Kokenes, Evan Wang
 - **PH lesson in a citation (not in-text):**    
 Jonathan Reades and Jennie Williams, "Clustering and Visualising Documents using Word Embeddings," _Programming Historian_ 12 (2023), https://doi.org/10.46430/phen0111.
 
-## Perma.cc
+## Perma Links
 
 All our links must be archived through [Perma.cc](https://perma.cc/), EXCEPT for the following:
 - DOIs
