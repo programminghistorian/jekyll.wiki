@@ -13,3 +13,5 @@
 - Return to the lesson `.md` file
 - Carefully substitute each original link with its corresponding archival link
 - Post a comment in the Issue if you have identified any problem links. We can collaborate with the author + editor to find alternatives or agree to remove any broken links. If new links are selected, repeat the steps above.
+
+For details about which links to archive using this method, see the [Perma Links](https://github.com/programminghistorian/jekyll/wiki/Typesetting#Perma-Links) section of the [Typesetting](https://github.com/programminghistorian/jekyll/wiki/Typesetting) Wiki page.
