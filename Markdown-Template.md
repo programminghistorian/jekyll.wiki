@@ -38,7 +38,7 @@ AUTHOR NAME, traduzido por TRANSLATOR NAME
 [Lesson Title](DOI)
 - Short description   
 
-## Research and Outreach
+## Research Highlights
 
 **Citation**
 - Short description
