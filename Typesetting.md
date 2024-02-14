@@ -155,11 +155,10 @@ Jonathan Reades and Jennie Williams, "Clustering and Visualising Documents using
 ## Perma Links
 
 All the links used in a lesson must be archived through [Perma.cc](https://perma.cc/), EXCEPT for the following:
-- DOIs
 - Links to lessons or pages from _Programming Historian_'s website. Instead, we format these into 'relative links' by removing `https://programminghistorian.org/` from the URL
-- Links that ask the reader to perform an action, such as downloading, installing, etc.
-- Dynamic content including videos or interactive diagrams/maps
-- Links that are already archived, for example through the [Wayback Machine](https://archive.org/web/)
+- Links that ask the reader to perform a direct action in the lesson, such as downloading, installing, etc.
+- Links to dynamic content including videos, interactive diagrams/maps or social media
+- Links that are already permanent, including DOIs and webpages archived by the [Wayback Machine](https://archive.org/web/) or other services.
 
 For more details about how to create Perma Links, see the [Archival Hyperlinks](https://github.com/programminghistorian/jekyll/wiki/Archival-Hyperlinks) page of this Wiki.
 
