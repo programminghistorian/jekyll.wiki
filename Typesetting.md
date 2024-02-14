@@ -161,6 +161,8 @@ All the links used in a lesson must be archived through [Perma.cc](https://perma
 - Dynamic content including videos or interactive diagrams/maps
 - Links that are already archived, for example through the [Wayback Machine](https://archive.org/web/)
 
+For more details about how to create Perma Links, see the [Archival Hyperlinks](https://github.com/programminghistorian/jekyll/wiki/Archival-Hyperlinks) page of this Wiki.
+
 ## Commonly Used Reserved Words
 A list of reserved words in common programming languages include:
 
