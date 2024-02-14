@@ -154,7 +154,7 @@ Jonathan Reades and Jennie Williams, "Clustering and Visualising Documents using
 
 ## Perma Links
 
-All our links must be archived through [Perma.cc](https://perma.cc/), EXCEPT for the following:
+All the links used in a lesson must be archived through [Perma.cc](https://perma.cc/), EXCEPT for the following:
 - DOIs
 - Links to lessons or pages from _Programming Historian_'s website. Instead, we format these into 'relative links' by removing `https://programminghistorian.org/` from the URL
 - Links that ask the reader to perform an action, such as downloading, installing, etc.
