@@ -17,7 +17,7 @@ Contents of this page:
 - [Headings](#headings)
 - [Lists](#lists)
 - [Citations](#Citations)
-- [Perma.cc](#Perma-cc)
+- [Perma.cc](#Perma.cc)
 - [Commonly Used Reserved Words](#commonly-used-reserved-words)
 
 ---
