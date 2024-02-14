@@ -17,6 +17,7 @@ Contents of this page:
 - [Headings](#headings)
 - [Lists](#lists)
 - [Citations](#Citations)
+- [Perma.cc](#Perma-cc)
 - [Commonly Used Reserved Words](#commonly-used-reserved-words)
 
 ---
@@ -150,6 +151,15 @@ Barnier, Julien, Kent Russell, Mike Bostock, Susie Lu, Speros Kokenes, Evan Wang
 
 - **PH lesson in a citation (not in-text):**    
 Jonathan Reades and Jennie Williams, "Clustering and Visualising Documents using Word Embeddings," _Programming Historian_ 12 (2023), https://doi.org/10.46430/phen0111.
+
+## Perma.cc
+
+All our links must be archived through [Perma.cc](https://perma.cc/), EXCEPT for the following:
+- DOIs
+- Links to lessons or pages from _Programming Historian_'s website. Instead, we format these into 'relative links' by removing `https://programminghistorian.org/` from the URL
+- Links that ask the reader to perform an action, such as downloading, installing, etc.
+- Dynamic content including videos or interactive diagrams/maps
+- Links that are already archived, for example through the [Wayback Machine](https://archive.org/web/)
 
 ## Commonly Used Reserved Words
 A list of reserved words in common programming languages include:
