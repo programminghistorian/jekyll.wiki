@@ -66,9 +66,8 @@ Institutional Partnerships enable us to keep developing our model of sustainable
 [If any upcoming events, workshops or interesting lessons]
 
 ------    
-Follow our social media to stay updated on our upcoming publications and events! 
-
+Next issue: Month YYYY. In the meantime, keep in touch with us on social media to stay updated on our new publications, research and events!
 [Twitter](https://twitter.com/ProgHist) - [Mastodon](https://hcommons.social/@proghist) - [LinkedIn](https://www.linkedin.com/company/prog-hist/)- [Patreon](https://www.patreon.com/theprogramminghistorian)
 
-You can also [download](https://github.com/programminghistorian/jekyll/blob/gh-pages/assets/bulletin/2023-12-13-bulletin-issue-01) this Bulletin as a PDF.
+You can also [download](https://github.com/programminghistorian/jekyll/blob/gh-pages/assets/bulletin/FILENAME.MD) this Bulletin as a PDF.
 ```
