@@ -86,7 +86,7 @@ This comment can be use as a template to post in the **Pull Request** comment th
 ```
 Hello @author and @editor. I've now prepared the copyedits for this lesson. I'd be grateful if you could review the adjustments and confirm that you are happy for me to merge these. You can see the details of my edits under the [files changed](https://github.com/programminghistorian/ph-submissions/pull/XXX/files) tab!
 
-You can respond to any of my suggestions via the comments if there are any, or click to _Resolve conversation_ if you're happy with them like this:
+I'd like to bring your attention to the comments I have attached to specific lines. You can respond to any of my suggestions via the comments below, or click _Resolve conversation_ if you're happy with them like this:
 
 ![image](https://github.com/programminghistorian/jekyll/assets/143802849/6a73acb9-215d-4fe1-8ab7-247921a3e6a4)
 
