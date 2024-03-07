@@ -45,7 +45,7 @@ Contents of this page:
 | Lists | Numbered or bulleted; sentence-capped; no punctuation | See section on [Lists](#Lists) |
 | Menu items  | Bold  | Click **File** > **New Notebook** in the menu  |
 | Punctuation (French) | Non-breaking space | `&nbsp;` before `:`, `;`, `!`, `?` |
-| Quotes  | Double quotation marks (or &laquo;&nbsp;guillemets&nbsp;&raquo; in French) | The program has transcribed "prote Inier" instead of "wrote Izie" // Le programme a écrit &laquo;&nbsp;prote Inier&nbsp;&raquo; au lieu de &laquo;&nbsp;wrote Izie&nbsp;&raquo;.  |
+| Quotes  | Single quotation marks (or &laquo;&nbsp;guillemets&nbsp;&raquo; in French) | The program has transcribed 'prote Inier' instead of 'wrote Izie' // Le programme a écrit &laquo;&nbsp;prote Inier&nbsp;&raquo; au lieu de &laquo;&nbsp;wrote Izie&nbsp;&raquo;.  |
 | [Reserved Words](#Commonly-Used-Reserved-Words)  | Backticks  | `import` these modules at the start of your new notebook   |
 | Speech  | Double quotation marks (or &laquo;&nbsp;guillemets&nbsp;&raquo; in French) | You could ask your corpus the following question: "How do people in nineteenth-century novels use the word _bread_ when they aren't referring to food?"   |
 | Tab name  | Bold  | Go to the **Basics** tab   |
@@ -97,8 +97,8 @@ They are also used to indicate:
 
 ## Quotation marks
 
-- "Double quotation marks" are used for speech or quotes, but also for titles of academic articles in a citation.
-- 'Single quotation marks' are used to highlight coined terms or technical words, ideally followed by an explanation. 
+- We always use 'single quotation marks', for quotes but also to highlight coined terms or technical words (ideally followed by an explanation). They are also used to delineate words, phrases or values that are to be typed.
+- "Double quotation marks" are simply used for instances of quotes within quotes.
 - French &laquo;&nbsp;guillemets&nbsp;&raquo; (chevrons) are used for any and all instances of quotation marks in French. 
 &laquo;&nbsp; and &nbsp;&raquo; can be written using the HTML codes `&laquo;&nbsp;` for a left-pointing guillemet and `&nbsp;&raquo;` for a right-pointing guillemet.
 > Straight double quotation marks interfere with the liquid syntax. Use backslash `\` followed by straight double quotation marks or single quotation marks, if needed in figure captions. Ideally, avoid altogether in the alt-text.
