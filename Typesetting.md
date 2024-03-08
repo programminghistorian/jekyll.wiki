@@ -155,7 +155,7 @@ Jonathan Reades and Jennie Williams, "Clustering and Visualising Documents using
 ## Perma Links
 
 All the links used in a lesson must be archived through [Perma.cc](https://perma.cc/), EXCEPT for the following:
-- Links to lessons or pages from _Programming Historian_'s website, and to directories or files in Jekyll. Instead, we format these into 'relative links' which start with '/' usually followed by a language code (`en`, `es`, `fr`, `pt`) or `assets`.
+- Links to lessons or pages from _Programming Historian_'s website, and to directories or files in Jekyll. Instead, we format these into 'relative links' which start with `/` usually followed by a language code (`en`, `es`, `fr`, `pt`) or `assets`.
 - Links that ask the reader to perform a direct action in the lesson, such as downloading, installing, etc.
 - Links to dynamic content including videos, interactive diagrams/maps or social media
 - Links that are already permanent, including DOIs and webpages archived by the [Wayback Machine](https://archive.org/web/) or other services.
