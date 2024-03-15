@@ -52,13 +52,13 @@ layout: lesson
 collection: lessons
 date: YYYY-MM-DD
 translation_date: YYYY-MM-DD
-author:
+authors:
 - Forename Surname
 - Forename Surname
-reviewer:
+reviewers:
 - Forename Surname
 - Forename Surname
-editor:
+editors:
 - Forename Surname
 translator:
 - Forename Surname
