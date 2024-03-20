@@ -84,7 +84,7 @@ doi: XX.XXXXX/phen0000
 #### Lesson body template
 
 ```
-# Section Title: Use Header One
+## Section Title: Use Header Two
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.[^1] Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
 
@@ -96,7 +96,7 @@ Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu 
 
 {% include figure.html filename="file-name-1.png" alt="Visual description of figure image" caption="Caption text to display" %}
 
-## Subsection Title: Use Header Two
+### Subsection Title: Use Header Three
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.[^2] Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.[^3]
 
@@ -118,7 +118,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor i
 
 Code blocks are created with three backticks above ```, and three backticks below ```.
 
-# Endnotes
+## Endnotes
 
 [^1]: Note1 Use [Chicago Manual of Style](https://www.chicagomanualofstyle.org/tools_citationguide/citation-guide-1.html) to format endnotes.    
 [^2]: Note2 This [practical guide from the University of York](https://subjectguides.york.ac.uk/referencing-style-guides/chicago) is useful.  
