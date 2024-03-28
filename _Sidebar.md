@@ -53,6 +53,14 @@
 ### Active Task Logs
 - [[Charlotte]]
 
+### Governance
+#### ProgHist Ltd
+- [[Organisational Structure
+- [[Trustee Responsibilities]]
+- [[Trustee and Staff Roles]]
+- [[Services to Publications]]
+- [[Funding]]
+
 ----
 
 ## Old Wiki
