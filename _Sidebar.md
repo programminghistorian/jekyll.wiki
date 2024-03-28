@@ -34,8 +34,8 @@
 
 ### Administration and Documentation
 #### Members 
-- [[Member orientation checklist]]
-- [[Member closing checklist]]
+- [[Member Admin]]
+
 #### Internal records 
 - [[Meeting Minutes]]
 
