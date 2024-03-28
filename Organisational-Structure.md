@@ -1,3 +1,15 @@
+## Governance  
+### Organisational Structure
+
+---
+
+Contents of this page:
+- [Organisational Structure Diagram](#organisational-structure-diagram)
+- [Organisational Structure List](#organisational-structure-list)
+
+---
+
+
 ![Screenshot 2024-03-28 at 00 37 19](https://github.com/programminghistorian/jekyll/assets/87070441/ab601185-664a-483f-b90e-950845623b7f)
 
 
@@ -5,7 +17,7 @@
 
 ---
 
-**Chair of Trustees** 
+**Chair of Trustees**  
 Sofia Papastamkou
 
 **Deputy Chair of Trustees**  
