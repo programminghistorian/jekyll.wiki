@@ -53,6 +53,15 @@
 ### Active Task Logs
 [Charlotte](https://github.com/programminghistorian/jekyll/wiki/Charlotte)
 
+### Governance
+#### ProgHist Ltd
+- [[Organisational Structure]]
+- [[Trustee Responsibilities]]
+- [[Trustee and Staff Roles]]
+- [[Services to Publications]]
+- [[Funding]]
+
+--
 
 # Welcome to the Programming Historian wiki
 
