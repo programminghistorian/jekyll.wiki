@@ -34,7 +34,7 @@
 
 ### Administration and Documentation
 #### Members 
-- [[Member Admin]]
+- [[Members Admin]]
 
 #### Internal records 
 - [[Meeting Minutes]]
