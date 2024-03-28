@@ -55,7 +55,7 @@
 
 ### Governance
 #### ProgHist Ltd
-- [[Organisational Structure
+- [[Organisational Structure]]
 - [[Trustee Responsibilities]]
 - [[Trustee and Staff Roles]]
 - [[Services to Publications]]
