@@ -33,6 +33,8 @@
 - [[Placeholder Message]]
 
 ### Administration and Documentation
+#### Member orientation checklist
+#### Member closing comment
 #### Internal records 
 - [[Meeting Minutes]]
 
