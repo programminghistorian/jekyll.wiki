@@ -33,7 +33,7 @@
 - [[Placeholder Message]]
 
 #### Call for Proposals
-- [[Call for Proposals]]
+- [[Call for Proposals Package]]
 
 ### Administration and Documentation
 #### Members 
