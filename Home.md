@@ -32,6 +32,9 @@
 #### Events
 [Placeholder message](https://github.com/programminghistorian/jekyll/wiki/placeholder-message)
 
+#### Call for Proposals
+[Call for Proposals Package](https://github.com/programminghistorian/jekyll/wiki/call-for-proposals-package)
+
 ### Administration and Documentation
 #### Internal Records 
 [Meeting Minutes](https://github.com/programminghistorian/jekyll/wiki/meeting-minutes)   
