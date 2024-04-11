@@ -209,7 +209,7 @@ N'oubliez pas que vous pouvez&nbsp;:
 
 **Si vous avez une idée, veuillez nous envoyer une proposition avant le JJ MOIS AAAA.**
 
-Nous avons mis en place un [formulaire Google](LIEN) que vous pouvez soumettre directement en ligne. Il existe également une [version texte](LIEN) que vous pouvez nous [envoyer par courrier électronique](mailto:français@programminghistorian.org), si vous préférez. Le formulaire comporte douze questions. Veuillez répondre à toutes celles qui s'appliquent à vous.
+Nous avons mis en place un [formulaire Google](LIEN) que vous pouvez soumettre directement en ligne. Il existe également une [version texte](LIEN) que vous pouvez nous [envoyer par courrier électronique](mailto:francais@programminghistorian.org), si vous préférez. Le formulaire comporte douze questions. Veuillez répondre à toutes celles qui s'appliquent à vous.
 
 Vous aurez un champ pour nous parler de l'étude de cas que vous voulez présenter dans votre leçon, et pour expliquer comment vous en êtes venu à utiliser cette méthode ou cet outil dans le cadre de votre travail dans le domaine des sciences humaines.
 
@@ -225,7 +225,7 @@ Il nous est important que nos leçons puissent être traduites et utilisées dan
 
 ## Questions
 
-Si vous souhaitez nous poser des questions, veuillez écrire à la rédactrice en chef de _Programming Historian en français_, [Marie Flesch](mailto:français@programminghistorian.org), ou à notre responsable de publication, [Anisa Hawes](mailto:admin@programminghistorian.org).
+Si vous souhaitez nous poser des questions, veuillez écrire à la rédactrice en chef de _Programming Historian en français_, [Marie Flesch](mailto:francais@programminghistorian.org), ou à notre responsable de publication, [Anisa Hawes](mailto:admin@programminghistorian.org).
 
 ## Quelques informations à propos de _Programming Historian_
 
@@ -304,7 +304,7 @@ Nous recommandons vivement aux auteurs d'opter pour des alternatives open source
 
 ----
 
-Veuillez envoyer ce formulaire à la rédactrice en chef de _Programming Historian en français_, [Marie Flesch](mailto:français@programminghistorian.org).
+Veuillez envoyer ce formulaire à la rédactrice en chef de _Programming Historian en français_, [Marie Flesch](mailto:francais@programminghistorian.org).
 ```
 
 #### Português
