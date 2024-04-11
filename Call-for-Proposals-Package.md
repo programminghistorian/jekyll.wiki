@@ -151,3 +151,46 @@ Our readers work with different operating systems and have varying computational
 
 Please send this form to the Managing Editor of _Programming Historian_ in English, [Alex Wermer-Colan](mailto:english@programminghistorian.org).
 ```
+
+#### Español
+
+Call for Proposals text:
+
+```
+TO BE TRANSLATED
+```
+
+Plain text proposal form:
+
+```
+TO BE TRANSLATED
+```
+
+
+#### Français
+
+Call for Proposals text:
+
+```
+TO BE TRANSLATED
+```
+
+Plain text proposal form:
+
+```
+TO BE TRANSLATED
+```
+
+#### Português
+
+Call for Proposals text:
+
+```
+TO BE TRANSLATED
+```
+
+Plain text proposal form:
+
+```
+TO BE TRANSLATED
+```
