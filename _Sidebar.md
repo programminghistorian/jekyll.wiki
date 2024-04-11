@@ -32,6 +32,9 @@
 #### Events
 - [[Placeholder Message]]
 
+#### Call for Proposals
+- [[Call for Proposals]]
+
 ### Administration and Documentation
 #### Members 
 - [[Members Admin]]
