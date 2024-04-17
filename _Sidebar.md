@@ -19,6 +19,10 @@
 - [[Handover comment]]     
 - [[Closing comment]]
 
+#### Mermaid diagram templates
+- [[Phase change comment 1-2]]
+- [[Phase change comment 2-3]]
+
 ### Communications   
 #### Social Media   
 - [[Lesson announcements]]    
