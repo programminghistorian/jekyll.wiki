@@ -20,8 +20,8 @@
 - [[Closing comment]]
 
 #### Mermaid diagram templates
-- [[Phase change comment 1-2]]
-- [[Phase change comment 2-3]]
+- [[Phase change comment 1 to 2]]
+- [[Phase change comment 2 to 3]]
 
 ### Communications   
 #### Social Media   
