@@ -20,8 +20,8 @@
 [Closing comment](https://github.com/programminghistorian/jekyll/wiki/Closing-comment)  
 
 #### Mermaid diagram templates
-[Phase change comment 1-2](https://github.com/programminghistorian/jekyll/wiki/phase-change-comment-1-2)  
-[Phase change comment 2-3](https://github.com/programminghistorian/jekyll/wiki/phase-change-comment-2-3)
+[Phase change comment 1 to 2](https://github.com/programminghistorian/jekyll/wiki/phase-change-comment-1-to-2)  
+[Phase change comment 2 to 3](https://github.com/programminghistorian/jekyll/wiki/phase-change-comment-2-to-3)
 
 ### Communications    
 #### Social Media Documentation    
