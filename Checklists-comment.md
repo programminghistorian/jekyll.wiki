@@ -34,6 +34,7 @@ Publisher's sustainability + accessibility actions:
 - [ ] Receipt of author(s) copyright agreement ([EN declaration form](https://programminghistorian.org/assets/forms/Authorial-copyright-and-publishing-rights.pdf) / [ES formulario de declaración](https://programminghistorian.org/assets/forms/Derechos-de-autor-y-de-publicacion.pdf) / [FR formulaire de déclaration](https://programminghistorian.org/assets/forms/Droit-d-auteur-et-authorisation-de-publication.pdf) / [PT formulário de declaração](https://programminghistorian.org/assets/forms/Direitos-autorais-e-permissao-para-publicar.pdf)).
 - [ ] Request doi
 - [ ] Add all contributor names to our list of Unique Contributors
+- [ ] Add lesson slug to our Annual Count of Published Lessons   
 
 Authorial / editorial input to YAML:
 - [ ] Define `difficulty:`, based on [the criteria set out here](https://github.com/programminghistorian/jekyll/wiki/defining-difficulty)
@@ -132,6 +133,7 @@ Publisher's sustainability + accessibility actions:
 - [ ] Receipt of translator's copyright agreement ([EN declaration form](https://programminghistorian.org/assets/forms/Authorial-copyright-and-publishing-rights.pdf) / [ES formulario de declaración](https://programminghistorian.org/assets/forms/Derechos-de-autor-y-de-publicacion.pdf) / [FR formulaire de déclaration](https://programminghistorian.org/assets/forms/Droit-d-auteur-et-authorisation-de-publication.pdf) / [PT formulário de declaração](https://programminghistorian.org/assets/forms/Direitos-autorais-e-permissao-para-publicar.pdf)).
 - [ ] Request doi
 - [ ] Add all contributor names to our list of Unique Contributors
+- [ ] Add lesson slug to our Annual Count of Published Lessons   
 
 Editorial input to YAML:
 - [ ] Translation of `avatar_alt:`
