@@ -53,9 +53,6 @@
 ### Accessibility
 [Descriptive Alt-text](https://github.com/programminghistorian/jekyll/wiki/Descriptive-Alt-text)
 
-### Active Task Logs
-[Charlotte](https://github.com/programminghistorian/jekyll/wiki/Charlotte)
-
 ### Governance
 #### ProgHist Ltd
 - [[Organisational Structure]]
