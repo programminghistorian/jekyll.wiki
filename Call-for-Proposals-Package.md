@@ -169,7 +169,7 @@ TO BE TRANSLATED
 
 #### Français
 
-Voici le texte de référence pour les appels à propositions de l'édition française. Il est publié sur notre blog et partagé sur nos réseaux sociaux à travers le lien tinyurl.
+Voici le texte de référence pour les appels à contributions de l'édition française. Il est publié sur notre blog et partagé sur nos réseaux sociaux à travers le lien tinyurl.
 
 ```
 _Programming Historian en français_ recherche des propositions de nouvelles leçons originales ou de traductions, pour une publication en AAAA.
@@ -181,7 +181,7 @@ _Programming Historian en français_ recherche des propositions de nouvelles le�
 
 Une leçon de _Programming Historian_ est une ressource d'apprentissage par la pratique, qui permet aux lecteurs de développer de nouvelles connaissances d'une méthode informatique ou d'un outil numérique. Notre objectif est de préparer nos lecteurs à appliquer ce qu'ils ont appris pour acquérir, transformer, analyser, visualiser ou conserver des données dans le cadre de leurs propres recherches.
 
-Les leçons qui réussissent le mieux s'appuient sur des ensembles de données réels ainsi que des exemples de code que les lecteurs peuvent manipuler. Ces éléments sont étayés par des réflexions sur les décisions méthodologiques prises et sur leur adaptation à des méthodes ou des outils alternatifs - c'est ce qui différencie une leçon de _Programming Historian_ d'une simple documentation de logiciel.
+Les leçons qui réussissent le mieux s'appuient sur des ensembles de données réels ainsi que des exemples de code que les lecteurs peuvent manipuler. Ces éléments sont étayés par des réflexions sur les décisions méthodologiques et sur les possibilités d'adaptation à des méthodes ou des outils alternatifs - c'est ce qui différencie une leçon de _Programming Historian_ d'une simple documentation de logiciel.
 
 Nos leçons s'adressent aux chercheurs en sciences humaines et sociales, mais elles peuvent également être lues par des autodidactes ayant d'autres centres d'intérêt. Nous encourageons nos auteurs à écrire comme s'ils expliquaient leur méthode à un collègue ou à un pair, afin de rendre les leçons aussi accessibles que possible.
 
@@ -191,11 +191,11 @@ Nos leçons aident tout d'abord les lecteurs qui souhaitent acquérir de nouvell
 
 ## Idées de sujets de propositions
 
-L'édition française de _Programming Historian_ lance un appel à propositions pour combler les manques dans notre répertoire de leçons. Veuillez parcourir [notre journal](/fr/leçons) pour découvrir ce qui a déjà été publié, et réfléchir à ce que vous pourriez ajouter.
+L'édition française de _Programming Historian_ lance un appel à contributions pour combler les manques dans notre répertoire de leçons. Veuillez parcourir [notre journal](/fr/leçons) pour découvrir ce qui a déjà été publié, et réfléchir à ce que vous pourriez ajouter.
 
 Si la méthode ou l'approche sur laquelle vous souhaitez écrire une leçon est déjà représentée dans l'édition [anglaise](/en/lessons), [espagnole](/es/lecciones/), ou [portugaise](/pt/licoes/) de _Programming Historian_, vous pouvez proposer une traduction en français. Veuillez consulter notre [carte de concordance des traductions](/translation-concordance) pour identifier les options de traduction. Dans le cadre de cet appel, les propositions de [LEÇONS ORIGINALES/TRADUCTIONS] seront publiées en priorité.
 
-Nous invitons les propositions qui se concentrent sur les approches méthodologiques, les techniques et les outils numériques suivants (liste non exhaustive)&nbsp;:
+Nous invitons les contributions qui se concentrent sur les approches méthodologiques, les techniques et les outils numériques suivants (liste non exhaustive)&nbsp;:
 - SUJET EXEMPLE
 - SUJET EXEMPLE
 - SUJET EXEMPLE
@@ -221,7 +221,7 @@ Il nous est important que nos leçons puissent être traduites et utilisées dan
 
 À la fin du formulaire, vous aurez la possibilité de fournir des liens vers des exemples de code ou vers un extrait de votre leçon, si vous le souhaitez.
 
->Conformément à notre engagement à la diversité et à l'égalité d'accès dans le domaine des humanités numériques, nous encourageons les propositions venant de femmes, de membres de groupes minoritaires, de membres LGBTQ+ et de personnes originaires des pays du Sud. Dans le cadre de cet appel, nous encourageons vivement la participation des communautés francophones et multilingues au-delà de la France et de l'Amérique du Nord/Canada.
+>Conformément à notre engagement à la diversité et à l'égalité d'accès dans le domaine des humanités numériques, nous encourageons les contributions venant de femmes, de membres de groupes minoritaires, de membres LGBTQ+ et de personnes originaires des pays du Sud. Dans le cadre de cet appel, nous encourageons vivement la participation des communautés francophones et multilingues au-delà de la France et de l'Amérique du Nord/Canada.
 
 ## Questions
 
@@ -239,7 +239,7 @@ Voici le texte du formulaire de proposition que nous demandons aux auteurs/tradu
 ```
 _Programming Historian en français_ recherche des propositions de nouvelles leçons originales ou de traductions.
 
-Nous encourageons les auteurs potentiels à réfléchir attentivement à la manière dont leur proposition pourrait améliorer notre offre d'apprentissage.
+Nous encourageons les auteurs potentiels à réfléchir attentivement à la manière dont leur contribution pourrait améliorer notre offre d'apprentissage.
 
 Veuillez parcourir [notre journal](/fr/leçons) pour découvrir ce qui a déjà été publié, et considerer ce que vous pourriez ajouter.
 
@@ -259,9 +259,9 @@ Adresse mail :
 - Une leçon originale en français
 - Une traduction en français d'une leçon originale depuis l'anglais, l'espagnol ou le portugais.
 
-**3.** Expliquez-nous comment votre proposition pourrait soutenir, développer ou compléter les leçons que nous avons déjà publiées. Utilisez les questions suivantes pour structurer votre réponse :
-- À quelle(s) leçon(s) existante(s) de _Programming Historian_ votre proposition pourrait-elle servir d'introduction de base ?
-- À quelle(s) leçon(s) existante(s) de _Programming Historian_ votre proposition pourrait-elle apporter une extension ?
+**3.** Expliquez-nous comment votre contribution pourrait soutenir, développer ou compléter les leçons que nous avons déjà publiées. Utilisez les questions suivantes pour structurer votre réponse :
+- À quelle(s) leçon(s) existante(s) de _Programming Historian_ votre contribution pourrait-elle servir d'introduction de base ?
+- À quelle(s) leçon(s) existante(s) de _Programming Historian_ votre contribution pourrait-elle apporter une extension ?
 - Comment votre proposition pourrait-elle combler un manque dans notre répertoire de leçons ?  
 
 [200-300 mots]
@@ -278,15 +278,13 @@ Adresse mail :
 
 [100-300 mots]
 
-**7.** Si vous proposez une traduction, veuillez nous indiquer si vous envisagez d'adapter ou de localiser l'étude de cas de la leçon originale pour votre propre communauté linguistique.
-Les leçons qui réussissent le mieux s'appuient sur des ensembles de données réels ainsi que des exemples de code que les lecteurs peuvent manipuler. 
+**7.** Si vous proposez une traduction, veuillez nous indiquer si vous envisagez d'adapter ou de localiser l'étude de cas de la leçon originale pour votre propre communauté linguistique. Les leçons qui réussissent le mieux s'appuient sur des ensembles de données réels ainsi que des exemples de code que les lecteurs peuvent manipuler. 
 
 [100-300 mots]
 
 **8.** Si vous proposez une leçon originale, veuillez expliquer comment votre choix de logiciels et de données soutiendra notre engagement à l'ouverture. Nous préconisons l'utilisation de logiciels libres, de langages de programmation libres et d'ensembles de données libres d'accès dans la mesure du possible. Utilisez les questions suivantes pour structurer votre réponse :
 - Quels sont les logiciels libres, les outils libres, les langages de programmation libres ou les ensembles de données libres utilisés dans cette leçon ?
-- Quels sont les logiciels propriétaires ou les outils commerciaux (s'il y en a) utilisés dans cette leçon ?
-Nous recommandons vivement aux auteurs d'opter pour des alternatives open source.
+- Quels sont les logiciels propriétaires ou les outils commerciaux (s'il y en a) utilisés dans cette leçon ? Nous recommandons vivement aux auteurs d'opter pour des alternatives open source.
 - Quels sont (le cas échéant) les coûts* ou les engagements nécessaires à l'utilisation de cette méthode ou de cet outil ?
 *y compris le besoin de fournir des informations bancaires.  
 
