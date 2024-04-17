@@ -56,9 +56,6 @@
 ### Accessibility 
 - [[Descriptive Alt-text]]
 
-### Active Task Logs
-- [[Charlotte]]
-
 ### Governance
 #### ProgHist Ltd
 - [[Organisational Structure]]
