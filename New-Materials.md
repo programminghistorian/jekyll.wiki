@@ -94,7 +94,7 @@ Information or warning boxes can be created using HTML. We use <a href='https://
 
 Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
 
-{% include figure.html filename="file-name-1.png" alt="Visual description of figure image" caption="Caption text to display" %}
+{% include figure.html filename="file-name-1.png" alt="Visual description of figure image" caption="Figure 1. Caption text to display" %}
 
 ### Subsection Title: Use Header Three
 
