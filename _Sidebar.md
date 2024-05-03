@@ -37,9 +37,9 @@
 - [[Placeholder Message]]
 
 #### Call Packages
-- [[Call for Proposals Package]]
-- [[Call for Editors Package]]
-- [[Call for Reviewers Package]]
+- [[Call for Proposals]]
+- [[Call for Editors]]
+- [[Call for Reviewers]]
 
 ### Administration and Documentation
 #### Members 
