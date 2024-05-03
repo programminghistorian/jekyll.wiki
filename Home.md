@@ -37,9 +37,9 @@
 [Placeholder message](https://github.com/programminghistorian/jekyll/wiki/placeholder-message)
 
 #### Call Packages 
-[Call for Proposals Package](https://github.com/programminghistorian/jekyll/wiki/call-for-proposals-package)   
-[Call for Editors Package](https://github.com/programminghistorian/jekyll/wiki/call-for-editors-package)   
-[Call for Reviewers Package](https://github.com/programminghistorian/jekyll/wiki/call-for-reviewers-package)   
+[Call for Proposals](https://github.com/programminghistorian/jekyll/wiki/call-for-proposals)   
+[Call for Editors](https://github.com/programminghistorian/jekyll/wiki/call-for-editors)   
+[Call for Reviewers](https://github.com/programminghistorian/jekyll/wiki/call-for-reviewers)   
 
 ### Administration and Documentation
 #### Internal Records 
