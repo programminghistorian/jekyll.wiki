@@ -89,13 +89,13 @@ You can [explore our journal](https://programminghistorian.org/en/lessons/) to d
 
 If the method or approach you’re interested in writing a lesson about is already represented by the [Spanish](https://programminghistorian.org/es/lecciones/), [French](https://programminghistorian.org/fr/lecons/), or [Portuguese](https://programminghistorian.org/pt/licoes/) editions of _Programming Historian_, we welcome proposals to translate those existing, original lessons into English. Please review our [Translation Concordance](/translation-concordance) map to identify options for your translation.
 
+This form has twelve questions. Please answer all those which apply, providing as much detail as you can.
+
 ---
 
 
 Name:  
 Email:
-
-This form has twelve questions. Please answer all those which apply, providing as much detail as you can.
 
 **1.** What is your proposed lesson title?  
 
@@ -103,7 +103,7 @@ This form has twelve questions. Please answer all those which apply, providing a
 - [ ] An original English-language lesson
 - [ ] A translation into English from an existing, original Spanish, French, or Portuguese lesson
 
-**3.** Please tell us how your proposal could support, expand, or supplement the lessons we've already published.
+**3.** If you are proposing an original lesson, please tell us how your proposal could support, expand, or supplement the lessons we've already published.
 Use these questions to structure your answer:
 - To which existing _Programming Historian_ lesson(s) could your proposal provide a foundational introduction?
 - To which existing _Programming Historian_ lesson(s) could your proposal provide an advancement or extension?
@@ -237,58 +237,57 @@ Voici le texte du formulaire de proposition que nous demandons aux auteurs/tradu
 ```
 _Programming Historian en français_ recherche des propositions de nouvelles leçons originales ou de traductions.
 
-Nous encourageons les auteurs potentiels à réfléchir attentivement à la manière dont leur contribution pourrait améliorer notre offre d'apprentissage.
+Nous encourageons nos auteur·s à réfléchir attentivement à la manière dont leur contribution pourrait améliorer notre revue.
 
-Veuillez parcourir [notre journal](/fr/leçons) pour découvrir ce qui a déjà été publié, et considerer ce que vous pourriez ajouter.
+Veuillez parcourir [notre revue](/fr/leçons) pour découvrir ce qui a déjà été publié, et réfléchir à ce que vous pourriez ajouter.
 
-Si la méthode ou l'approche sur laquelle vous souhaitez écrire une leçon est déjà représentée dans l'édition [anglaise](/en/lessons), [espagnole](/es/lecciones/), ou [portugaise](/pt/licoes/) de _Programming Historian_, vous pouvez proposer une traduction en français. Veuillez consulter notre [carte de concordance des traductions](/translation-concordance) pour identifier les options de traduction.
+Si la méthode ou l'approche sur laquelle vous souhaitez écrire une leçon est déjà représentée dans l'édition [anglaise](/en/lessons), [espagnole](/es/lecciones/), ou [portugaise](/pt/licoes/) de _Programming Historian_, vous pouvez proposer une traduction en français. Veuillez consulter notre [carte de concordance des traductions](/translation-concordance) pour identifier les leçons à traduire.
 
 Ce formulaire comporte douze questions. Veuillez répondre à toutes celles qui s'appliquent à vous et fournir autant de détails que possible.
 
 ---
 
-Nom :   
-Adresse mail :    
+Nom :
+Adresse mail :
 
 
-**1.** Quel est le titre de la leçon que vous proposez ?  
+**1.** Quel est le titre de la leçon que vous proposez ?
 
 **2.** Quel type de leçon proposez-vous ?
 - Une leçon originale en français
 - Une traduction en français d'une leçon originale depuis l'anglais, l'espagnol ou le portugais.
 
-**3.** Expliquez-nous comment votre contribution pourrait soutenir, développer ou compléter les leçons que nous avons déjà publiées. Utilisez les questions suivantes pour structurer votre réponse :
-- À quelle(s) leçon(s) existante(s) de _Programming Historian_ votre contribution pourrait-elle servir d'introduction de base ?
+**3.** Si vous proposez une leçon originale, expliquez-nous comment votre contribution pourrait soutenir, développer ou compléter les leçons que nous avons déjà publiées. Utilisez les questions suivantes pour structurer votre réponse :
+- À quelle(s) leçon(s) existante(s) de _Programming Historian_ votre contribution pourrait-elle servir d'introduction ?
 - À quelle(s) leçon(s) existante(s) de _Programming Historian_ votre contribution pourrait-elle apporter une extension ?
-- Comment votre proposition pourrait-elle combler un manque dans notre répertoire de leçons ?  
+- Comment votre proposition pourrait-elle combler un manque dans notre répertoire de leçons ?
 
 [200-300 mots]
 
-**4.** Si vous proposez une leçon originale, veuillez nous dire ce que les lecteurs peuvent s'attendre à apprendre dans votre leçon :  
+**4.** Si vous proposez une leçon originale, veuillez nous dire à quoi que les lecteurs et lectrices apprendront dans votre leçon :
 
 [3-4 phrases]
 
-**5.** Veuillez expliquer comment vous en êtes venu à utiliser cette méthode ou cet outil dans le cadre de votre travail dans le domaine des sciences humaines :  
+**5.** Veuillez expliquer comment vous en êtes venu·e à utiliser cette méthode ou cet outil dans le cadre de votre travail dans le domaine des sciences humaines :
 
 [100-300 mots]
 
-**6.** Si vous proposez une leçon originale, veuillez nous parler de l'étude de cas que vous proposez d'utiliser dans votre leçon. Les leçons qui réussissent le mieux s'appuient sur des ensembles de données réels ainsi que des exemples de code que les lecteurs peuvent manipuler. 
+**6.** Si vous proposez une leçon originale, veuillez nous parler de l'étude de cas que vous proposez d'utiliser dans votre leçon. Les meilleures leçons s'appuient sur des jeux de données authentiques ainsi que sur des exemples de code que les lecteur et lectrices peuvent manipuler.
 
 [100-300 mots]
 
-**7.** Si vous proposez une traduction, veuillez nous indiquer si vous envisagez d'adapter ou de localiser l'étude de cas de la leçon originale pour votre propre communauté linguistique. Les leçons qui réussissent le mieux s'appuient sur des ensembles de données réels ainsi que des exemples de code que les lecteurs peuvent manipuler. 
+**7.** Si vous proposez une traduction, veuillez nous indiquer si vous envisagez d'adapter ou de localiser l'étude de cas de la leçon originale pour un lectorat francophone. Les meilleures leçons s'appuient sur des jeux de données authentiques ainsi que sur des exemples de code que les lecteur et lectrices peuvent manipuler.
 
 [100-300 mots]
 
-**8.** Si vous proposez une leçon originale, veuillez expliquer comment votre choix de logiciels et de données soutiendra notre engagement à l'ouverture. Nous préconisons l'utilisation de logiciels libres, de langages de programmation libres et d'ensembles de données libres d'accès dans la mesure du possible. Utilisez les questions suivantes pour structurer votre réponse :
+**8.** Si vous proposez une leçon originale, veuillez expliquer comment votre choix de logiciels et de données soutiendra notre engagement pour la science ouverte. Nous préconisons l'utilisation de logiciels libres, de langages de programmation libres et d'ensembles de données libres d'accès dans la mesure du possible. Utilisez les questions suivantes pour structurer votre réponse :
 - Quels sont les logiciels libres, les outils libres, les langages de programmation libres ou les ensembles de données libres utilisés dans cette leçon ?
-- Quels sont les logiciels propriétaires ou les outils commerciaux (s'il y en a) utilisés dans cette leçon ? Nous recommandons vivement aux auteurs d'opter pour des alternatives open source.
-- Quels sont (le cas échéant) les coûts* ou les engagements nécessaires à l'utilisation de cette méthode ou de cet outil ?
-*y compris le besoin de fournir des informations bancaires.  
+- Quels sont les logiciels propriétaires ou les outils commerciaux (s'il y en a) utilisés dans cette leçon ? Nous vous recommandons vivement d'opter pour des alternatives open source.
+- Quels sont (le cas échéant) les coûts et conditions nécessaires à l'utilisation de cette méthode ou de cet outil ? Précisez notamment s'il faut s'inscrire ou fournir des informations bancaires.
 
 [100-300 mots]
 
-**9.** Si vous proposez une leçon originale, veuillez nous décrire comment votre méthode ou votre outil pourrait être appliqué·e ou adapté·e à une utilisation dans des langues autres que l'anglais. (Nous préférons fortement les méthodologies et les outils qui peuvent être utilisés dans des contextes de recherche multilingues.)
+**9.** Si vous proposez une leçon originale, veuillez nous décrire comment votre méthode ou votre outil pourrait être appliqué ou adapté à une utilisation dans des langues autres que le français. (Nous préférons fortement les méthodologies et les outils qui peuvent être utilisés dans des contextes de recherche multilingues.)
 
 **10.** Si vous proposez une leçon originale, veuillez indiquer les prérequis techniques et éventuelles limitations d'accès à l'utilisation de cette méthode ou de cet outil. (Notre lectorat international utilise des systèmes d'exploitation différents et dispose de ressources informatiques variées.)
 
