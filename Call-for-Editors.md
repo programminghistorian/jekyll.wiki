@@ -10,3 +10,11 @@ Contents of this page:
 - [Português](#português)
 
 ---
+
+## English
+
+## Español
+
+## Français
+
+## Português
