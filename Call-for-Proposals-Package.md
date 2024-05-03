@@ -174,26 +174,26 @@ Voici le texte de référence pour les appels à contributions de l'édition fra
 ```
 _Programming Historian en français_ recherche des propositions de nouvelles leçons originales ou de traductions, pour une publication en AAAA.
 
-**Ouverture des soumissions**&nbsp;: JJ MOIS AAAA  
+**Ouverture des soumissions**&nbsp;: JJ MOIS AAAA
 **Fermeture des soumissions**&nbsp;: JJ MOIS AAAA
 
 ## Qu'est-ce qu'une leçon de _Programming Historian_&nbsp;?
 
-Une leçon de _Programming Historian_ est une ressource d'apprentissage par la pratique, qui permet aux lecteurs de développer de nouvelles connaissances d'une méthode informatique ou d'un outil numérique. Notre objectif est de préparer nos lecteurs à appliquer ce qu'ils ont appris pour acquérir, transformer, analyser, visualiser ou conserver des données dans le cadre de leurs propres recherches.
+Une leçon de _Programming Historian_ est une ressource d'apprentissage par la pratique, qui permet de développer de nouvelles connaissances sur une méthode informatique ou un outil numérique. Notre objectif est de préparer nos lectrices et lecteurs à appliquer directement ce qu'ils ont appris pour acquérir, transformer, analyser, visualiser ou conserver des données dans le cadre de leurs propres recherches.
 
-Les leçons qui réussissent le mieux s'appuient sur des ensembles de données réels ainsi que des exemples de code que les lecteurs peuvent manipuler. Ces éléments sont étayés par des réflexions sur les décisions méthodologiques et sur les possibilités d'adaptation à des méthodes ou des outils alternatifs - c'est ce qui différencie une leçon de _Programming Historian_ d'une simple documentation de logiciel.
+Les meilleures leçons s'appuient sur des jeux de données authentiques ainsi que sur des exemples de code que les lecteurs et lectrices peuvent manipuler. Elles proposent également des réflexions sur les décisions méthodologiques et sur les possibilités d'adaptation à des méthodes ou des outils alternatifs. Cette approche différencie une leçon de _Programming Historian_ d'une simple documentation de logiciel.
 
-Nos leçons s'adressent aux chercheurs en sciences humaines et sociales, mais elles peuvent également être lues par des autodidactes ayant d'autres centres d'intérêt. Nous encourageons nos auteurs à écrire comme s'ils expliquaient leur méthode à un collègue ou à un pair, afin de rendre les leçons aussi accessibles que possible.
+Nos leçons s'adressent aux chercheur·es en sciences humaines et sociales, ainsi qu'à des autodidactes ayant d'autres centres d'intérêt. Nous encourageons nos auteur·es à écrire comme s'ils expliquaient leur méthode à un·e collègue ou à un pair, afin de rendre les leçons aussi accessibles que possible.
 
-## Quels sont les avantages d'écrire une leçon  _Programming Historian_&nbsp;?
+## Pourquoi écrire une leçon pour _Programming Historian_&nbsp;?
 
-Nos leçons aident tout d'abord les lecteurs qui souhaitent acquérir de nouvelles compétences, mais l'acte d'écrire est également bénéfique pour les auteurs. Écrire pour expliquer une méthodologie ou un outil permet d'approfondir sa propre compréhension et ses connaissances. Cela permet de se développer en tant que chercheur critique, intentionnel et réfléchi, et donne l'occasion d'affiner ses compétences en matière de rédaction technique. Nous vous encourageons à écrire sur une méthode ou un outil que vous connaissez bien et que vous avez appliqué·e, adapté·e ou perfectionné·e dans le cadre de vos propres recherches.
+Nos leçons aident avant tout les personnes qui souhaitent acquérir de nouvelles compétences. Toutefois, l'acte d'écrire est également précieux pour les auteurs·es. Expliquer une méthodologie ou un outil vous permet d'approfondir votre propre compréhension et vos connaissances. Cela vous aide à développer votre esprit critique et votre réflexion, ainsi que vos compétences en matière de rédaction technique. Nous vous encourageons à écrire sur une méthode ou un outil que vous connaissez bien et que vous avez appliqué, adapté ou perfectionné dans le cadre de vos propres recherches.
 
 ## Idées de sujets de propositions
 
-L'édition française de _Programming Historian_ lance un appel à contributions pour combler les manques dans notre répertoire de leçons. Veuillez parcourir [notre journal](/fr/leçons) pour découvrir ce qui a déjà été publié, et réfléchir à ce que vous pourriez ajouter.
+L'édition française de _Programming Historian_ lance un appel à contributions pour combler les manques dans notre répertoire de leçons. Veuillez parcourir [notre revue](/fr/leçons) pour découvrir ce qui a déjà été publié, et réfléchir à ce que vous pourriez ajouter.
 
-Si la méthode ou l'approche sur laquelle vous souhaitez écrire une leçon est déjà représentée dans l'édition [anglaise](/en/lessons), [espagnole](/es/lecciones/), ou [portugaise](/pt/licoes/) de _Programming Historian_, vous pouvez proposer une traduction en français. Veuillez consulter notre [carte de concordance des traductions](/translation-concordance) pour identifier les options de traduction. Dans le cadre de cet appel, les propositions de [LEÇONS ORIGINALES/TRADUCTIONS] seront publiées en priorité.
+Si la méthode ou l'approche sur laquelle vous souhaitez écrire une leçon est déjà représentée dans l'édition [anglaise](/en/lessons), [espagnole](/es/lecciones/), ou [portugaise](/pt/licoes/) de _Programming Historian_, vous pouvez proposer une traduction en français. Veuillez consulter notre [carte de concordance des traductions](/translation-concordance) pour savoir quelles leçons restent à traduire.
 
 Nous invitons les contributions qui se concentrent sur les approches méthodologiques, les techniques et les outils numériques suivants (liste non exhaustive)&nbsp;:
 - SUJET EXEMPLE
@@ -202,22 +202,20 @@ Nous invitons les contributions qui se concentrent sur les approches méthodolog
 
 ## Comment soumettre une proposition
 
-N'oubliez pas que vous pouvez&nbsp;:
+Vous pouvez&nbsp;:
 
 - Proposer une leçon originale en français
-- Proposer une traduction en français d'une leçon originale existante en [anglais](/en/lessons), [espagnol](/es/lecciones/) ou [portugais](/pt/licoes/) publiée dans l'une des autres éditions de _Programming Historian_. Veuillez consulter notre [carte de concordance des traductions](/translation-concordance) pour identifier les options pour votre traduction.
+- Proposer une traduction en français d'une leçon originale existante en [anglais](/en/lessons), [espagnol](/es/lecciones/) ou [portugais](/pt/licoes/) publiée dans l'une des autres éditions de _Programming Historian_. Veuillez consulter notre [carte de concordance des traductions](/translation-concordance) pour identifier les leçons à traduire.
 
-**Si vous avez une idée, veuillez nous envoyer une proposition avant le JJ MOIS AAAA.**
+**Si vous avez une idée, veuillez nous envoyer une proposition avant le JJ MOIS AAAA.** 
 
-Nous avons mis en place un [formulaire Google](LIEN) que vous pouvez soumettre directement en ligne. Il existe également une [version texte](LIEN) que vous pouvez nous [envoyer par courrier électronique](mailto:francais@programminghistorian.org), si vous préférez. Le formulaire comporte douze questions. Veuillez répondre à toutes celles qui s'appliquent à vous.
+Nous avons créé un [formulaire Google](LIEN) que vous pouvez utiliser pour soumettre votre proposition directement en ligne. Il existe également une [version texte](LIEN) que vous pouvez nous [envoyer par courrier électronique](mailto:francais@programminghistorian.org), si vous préférez. Le formulaire comporte douze questions. Veuillez répondre à toutes celles qui s'appliquent à votre proposition.
 
-Vous aurez un champ pour nous parler de l'étude de cas que vous voulez présenter dans votre leçon, et pour expliquer comment vous en êtes venu à utiliser cette méthode ou cet outil dans le cadre de votre travail dans le domaine des sciences humaines.
-
-Nos questions vous encouragent à réfléchir attentivement à la manière dont vos choix de logiciels, de langages de programmation et de jeux de données peuvent soutenir notre engagement à l'ouverture.
+Vous pourrez nous parler de l'étude de cas que vous voulez présenter dans votre leçon, et expliquer comment vous en êtes venu·e à utiliser cette méthode ou cet outil dans le cadre de votre travail dans le domaine des sciences humaines.
 
 Nous vous demanderons également de décrire les prérequis techniques et les limites potentielles d'accès à cette méthode ou à cet outil, car notre lectorat international utilise des systèmes d'exploitation différents et dispose de ressources informatiques variées.
 
-Il nous est important que nos leçons puissent être traduites et utilisées dans des contextes de recherche multilingues. Nous vous inviterons donc à réfléchir à la manière dont votre méthode ou votre outil pourrait être appliqué·e ou adapté·e à des données en langues autres que le français.
+Il est important que nos leçons puissent être traduites et utilisées dans des contextes de recherche multilingues. Nous vous inviterons donc à réfléchir à la manière dont votre méthode ou votre outil pourrait être appliqué ou adapté à des données en d'autres langues que le français.
 
 À la fin du formulaire, vous aurez la possibilité de fournir des liens vers des exemples de code ou vers un extrait de votre leçon, si vous le souhaitez.
 
@@ -227,11 +225,11 @@ Il nous est important que nos leçons puissent être traduites et utilisées dan
 
 Si vous souhaitez nous poser des questions, veuillez écrire à la rédactrice en chef de _Programming Historian en français_, [Marie Flesch](mailto:francais@programminghistorian.org), ou à notre responsable de publication, [Anisa Hawes](mailto:admin@programminghistorian.org).
 
-## Quelques informations à propos de _Programming Historian_
+## À propos de _Programming Historian_
 
-Lancé en 2012, _Programming Historian_ propose plus de 200 leçons pour novices, multilingues, évaluées par des pairs, qui aident les humanistes à apprendre un large éventail d'outils numériques, de techniques et de méthodes de travail pour faciliter leurs recherches. Ces dernières années, notre publication interdisciplinaire anglaise s'est enrichie d'éditions en espagnol, en français et en portugais. Nos revues sont en libre accès Diamant et, dans cet esprit&nbsp;: les auteurs conservent leurs droits d'auteur&nbsp;; nous ne demandons jamais de frais de publication&nbsp;; tout le contenu est évalué par les pairs&nbsp;; et l'accès est toujours gratuit pour les lecteurs.
+Lancé en 2012, _Programming Historian_ propose plus de 200 leçons multilingues pour novices, évaluées par des pairs, qui aident les chercheur·es en sciences humaines et sociales [pour Charlotte : j'ai remplacé humanistes par chercheur·es... parce qu'on ne veut pas restreindre le lectorat aux humanistes] à apprendre un large éventail d'outils numériques, de techniques et de méthodes de travail pour faciliter leurs recherches. Ces dernières années, notre publication interdisciplinaire anglophone s'est enrichie d'éditions en espagnol, en français et en portugais. Nos revues sont en libre accès Diamant et, dans cet esprit&nbsp;: les auteur·es conservent leurs droits d'auteur&nbsp;; nous ne demandons jamais de frais de publication&nbsp;; tout le contenu est évalué par les pairs&nbsp;; et l'accès est toujours gratuit pour les lecteur·ices.
 
-Nous sommes une initiative dirigée par des bénévoles, soutenue par le conseil d'administration de l'organisation caritative ProgHist Ltd, une petite équipe d'éditeurs et une communauté mondiale de contributeurs. Nous sommes financés par un [réseau croissant d'organisations](/fr/nos-soutiens) à travers l'Europe, l'Amérique du Nord et l'Amérique latine, qui ont investi dans notre succès en souscrivant à notre [Programme de Partenariat Institutionnel](/fr/pi).
+Nous sommes une initiative dirigée par des bénévoles, soutenue par le conseil d'administration de l'organisation caritative ProgHist Ltd, une petite équipe de rédactrices et rédacteurs, et une communauté mondiale de contributeur·ices. Nous sommes financés par un [réseau croissant d'organisations](/fr/nos-soutiens) à travers l'Europe, l'Amérique du Nord et l'Amérique latine, qui ont investi dans notre succès en souscrivant à notre [Programme de Partenariat Institutionnel](/fr/pi).
 ```
 
 Voici le texte du formulaire de proposition que nous demandons aux auteurs/traducteurs potentials de remplir. La plupart répondent via le formulaire Google, qui génère automatiquement une feuille de calcul regroupant toutes les réponses. Si des réponses en texte simple sont reçues, elles doivent être ajoutées manuellement à la feuille de calcul.
