@@ -36,8 +36,10 @@
 #### Events
 - [[Placeholder Message]]
 
-#### Call for Proposals
+#### Call Packages
 - [[Call for Proposals Package]]
+- [[Call for Editors Package]]
+- [[Call for Reviewers Package]]
 
 ### Administration and Documentation
 #### Members 
