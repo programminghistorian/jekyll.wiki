@@ -193,12 +193,12 @@ Nos leçons aident avant tout les personnes qui souhaitent acquérir de nouvelle
 
 L'édition française de _Programming Historian_ lance un appel à contributions pour combler les manques dans notre répertoire de leçons. Veuillez parcourir [notre revue](/fr/leçons) pour découvrir ce qui a déjà été publié, et réfléchir à ce que vous pourriez ajouter.
 
-Si la méthode ou l'approche sur laquelle vous souhaitez écrire une leçon est déjà représentée dans l'édition [anglaise](/en/lessons), [espagnole](/es/lecciones/), ou [portugaise](/pt/licoes/) de _Programming Historian_, vous pouvez proposer une traduction en français. Veuillez consulter notre [carte de concordance des traductions](/translation-concordance) pour savoir quelles leçons restent à traduire.
+Si la méthode ou l'approche sur laquelle vous souhaitez écrire une leçon est déjà représentée dans l'édition [anglaise](/en/lessons), [espagnole](/es/lecciones/), ou [portugaise](/pt/licoes/) de _Programming Historian_, vous pouvez proposer une traduction en français. Veuillez consulter notre [carte de concordance des traductions](/translation-concordance) pour savoir quelles leçons restent à traduire. [Dans le cadre de cet appel, **nous donnerons la priorité aux propositions de TRADUCTIONS/LEÇONS ORIGINALES**.]
 
-Nous invitons les contributions qui se concentrent sur les approches méthodologiques, les techniques et les outils numériques suivants (liste non exhaustive)&nbsp;:
+[Nous invitons les contributions qui se concentrent sur les approches méthodologiques, les techniques et les outils numériques suivants (liste non exhaustive)&nbsp;:
 - SUJET EXEMPLE
 - SUJET EXEMPLE
-- SUJET EXEMPLE
+- SUJET EXEMPLE]
 
 ## Comment soumettre une proposition
 
