@@ -14,9 +14,11 @@ Contents of this page:
 ## English
 
 ```
+Hello Author @author,
+
 ### What's happening now?
 
-Hello Author @author. Your lesson has been moved to the next phase of our workflow which is **Phase 4: Open Peer Review**.
+Your lesson has been moved to the next phase of our workflow which is **Phase 4: Open Peer Review**.
 
 This Phase is an opportunity for you to hear feedback from peers in the community.
 
@@ -33,7 +35,7 @@ After both reviews, Editor will summarise the suggestions to clarify your priori
 timeline
 Section Phase 3 <br> Revision 1
 Who worked on this? : Author (@name)
-All  Phase 2 tasks completed? : Yes
+All  Phase 3 tasks completed? : Yes
 Section Phase 4 <br> Open Peer Review
 Who's working on this? : Reviewers (TBC)
 Expected completion date? : Month 2
