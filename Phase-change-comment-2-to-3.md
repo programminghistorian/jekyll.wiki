@@ -14,17 +14,19 @@ Contents of this page:
 ## English
 
 ```
+Hello Author @author,
+
 ### What's happening now?
 
-Hello Author @author. Your lesson has been moved to the next phase of our workflow which is **Phase 3: Revision 1**. 
+Your lesson has been moved to the next phase of our workflow which is **Phase 3: Revision 1**. 
 
-This Phase is an opportunity for you to revise your draft in response to @editor's initial feedback. 
+This phase is an opportunity for you to revise your draft in response to @editor's initial feedback. 
 
-I've sent you an invitation to join us as an Outside Collaborator here on GitHub. This will give you the Write access you'll need to edit your lesson directly.
+I've sent you an invitation to join us as an Outside Collaborator here on GitHub. This will give you the 'write access' you'll need to edit your lesson directly.
 
 OR
 
-I've checked to ensure that you have the Write access you'll need to edit your draft directly. 
+I've checked to ensure that you have the 'write access' you'll need to edit your draft directly. 
 
 We ask authors to work on their own files with direct commits: _we prefer you don't fork our repo, or use the Pull Request system to edit in ph-submissions_. You can make direct commits to your file here: [/en/drafts/originals/lesson-slug.md](https://github.com/programminghistorian/ph-submissions/blob/gh-pages/en/drafts/originals/lesson-slug.md). @charlottejmc and I can help if you encounter any practical problems! 
 
@@ -55,17 +57,19 @@ Expected timeframe? : ~60 days after request is accepted
 ## Español
 
 ```
+Hello Author @author,
+
 ### What's happening now?
 
-Hello Author @author. Your lesson has been moved to the next phase of our workflow which is **Phase 3: Revision 1**. 
+Your lesson has been moved to the next phase of our workflow which is **Phase 3: Revision 1**. 
 
-This Phase is an opportunity for you to revise your draft in response to @editor's initial feedback. 
+This phase is an opportunity for you to revise your draft in response to @editor's initial feedback. 
 
-I've sent you an invitation to join us as an Outside Collaborator here on GitHub. This will give you the Write access you'll need to edit your lesson directly.
+I've sent you an invitation to join us as an Outside Collaborator here on GitHub. This will give you the 'write access' you'll need to edit your lesson directly.
 
 OR
 
-I've checked to ensure that you have the Write access you'll need to edit your draft directly. 
+I've checked to ensure that you have the 'write access' you'll need to edit your draft directly. 
 
 We ask authors to work on their own files with direct commits: _we prefer you don't fork our repo, or use the Pull Request system to edit in ph-submissions_. You can make direct commits to your file here: [/en/drafts/originals/lesson-slug.md](https://github.com/programminghistorian/ph-submissions/blob/gh-pages/en/drafts/originals/lesson-slug.md). @charlottejmc and I can help if you encounter any practical problems! 
 
@@ -96,17 +100,19 @@ Expected timeframe? : ~60 days after request is accepted
 ## Français
 
 ```
+Hello Author @author,
+
 ### What's happening now?
 
-Hello Author @author. Your lesson has been moved to the next phase of our workflow which is **Phase 3: Revision 1**. 
+Your lesson has been moved to the next phase of our workflow which is **Phase 3: Revision 1**. 
 
-This Phase is an opportunity for you to revise your draft in response to @editor's initial feedback. 
+This phase is an opportunity for you to revise your draft in response to @editor's initial feedback. 
 
-I've sent you an invitation to join us as an Outside Collaborator here on GitHub. This will give you the Write access you'll need to edit your lesson directly.
+I've sent you an invitation to join us as an Outside Collaborator here on GitHub. This will give you the 'write access' you'll need to edit your lesson directly.
 
 OR
 
-I've checked to ensure that you have the Write access you'll need to edit your draft directly. 
+I've checked to ensure that you have the 'write access' you'll need to edit your draft directly. 
 
 We ask authors to work on their own files with direct commits: _we prefer you don't fork our repo, or use the Pull Request system to edit in ph-submissions_. You can make direct commits to your file here: [/en/drafts/originals/lesson-slug.md](https://github.com/programminghistorian/ph-submissions/blob/gh-pages/en/drafts/originals/lesson-slug.md). @charlottejmc and I can help if you encounter any practical problems! 
 
@@ -137,17 +143,19 @@ Expected timeframe? : ~60 days after request is accepted
 ## Português
 
 ```
+Hello Author @author,
+
 ### What's happening now?
 
-Hello Author @author. Your lesson has been moved to the next phase of our workflow which is **Phase 3: Revision 1**. 
+Your lesson has been moved to the next phase of our workflow which is **Phase 3: Revision 1**. 
 
-This Phase is an opportunity for you to revise your draft in response to @editor's initial feedback. 
+This phase is an opportunity for you to revise your draft in response to @editor's initial feedback. 
 
-I've sent you an invitation to join us as an Outside Collaborator here on GitHub. This will give you the Write access you'll need to edit your lesson directly.
+I've sent you an invitation to join us as an Outside Collaborator here on GitHub. This will give you the 'write access' you'll need to edit your lesson directly.
 
 OR
 
-I've checked to ensure that you have the Write access you'll need to edit your draft directly. 
+I've checked to ensure that you have the 'write access' you'll need to edit your draft directly. 
 
 We ask authors to work on their own files with direct commits: _we prefer you don't fork our repo, or use the Pull Request system to edit in ph-submissions_. You can make direct commits to your file here: [/en/drafts/originals/lesson-slug.md](https://github.com/programminghistorian/ph-submissions/blob/gh-pages/en/drafts/originals/lesson-slug.md). @charlottejmc and I can help if you encounter any practical problems! 
 
