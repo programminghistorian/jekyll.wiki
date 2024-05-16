@@ -20,7 +20,7 @@ Hello Author @author,
 
 Your lesson has been moved to the next phase of our workflow which is **Phase 2: Initial Edit**. 
 
-In this Phase, your editor Editor @editor will read your lesson, and provide some initial feedback. Editor will post feedback and suggestions as a comment in this Issue, so that you can revise your draft in the following Phase 3: Revision 1.
+In this phase, your editor Editor @editor will read your lesson, and provide some initial feedback. Editor will post feedback and suggestions as a comment in this issue, so that you can revise your draft in the following phase (Phase 3: Revision 1).
 
 
 [REPLACE WITH THREE BACKTICKS ```]mermaid
@@ -53,7 +53,7 @@ Hello Author @author,
 
 Your lesson has been moved to the next phase of our workflow which is **Phase 2: Initial Edit**. 
 
-In this Phase, your editor Editor @editor will read your lesson, and provide some initial feedback. Editor will post feedback and suggestions as a comment in this Issue, so that you can revise your draft in the following Phase 3: Revision 1.
+In this phase, your editor Editor @editor will read your lesson, and provide some initial feedback. Editor will post feedback and suggestions as a comment in this issue, so that you can revise your draft in the following phase (Phase 3: Revision 1).
 
 
 [REPLACE WITH THREE BACKTICKS ```]mermaid
@@ -86,7 +86,7 @@ Hello Author @author,
 
 Your lesson has been moved to the next phase of our workflow which is **Phase 2: Initial Edit**. 
 
-In this Phase, your editor Editor @editor will read your lesson, and provide some initial feedback. Editor will post feedback and suggestions as a comment in this Issue, so that you can revise your draft in the following Phase 3: Revision 1.
+In this phase, your editor Editor @editor will read your lesson, and provide some initial feedback. Editor will post feedback and suggestions as a comment in this issue, so that you can revise your draft in the following phase (Phase 3: Revision 1).
 
 
 [REPLACE WITH THREE BACKTICKS ```]mermaid
@@ -119,7 +119,7 @@ Hello Author @author,
 
 Your lesson has been moved to the next phase of our workflow which is **Phase 2: Initial Edit**. 
 
-In this Phase, your editor Editor @editor will read your lesson, and provide some initial feedback. Editor will post feedback and suggestions as a comment in this Issue, so that you can revise your draft in the following Phase 3: Revision 1.
+In this phase, your editor Editor @editor will read your lesson, and provide some initial feedback. Editor will post feedback and suggestions as a comment in this issue, so that you can revise your draft in the following phase (Phase 3: Revision 1).
 
 
 [REPLACE WITH THREE BACKTICKS ```]mermaid
