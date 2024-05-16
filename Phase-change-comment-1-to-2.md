@@ -44,7 +44,7 @@ Expected timeframe? : ~30 days after feedback is received
 >Note: _The Mermaid diagram above may not render on GitHub mobile. Please check in via desktop when you have a moment._
 ```
 
-## Português
+## Español
 
 ```
 Hello Author @author,
@@ -80,7 +80,7 @@ Expected timeframe? : ~30 days after feedback is received
 ## Français
 
 ```
-Hello Author @author,
+Bonjour Author @author,
 
 ### What's happening now?
 
@@ -113,7 +113,7 @@ Expected timeframe? : ~30 days after feedback is received
 ## Português
 
 ```
-Hello Author @author,
+Olá Author @author,
 
 ### What's happening now?
 
