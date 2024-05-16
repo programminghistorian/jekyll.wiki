@@ -57,7 +57,7 @@ Expected timeframe? : ~60 days after request is accepted
 ## Español
 
 ```
-Hello Author @author,
+Hola Author @author,
 
 ### What's happening now?
 
@@ -100,7 +100,7 @@ Expected timeframe? : ~60 days after request is accepted
 ## Français
 
 ```
-Hello Author @author,
+Bonjour Author @author,
 
 ### What's happening now?
 
@@ -143,7 +143,7 @@ Expected timeframe? : ~60 days after request is accepted
 ## Português
 
 ```
-Hello Author @author,
+Olá Author @author,
 
 ### What's happening now?
 
