@@ -22,7 +22,7 @@ In **Phase 4 Open Peer Review**, we invite feedback from others in our community
 
 **Welcome** Reviewer1Forename Reviewer1Surname @Reviewer and Reviewer2Forename Reviewer2Surname @Reviewer. By participating in this peer review process, you are contributing to the creation of a useful and sustainable technical resource for the whole community. **Thank you**.
 
-Please read the lesson/translation, test the code, and post your review as a comment in this Issue by Month DD [60 DAYS BY DEFAULT BUT LONGER IF AGREED WITH EDITOR].
+Please read the lesson/translation, test the code, and post your review as a comment in this issue by Month DD [60 DAYS BY DEFAULT BUT LONGER IF AGREED WITH EDITOR].
 
 Reviewer Guidelines:
 - <https://programminghistorian.org/en/reviewer-guidelines>
@@ -41,7 +41,7 @@ A preview of the lesson:
 >#### Anti-Harassment Policy
 >This is a statement of the _Programming Historian_’s principles and sets expectations for the tone and style of all correspondence between reviewers, authors, editors, and contributors to our public forums.
 >
->_Programming Historian in English_ is dedicated to providing an open scholarly environment that offers community participants the freedom to thoroughly scrutize ideas, to ask questions, make suggestions, or request clarification, but also provides a harassment-free space for all contributors to the project, regardless of gender, gender identity and expression, sexual orientation, disability, physical appearance, body size, race, age or religion, or technical experience. We do not tolerate harassment or ad hominem attacks of community participants in any form. Participants violating these rules may be expelled from the community at the discretion of the editorial board. If anyone witnesses or feels they have been the victim of the above described activity, please contact our ombudsperson [Dr Ian Milligan](mailto:i2milligan@uwaterloo.ca). Thank you for helping us to create a safe space.
+>_Programming Historian in English_ is dedicated to providing an open scholarly environment that offers community participants the freedom to thoroughly scrutinize ideas, to ask questions, make suggestions, or request clarification, but also provides a harassment-free space for all contributors to the project, regardless of gender, gender identity and expression, sexual orientation, disability, physical appearance, body size, race, age or religion, or technical experience. We do not tolerate harassment or ad hominem attacks of community participants in any form. Participants violating these rules may be expelled from the community at the discretion of the editorial board. If anyone witnesses or feels they have been the victim of the above described activity, please contact our ombudsperson [Dr Ian Milligan](mailto:i2milligan@uwaterloo.ca). Thank you for helping us to create a safe space.
 ```
 
 ## Español
@@ -55,7 +55,7 @@ In **Phase 4 Open Peer Review**, we invite feedback from others in our community
 
 **Welcome** Reviewer1Forename Reviewer1Surname @Reviewer and Reviewer2Forename Reviewer2Surname @Reviewer. By participating in this peer review process, you are contributing to the creation of a useful and sustainable technical resource for the whole community. **Thank you**.
 
-Please read the lesson/translation, test the code, and post your review as a comment in this Issue by Month DD [60 DAYS BY DEFAULT BUT LONGER IF AGREED WITH EDITOR].
+Please read the lesson/translation, test the code, and post your review as a comment in this issue by Month DD [60 DAYS BY DEFAULT BUT LONGER IF AGREED WITH EDITOR].
 
 Guía para revisores:
 - <https://programminghistorian.org/es/guia-para-revisores>
@@ -88,7 +88,7 @@ In **Phase 4 Open Peer Review**, we invite feedback from others in our community
 
 **Welcome** Reviewer1Forename Reviewer1Surname @Reviewer and Reviewer2Forename Reviewer2Surname @Reviewer. By participating in this peer review process, you are contributing to the creation of a useful and sustainable technical resource for the whole community. **Thank you**.
 
-Please read the lesson/translation, test the code, and post your review as a comment in this Issue by Month DD [60 DAYS BY DEFAULT BUT LONGER IF AGREED WITH EDITOR].
+Please read the lesson/translation, test the code, and post your review as a comment in this issue by Month DD [60 DAYS BY DEFAULT BUT LONGER IF AGREED WITH EDITOR].
 
 Consignes aux évaluateurs et évaluatrices:
 - <https://programminghistorian.org/fr/consignes-evaluateurs>
@@ -121,7 +121,7 @@ In **Phase 4 Open Peer Review**, we invite feedback from others in our community
 
 **Welcome** Reviewer1Forename Reviewer1Surname @Reviewer and Reviewer2Forename Reviewer2Surname @Reviewer. By participating in this peer review process, you are contributing to the creation of a useful and sustainable technical resource for the whole community. **Thank you**.
 
-Please read the lesson/translation, test the code, and post your review as a comment in this Issue by Month DD [60 DAYS BY DEFAULT BUT LONGER IF AGREED WITH EDITOR].
+Please read the lesson/translation, test the code, and post your review as a comment in this issue by Month DD [60 DAYS BY DEFAULT BUT LONGER IF AGREED WITH EDITOR].
 
 Diretrizes para Revisores:
 - <https://programminghistorian.org/pt/directrizes-revisor>
