@@ -50,7 +50,7 @@ Expected timeframe? : ~30 days after editor's summary
 ## Español
 
 ```
-Hello Author @author,
+Hola Author @author,
 
 ### What's happening now?
 
@@ -86,7 +86,7 @@ Expected timeframe? : ~30 days after editor's summary
 ## Français
 
 ```
-Hello Author @author,
+Bonjour Author @author,
 
 ### What's happening now?
 
@@ -122,7 +122,7 @@ Expected timeframe? : ~30 days after editor's summary
 ## Português
 
 ```
-Hello Author @author,
+Olá Author @author,
 
 ### What's happening now?
 
