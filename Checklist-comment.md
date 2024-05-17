@@ -1,5 +1,5 @@
 ## Publishing Tasks: Phase 6 Sustainability Accessibility  
-### Checklists comment
+### Checklist comment
 
 ---
 
