@@ -15,7 +15,7 @@
 - [[Copyright]]  
 - [[DOI]]  
 - [[Gallery image]]
-- [[Checklists comment]]
+- [[Checklist comment]]
 - [[Handover comment]]     
 - [[Closing comment]]
 
