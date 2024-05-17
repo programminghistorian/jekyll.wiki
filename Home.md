@@ -15,7 +15,7 @@
 [Archival Hyperlinks](https://github.com/programminghistorian/jekyll/wiki/Archival-Hyperlinks)  
 [Copyright](https://github.com/programminghistorian/jekyll/wiki/Copyright)  
 [DOI](https://github.com/programminghistorian/jekyll/wiki/DOI)  
-[Checklists comment](https://github.com/programminghistorian/jekyll/wiki/Checklists-comment)   
+[Checklist comment](https://github.com/programminghistorian/jekyll/wiki/Checklist-comment)   
 [Handover comment](https://github.com/programminghistorian/jekyll/wiki/Handover-comment)   
 [Closing comment](https://github.com/programminghistorian/jekyll/wiki/Closing-comment)  
 
