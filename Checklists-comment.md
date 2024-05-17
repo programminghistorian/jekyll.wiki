@@ -71,7 +71,7 @@ Authorial / editorial input to YAML:
 [REPLACE WITH THREE BACKTICKS ```]
 
 
-Files to prepare for transfer to Jekyll:
+Files we are preparing for transfer to Jekyll:
 
 **EN:**  
 - .md file: [/en/drafts/originals/lesson-slug.md](https://github.com/programminghistorian/ph-submissions/blob/gh-pages/en/drafts/originals/lesson-slug.md)
@@ -141,7 +141,7 @@ Editorial input to YAML:
 - [ ] Translation of author(s) bio for `ph_authors.yml`
 
 
-Files to be transferred to Jekyll:
+Files we are preparing for transfer to Jekyll:
 
 **EN:**  
 - .md file: [/en/drafts/translations/lesson-file-name-here.md](https://github.com/programminghistorian/ph-submissions/blob/gh-pages/en/drafts/translations/lesson-file-name-here.md)
