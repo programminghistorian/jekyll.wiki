@@ -2,7 +2,7 @@
 
 ### Mermaid diagram templates
 
-#### Phase change Lesson Tracker workflow
+#### Tracking lesson phase changes
 
 ---
 
