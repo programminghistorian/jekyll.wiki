@@ -19,8 +19,7 @@
 [Handover comment](https://github.com/programminghistorian/jekyll/wiki/Handover-comment)   
 [Closing comment](https://github.com/programminghistorian/jekyll/wiki/Closing-comment)  
 
-#### Mermaid diagram templates
-[Phase change Lesson Tracker workflow](https://github.com/programminghistorian/jekyll/wiki/phase-change-lesson-tracker-workfow)    
+#### Mermaid diagram templates  
 [Phase change comment 1 to 2](https://github.com/programminghistorian/jekyll/wiki/phase-change-comment-1-to-2)  
 [Phase change comment 2 to 3](https://github.com/programminghistorian/jekyll/wiki/phase-change-comment-2-to-3)  
 [Phase change comment 3 to 4](https://github.com/programminghistorian/jekyll/wiki/phase-change-comment-3-to-4)  
@@ -28,6 +27,7 @@
 [Phase change comment 4 to 5](https://github.com/programminghistorian/jekyll/wiki/phase-change-comment-4-to-5)  
 [Phase change comment 5 to 6](https://github.com/programminghistorian/jekyll/wiki/phase-change-comment-5-to-6)  
 [Phase change comment 6 to 7](https://github.com/programminghistorian/jekyll/wiki/phase-change-comment-6-to-7)  
+[Tracking lesson phase changes](https://github.com/programminghistorian/jekyll/wiki/tracking-lesson-phase-changes)   
 
 ### Communications    
 #### Social Media Documentation    
