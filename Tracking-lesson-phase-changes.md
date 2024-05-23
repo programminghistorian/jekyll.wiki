@@ -21,7 +21,7 @@ In order to keep track of each lesson's current phase, and be notified when a le
 - TITLE: #XXX (issue number) – Phase X Deadline
 - DATE: [Expected completion date as agreed in the issue] (no need to set a time)
 - CALENDAR: either `EN Lesson Tracker`, `ES Lesson Tracker`, `FR Lesson Tracker` or `PT Lesson Tracker` as appropriate
-- ADD GUESTS: invite the lesson editor by email
+- ADD GUESTS: invite the lesson editor [by email](https://programminghistorian.org/en/project-team)
 
 3. The Publishing Manager, Publishing Assistant and Managing Editor for that journal are by default added to the event. All participants will receive a notification 1 week before the deadline, and another 1 day before the deadline. This will allow them to check into the issue and determine whether the work is likely to be completed on time.
 4. If the work has been completed by the agreed deadline, the Publishing Manager will move the lesson to the next phase and repeat the process.
