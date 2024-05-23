@@ -20,6 +20,7 @@
 [Closing comment](https://github.com/programminghistorian/jekyll/wiki/Closing-comment)  
 
 #### Mermaid diagram templates
+[Phase change Lesson Tracker workflow](https://github.com/programminghistorian/jekyll/wiki/phase-change-lesson-tracker-workfow)
 [Phase change comment 1 to 2](https://github.com/programminghistorian/jekyll/wiki/phase-change-comment-1-to-2)  
 [Phase change comment 2 to 3](https://github.com/programminghistorian/jekyll/wiki/phase-change-comment-2-to-3)  
 [Phase change comment 3 to 4](https://github.com/programminghistorian/jekyll/wiki/phase-change-comment-3-to-4)  
