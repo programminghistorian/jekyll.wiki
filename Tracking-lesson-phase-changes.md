@@ -31,6 +31,6 @@ In order to keep track of each lesson's current phase, and be notified when a le
 #### Calendar settings
 
 - Calendar name: `EN/ES/FR/PT Lesson Tracker`, [**OR AS AGREED BY EACH JOURNAL**]
-- 'Share with specific people or groups': includes the Publishing Manager, Publishing Assistant and Managing Editor for that journal
+- Share with specific people or groups: includes the Publishing Manager, Publishing Assistant and Managing Editor for that journal
 - All-day event notifications: 1 week before at 9:00am, and 1 day before at 9:00am
 - Other notifications: email for **New events**, **Changed events** and **Deleted events**
