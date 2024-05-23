@@ -16,7 +16,7 @@ In order to keep track of each lesson's current phase, and be notified when a le
 
 #### Workflow
 
-1. The Publishing Manager posts a mermaid diagram in the lesson issue which outlines the current phase and the expected completion date for the work associated.
+1. Upon each phase change, the Publishing Manager posts a mermaid diagram in the lesson issue which outlines the current phase and the expected completion date for the work associated.
 2. The Publishing Manager navigates to Google Calendar and sets up a corresponding Event:
 - TITLE: #XXX (issue number) – Phase X Deadline
 - DATE: [Expected completion date as agreed in the issue] (no need to set a time)
