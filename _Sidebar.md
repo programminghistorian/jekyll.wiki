@@ -20,7 +20,6 @@
 - [[Closing comment]]
 
 #### Mermaid diagram templates
-- [[Phase change Lesson Tracker workflow]]
 - [[Phase change comment 1 to 2]]
 - [[Phase change comment 2 to 3]]  
 - [[Phase change comment 3 to 4]] 
@@ -28,6 +27,7 @@
 - [[Phase change comment 4 to 5]] 
 - [[Phase change comment 5 to 6]] 
 - [[Phase change comment 6 to 7]] 
+- [[Tracking lesson phase changes]]
 
 ### Communications   
 #### Social Media   
