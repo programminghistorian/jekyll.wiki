@@ -26,7 +26,7 @@ What Amy Cesal's guide achieves which we think is important, is prompting an aut
 ### Template comment to guide authors
 
 ```
-Hello @TorontoYYZ, 
+Hello @Author, 
 
 The syntax which we use to embed figures within our lessons includes an 'alt-text': this descriptive element enables screen readers to read the information conveyed in the images for people with visual impairments, different learning abilities, or who cannot otherwise view them, for example due to a slow internet connection. It's important to say that `alt-text` should go further than repeating the figure captions. 
 
