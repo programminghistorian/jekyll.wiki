@@ -9,3 +9,7 @@ We submit quarterly updates by sending a `.csv` file to [chaireunescorelia@univ-
 | DOI | Full title in FR | CC-BY 4.0 | Usually just the tool or software name. "Before inserting into the database, Florilège runs a script that searches for matches in the list. So, if one of our keywords is already present, it will automatically retrieve its ID." | Copy the lesson abstract | Forename Surname | Forename Surname | Forename Surname | Forename Surname | Forename Surname |
 
 </div>
+
+This can be done through the `ph-fr-florilège` spreadsheet by opening a new tab called YYYY-QX and copy+pasting the structure from another tab.
+
+Then, click **File** > **Download** > **Comma Separated Values (.csv)**.
