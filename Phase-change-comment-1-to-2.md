@@ -47,7 +47,7 @@ Expected timeframe? : ~30 days after feedback is received
 ## Español
 
 ```
-Hello Author @author,
+Hola Author @author,
 
 ### What's happening now?
 
