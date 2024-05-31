@@ -56,6 +56,8 @@
 
 #### Resource indexes
 - [[Directory of Open Access Journals]]
+- [[DARIAH]]
+- [[Florilège]]
 
 ### Lesson Production and Development  
 - [[Defining Difficulty]]  
