@@ -6,6 +6,6 @@ We submit quarterly updates by sending a `.csv` file to [chaireunescorelia@univ-
 
 | URL | Title / titre | License / licence | Keywords / mots-clés  (at least one) | Description | Author / auteur | Author_2 / auteur_2 | Author_3 / auteur_3 | Author_4 / auteur_4 | Translator / Traducteur |
 | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- |
-| DOI | Full title in FR | CC-BY 4.0 | Usually just the tool or software name. "Before inserting into the database, Florilège runs a script that searches for matches in the list. So, if one of our keywords is already present, it will automatically retrieve its ID." | Copy the lesson abstract | Forename Surname | Forename Surname | Forename Surname | Forename Surname | 
+| DOI | Full title in FR | CC-BY 4.0 | Usually just the tool or software name. "Before inserting into the database, Florilège runs a script that searches for matches in the list. So, if one of our keywords is already present, it will automatically retrieve its ID." | Copy the lesson abstract | Forename Surname | Forename Surname | Forename Surname | Forename Surname | Forename Surname |
 
 </div>
