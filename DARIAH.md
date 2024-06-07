@@ -8,7 +8,7 @@ We send [quarterly?] updates using their GitHub-based CMS. DARIAH has [their own
 - Title: Lesson Title    
 - Resource type: External Resource    
 - Authors, editors and contributors: All names, separated by commas    
-- Topics: [DH, Open Education, Open Access, + any relevant topics]
+- Topics: [DH, Open Education, Open Access, + any relevant topics from their [list of topics](https://campus.dariah.eu/tags)]
 - Learning outcomes: Ideally, we can find these within the opening paragraphs of the lesson. Otherwise, they should be drafted as best as possible from the the lesson objectives.    
 - Abstract: Use the lesson abstract    
 
