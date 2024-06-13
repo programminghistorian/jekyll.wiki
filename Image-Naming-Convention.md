@@ -12,7 +12,7 @@ Image file names will consist of 4 parts:
 
 - a prefix which indicates the language (en, es, fr, pt)
 - an infix which indicates whether the image is an original or a translation (or, tr)
-- the lesson-file-name (matching the lesson's `slug:` and, when this lesson is a translation, matching the language of the lesson it is translated to)
+- the lesson-file-name (matching the lesson's `slug:`)
 - a two-digit suffix number to indicate the sequence (01, 02, 03 ...)
 
 Here's an example for an original English lesson:
