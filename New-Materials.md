@@ -148,7 +148,9 @@ Code blocks are created with three backticks above ```, and three backticks belo
 
 **5**. The `topic:` field is completed using a choice of topics from those listed in `/jekyll/_data/topics.yml`. Topics need to be enclosed within square brackets. Topic names cannot include spaces, so use hyphens instead: data-manipulation. More than one topic can be chosen, simply separate with commas: `[lod, data-manipulation]`
 
-**6**. If the lesson uses formulas, add another field to the YAML `mathjax: true` so that mathematical formulas will display correctly. Formulas must be bracketed using `$$` if they are to appear as blocks in the page centre, or `\\(`+`\\)` to be displayed in-line.
+**6**. If the lesson uses formulas, add another field to the YAML `mathjax: true` so that mathematical formulas will display correctly. Formulas must be bracketed using `$$` on either side. To display them in-line, we simply write the $$FORMULA$$ in the same line. If they are to appear as blocks in the page centre, we add a line break and spaces:
+
+`$$ FORMULA $$` 
 
 **7**. This is how to add sequence logic to the YAML:
 
