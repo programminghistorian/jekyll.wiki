@@ -34,6 +34,7 @@ Publisher's sustainability + accessibility actions:
 - [ ] Receipt of author(s) copyright agreement ([EN declaration form](https://programminghistorian.org/assets/forms/Authorial-copyright-and-publishing-rights.pdf) / [ES formulario de declaración](https://programminghistorian.org/assets/forms/Derechos-de-autor-y-de-publicacion.pdf) / [FR formulaire de déclaration](https://programminghistorian.org/assets/forms/Droit-d-auteur-et-authorisation-de-publication.pdf) / [PT formulário de declaração](https://programminghistorian.org/assets/forms/Direitos-autorais-e-permissao-para-publicar.pdf)).
 - [ ] Request doi
 - [ ] Add all contributor names to our list of Unique Contributors
+- [ ] Remove outside contributors from ph-submissions
 - [ ] Add lesson slug to our Annual Count of Published Lessons   
 
 Authorial / editorial input to YAML:
@@ -133,6 +134,7 @@ Publisher's sustainability + accessibility actions:
 - [ ] Receipt of translator's copyright agreement ([EN declaration form](https://programminghistorian.org/assets/forms/Authorial-copyright-and-publishing-rights.pdf) / [ES formulario de declaración](https://programminghistorian.org/assets/forms/Derechos-de-autor-y-de-publicacion.pdf) / [FR formulaire de déclaration](https://programminghistorian.org/assets/forms/Droit-d-auteur-et-authorisation-de-publication.pdf) / [PT formulário de declaração](https://programminghistorian.org/assets/forms/Direitos-autorais-e-permissao-para-publicar.pdf)).
 - [ ] Request doi
 - [ ] Add all contributor names to our list of Unique Contributors
+- [ ] Remove outside contributors from ph-submissions
 - [ ] Add lesson slug to our Annual Count of Published Lessons   
 
 Editorial input to YAML:
