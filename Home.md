@@ -54,7 +54,7 @@
 #### Resource Indexes
 [Directory of Open Access Journals](https://github.com/programminghistorian/jekyll/wiki/directory-of-open-access-journals)     
 [DARIAH](https://github.com/programminghistorian/jekyll/wiki/DARIAH)   
-[Florilège](https://github.com/programminghistorian/jekyll/wiki/florilege)   
+[Florilège](https://github.com/programminghistorian/jekyll/wiki/florilège)   
 
 ### Lesson Production and Development   
 [Defining Difficulty](https://github.com/programminghistorian/jekyll/wiki/defining-difficulty)   
