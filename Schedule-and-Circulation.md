@@ -14,7 +14,7 @@ We use the previous issues on the Programming Historian [Canva](https://www.canv
 
 Lesson thumbnails should be replaced with the matching avatar, and the 'read here' logo should be linked to the lesson's DOI.
 
-We name the PDF `YYYY-MM-DD-bulletin-issue-XX.pdf` and upload it to [/assets/bulletin](https://github.com/programminghistorian/jekyll/tree/gh-pages/assets/bulletin).
+We name the PDF `YYYY-MM-DD-bulletin-issue-XX.pdf`, download it to PDF Standard _without_ flattening it, and upload it to [/assets/bulletin](https://github.com/programminghistorian/jekyll/tree/gh-pages/assets/bulletin).
 
 #### Markdown
 
@@ -24,16 +24,23 @@ The bottom link to 'download the bulletin as a PDF' should always be linked to t
 
 We name the Markdown file `YYYY-MM-DD-bulletin-issue-XX.md` and upload it to [/_posts](https://github.com/programminghistorian/jekyll/tree/gh-pages/_posts).
 
+## Publication
+
+We open an issue in Jekyll called `Bulletin Issue XX - Month YYYY` in which we make the following commits:
+- Upload the markdown version to [/_posts](https://github.com/programminghistorian/jekyll/tree/gh-pages/_posts)
+- Upload the PDF version to [/assets/bulletin](https://github.com/programminghistorian/jekyll/tree/gh-pages/assets/bulletin)
+- Upload any images used in the markdown version to [/images/blog](https://github.com/programminghistorian/jekyll/tree/gh-pages/images/blog)
+
 
 ## Circulation
 
-We aim to circulate each Bulletin around the following channels:
-- The website's blog page (`.md`)
+Once the blog post is published, we aim to circulate each Bulletin around the following channels:
 - Twitter (link to blog post)
 - Mastodon (link to blog post)
 - Patreon (attach the `.pdf` and link to blog post)
 - LinkedIn (attach the `.pdf` and link to blog post)
-- Email (attach the `.pdf` and link to blog post)
+- Email to the project team (attach the `.pdf` and link to blog post)
+- Email to our IPPs (attach the `.pdf` and link to blog post)
 
-For template announcement posts, see the shared Google Sheets document named `bulletin-announcement-posts` (currently only accessible to our Publishing Manager and Publishing Assistant).
+For template announcement posts, see the `Bulletin` tab in the shared Google Sheets document named `themed-posts` (currently only accessible to our Publishing Manager, Publishing Assistant and Managing Editors).
 
