@@ -44,3 +44,7 @@ Once the blog post is published, we aim to circulate each Bulletin around the fo
 
 For template announcement posts, see the `Bulletin` tab in the shared Google Sheets document named `themed-posts` (currently only accessible to our Publishing Manager, Publishing Assistant and Managing Editors).
 
+One final touch is to mention it in our email signature, and linking to the tinyurl of the most recent issue: 
+
+- Have you read the latest issue of our new quarterly `[Bulletin // Boletín // Bulletin // Boletim](http://tinyurl.com/bulletin-issue-XX)`?
+
