@@ -116,6 +116,9 @@ These guidelines are based on a key understanding that we want our readers to be
 {
   "cells": [
 ```
+
+> **Remember to change the `lesson-slug` placeholder in the link!
+
 - If the code appears different in a particular notebook, we may need to experiment with the positioning of the Button code. In all cases, it can be helpful to paste the code into a [JSON validator](https://jsonlint.com/) to ensure everything is formatted correctly.
 - The notebook can then be committed to `/assets/lesson-slug` alongside any other assets (as part of the work that the Publishing Assistant and Publishing Manager do to process new lesson materials)
 - Links to the notebook within draft lessons will take the form: `https://github.com/programminghistorian/ph-submissions/blob/gh-pages/assets/lesson-slug/lesson-slug.ipynb`
