@@ -82,49 +82,46 @@ Sub-directories should be named to match the lesson-file-name (`slug:`) exactly.
 
 [/assets](https://github.com/programminghistorian/ph-submissions/tree/gh-pages/assets)
 
-**Codebooks**
+**Notebooks**
 
-Codebooks associated with lessons are hosted within our infrastructure so that we can manage them as assets and ensure their sustainability.
+Notebooks associated with lessons are hosted within our infrastructure so that we can manage them as assets and ensure their sustainability.
 
-To support this, we’ve developed some guidelines for authors who choose to integrate codebooks in their lessons. Our aim is to support maintenance, future translatability, and flexible usability. 
+To support this, we’ve developed some guidelines for authors who choose to integrate notebooks in their lessons. Our aim is to ensure effective maintenance, future translatability, and flexible usability. 
 
-The guidelines are based on a key understanding that we want our readers to be able to make the choice to work in Google Colab, work in their preferred alternative cloud-based development environment, or opt to run the code locally.
+These guidelines are based on a key understanding that we want our readers to be able to make the choice to work either in Google Colab, in their preferred alternative cloud-based development environment, or opt to run the code locally.
 
-**If authors provide codebooks to accompany their lesson, we ask that:**
-- Codebooks consist of the code + line comments only
-- Headings and subheadings mirror those of the lesson to support readers' navigation
-- Codebooks do not extend or replicate commentary from the lesson
+**If authors provide notebooks to accompany their lesson, we ask that:**
+- Notebooks consist of the code + line comments only
+- Headings and subheadings mirror those of the lesson, to support readers' navigation
+- Notebooks do not replicate nor extend commentary from the lesson
 
-**Notes on Codebooks in ph-submissions:**
-- Hosted in our organisational Colab, which is part of our Google Workspace 
-- Uploaded to Colab + linked directly to ph-submissions in Phase 1 Submission (The Publishing Assistant and Publishing Manager fully coordinate this as part of the work done to process new lesson materials)
-- Located in `/assets/lesson-slug` alongside any other assets (as part of the work that the Publishing Assistant and Publishing Manager do to process new lesson materials)
-- Links to the asset within draft lessons will take the form: `https://github.com/programminghistorian/ph-submissions/blob/gh-pages/assets/lesson-slug/lesson-slug.ipynb`
-
-**How to Link a Codebook in Colab to GitHub:**
-
->- File > Save a Copy in GitHub  
->- Enter the following into the dialogue box:  
->  
->- Repository:  
->`programminghistorian/ph-submissions`  
->  
->- Branch:  
->`gh-pages`  
->
->- File path:  
->`assets/lesson-slug/lesson-slug.ipynb`   
->
->- Commit message:  
->`Create lesson-slug.ipynb`  
->
->- Include a link to Colaboratory:  
->`[YES]` 
+**Notebooks in ph-submissions:**
+- Authors may share with us an `.ipynb` file or a link to the notebook in Google Colab. If the latter, we download it from Google Colab as an `.ipynb` file. 
+- We upload this file to the lesson's assets folder by copy and pasting the raw code from a local IDE (VSCode, Atom...). 
+- Before committing this first upload, we add a snippet of code which will generate the `Open in Colab` button at the top of the file:
+```
+{
+   "cell_type": "markdown",
+   "metadata": {
+    "colab_type": "text",
+    "id": "view-in-github"
+   },
+   "source": [
+    "<a href=\"https://colab.research.google.com/github/programminghistorian/ph-submissions/blob/gh-pages/assets/lesson-slug/lesson-slug.ipynb\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+   ]
+  },
+```
+The snippet of code above should be pasted in directly after the first two lines of raw code of the original notebook, which should look like this:
+```
+{
+  "cells": [
+```
+- This notebook can then be committed to `/assets/lesson-slug` alongside any other assets (as part of the work that the Publishing Assistant and Publishing Manager do to process new lesson materials)
+- Links to the notebook within draft lessons will take the form: `https://github.com/programminghistorian/ph-submissions/blob/gh-pages/assets/lesson-slug/lesson-slug.ipynb`
 
 
-**Notes on codebooks in Jekyll:**
-- Uploaded to `/assets/lesson-slug` in a PR that precedes the PR to publish the lesson. This is important, because we want to be able to include a live link to the rendered file in the lesson.
-- Rendered using https://nbviewer.org/ 
-- Links to the asset within published lessons will take the form:`https://nbviewer.org/github/programminghistorian/jekyll/blob/gh-pages/assets/lesson-slug/lesson-slug.ipynb`
+**Notebooks in Jekyll:**
+- Uploaded to `/assets/lesson-slug` in a PR that precedes the PR to publish the lesson. This is important, because we want to be able to include an external, live link to the file in the lesson: so the notebook must already be published.
+- This link is rendered using <https://nbviewer.org/>: links to the asset within published lessons will take the form:`https://nbviewer.org/github/programminghistorian/jekyll/blob/gh-pages/assets/lesson-slug/lesson-slug.ipynb`
 
 --
