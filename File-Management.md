@@ -96,7 +96,7 @@ These guidelines are based on a key understanding that we want our readers to be
 - Notebooks do not replicate nor extend commentary from the lesson
 
 **Notebooks in ph-submissions:**
-- Authors may share with us an `.ipynb` file or a link to their notebook in Google Colab. If the latter, we download it from Google Colab as an `.ipynb` file. 
+- Authors may share with us an `.ipynb` file or a link to their notebook in Google Colab. If the latter, we download it from Google Colab as an `.ipynb` file. **Authors should ensure they have cleared all cell outputs before preparing their file.** 
 - We upload this file to the lesson's assets folder by copy and pasting the raw code from a local IDE (VSCode, Atom...). 
 - Before committing this first upload, we insert a snippet of code which will generate the `Open in Colab` button at the top of the file:
 ```
@@ -119,6 +119,11 @@ These guidelines are based on a key understanding that we want our readers to be
 - If the code appears different in a particular notebook, we may need to experiment with the position of the Button code.
 - The notebook can then be committed to `/assets/lesson-slug` alongside any other assets (as part of the work that the Publishing Assistant and Publishing Manager do to process new lesson materials)
 - Links to the notebook within draft lessons will take the form: `https://github.com/programminghistorian/ph-submissions/blob/gh-pages/assets/lesson-slug/lesson-slug.ipynb`
+
+**Editing notebooks in ph-submissions**
+- Although it's possible to edit the notebooks' raw code directly in GitHub by clicking **Edit File** (or the pen icon), this is not intuitive or easily navigable. This option should be reserved for small changes that can be searched through using `control + F` (e.g. typos, single words, etc.).
+- For complex edits, authors are encouraged to either download the `.ipynb` file from the assets or click the `Open in Colab` button, make their changes in their preferred environment, and send a new copy of the `.ipynb` file to the Publishing Assistant via email.
+- The Publishing Assistant can upload the new file by copy and pasting the raw code: this will ensure the changes are visible through GitHub's 'rich diff' function. 
 
 
 **Notebooks in Jekyll:**
