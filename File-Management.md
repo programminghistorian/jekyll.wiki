@@ -111,13 +111,18 @@ These guidelines are based on a key understanding that we want our readers to be
    ]
   },
 ```
+
+<div class="alert alert-warning">
+Remember to change the <code>lesson-slug<\code> placeholder in the link!
+</div>
+
+> **Remember to change the `lesson-slug` placeholder in the link!**
+
 - The snippet of code above should be pasted in directly after the first two lines of raw code of the original notebook, which should look like this:
 ```
 {
   "cells": [
 ```
-
-> **Remember to change the `lesson-slug` placeholder in the link!
 
 - If the code appears different in a particular notebook, we may need to experiment with the positioning of the Button code. In all cases, it can be helpful to paste the code into a [JSON validator](https://jsonlint.com/) to ensure everything is formatted correctly.
 - The notebook can then be committed to `/assets/lesson-slug` alongside any other assets (as part of the work that the Publishing Assistant and Publishing Manager do to process new lesson materials)
