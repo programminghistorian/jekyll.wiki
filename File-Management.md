@@ -96,9 +96,9 @@ These guidelines are based on a key understanding that we want our readers to be
 - Notebooks do not replicate nor extend commentary from the lesson
 
 **Notebooks in ph-submissions:**
-- Authors may share with us an `.ipynb` file or a link to the notebook in Google Colab. If the latter, we download it from Google Colab as an `.ipynb` file. 
+- Authors may share with us an `.ipynb` file or a link to their notebook in Google Colab. If the latter, we download it from Google Colab as an `.ipynb` file. 
 - We upload this file to the lesson's assets folder by copy and pasting the raw code from a local IDE (VSCode, Atom...). 
-- Before committing this first upload, we add a snippet of code which will generate the `Open in Colab` button at the top of the file:
+- Before committing this first upload, we insert a snippet of code which will generate the `Open in Colab` button at the top of the file:
 ```
 {
    "cell_type": "markdown",
@@ -111,17 +111,18 @@ These guidelines are based on a key understanding that we want our readers to be
    ]
   },
 ```
-The snippet of code above should be pasted in directly after the first two lines of raw code of the original notebook, which should look like this:
+- The snippet of code above should be pasted in directly after the first two lines of raw code of the original notebook, which should look like this:
 ```
 {
   "cells": [
 ```
-- This notebook can then be committed to `/assets/lesson-slug` alongside any other assets (as part of the work that the Publishing Assistant and Publishing Manager do to process new lesson materials)
+- If the code appears different in a particular notebook, we may need to experiment with the position of the Button code.
+- The notebook can then be committed to `/assets/lesson-slug` alongside any other assets (as part of the work that the Publishing Assistant and Publishing Manager do to process new lesson materials)
 - Links to the notebook within draft lessons will take the form: `https://github.com/programminghistorian/ph-submissions/blob/gh-pages/assets/lesson-slug/lesson-slug.ipynb`
 
 
 **Notebooks in Jekyll:**
-- Uploaded to `/assets/lesson-slug` in a PR that precedes the PR to publish the lesson. This is important, because we want to be able to include an external, live link to the file in the lesson: so the notebook must already be published.
+- The `.ipynb` file is uploaded to `/assets/lesson-slug` in a PR that precedes the PR to publish the lesson. This is important, because we want to be able to include an external, live link to the file in the lesson: so the notebook must already be published before that build.
 - This link is rendered using <https://nbviewer.org/>: links to the asset within published lessons will take the form:`https://nbviewer.org/github/programminghistorian/jekyll/blob/gh-pages/assets/lesson-slug/lesson-slug.ipynb`
 
 --
