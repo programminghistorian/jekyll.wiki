@@ -111,11 +111,6 @@ These guidelines are based on a key understanding that we want our readers to be
    ]
   },
 ```
-
-<div class="alert alert-warning">
-Remember to change the <code>lesson-slug<\code> placeholder in the link!
-</div>
-
 > **Remember to change the `lesson-slug` placeholder in the link!**
 
 - The snippet of code above should be pasted in directly after the first two lines of raw code of the original notebook, which should look like this:
