@@ -130,7 +130,8 @@ These guidelines are based on a key understanding that we want our readers to be
 
 
 **Notebooks in Jekyll:**
-- The `.ipynb` file is uploaded to `/assets/lesson-slug` in a PR that precedes the PR to publish the lesson. This is important, because we want to be able to include an external, live link to the file in the lesson: so the notebook must already be published before that build.
-- This link is rendered using <https://nbviewer.org/>: links to the asset within published lessons will take the form:`https://nbviewer.org/github/programminghistorian/jekyll/blob/gh-pages/assets/lesson-slug/lesson-slug.ipynb`
+- The `.ipynb` file is uploaded to `/assets/lesson-slug` in a PR that precedes the PR to publish the lesson. This is important, because we want to be able to include an external, live link to this file in the lesson: so the notebook must already be published before that build. 
+- During this first PR, the link in the `Open in Colab` button must be edited slightly to replace `ph-submissions` with `jekyll`.
+- The live link is rendered using <https://nbviewer.org/>: links to the notebook within published lessons will take the form:`https://nbviewer.org/github/programminghistorian/jekyll/blob/gh-pages/assets/lesson-slug/lesson-slug.ipynb`. This must be edited throughout the lesson during the second PR to publish the lesson and its other associated files.
 
 --
