@@ -36,10 +36,12 @@ The next step is to log into the [DARIAH-Campus CMS](https://campus.dariah.eu/ad
 - Abstract: Lesson abstract as provided in the Resource Proposal form
 - Contents: Toggle to 'Markdown'. First, write a longer introduction to the lesson, using the lesson abstract, introduction, and sometimes conclusion. Follow this with:
 ```
-Reviewed by:    
-- Forename Surname (OR)
-[- Forename Surname (TR)
-Translated by:    
+#### Reviewed by:    
+- Forename Surname 
+- Forename Surname 
+[##### Translated by:    
+- Forename Surname
+#### Translation reviewed by:
 - Forename Surname] 
 ```
 Then, insert the heading ## Learning Outcomes in markdown, and follow with the Learning Outcomes as provided in the Resource Proposal form.
