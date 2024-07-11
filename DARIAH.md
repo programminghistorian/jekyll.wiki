@@ -25,7 +25,7 @@ The next step is to log into the [DARIAH-Campus CMS](https://campus.dariah.eu/ad
 - Title: [Full title]
 - Short title (optional): Leave blank
 - Language: English
-- Publication Date: Date of publication of the lesson/translation
+- Publication Date: Set to [Now]
 - Version: 1.0.0
 - Authors: Type in their first name and select the correct name from the list
 - Editors: Type in their first name and select the correct name from the list. If the lesson is a translation, also include the translation-editors' names
