@@ -46,6 +46,8 @@ A preview of the lesson:
 
 ## Español
 
+[AJUSTAR LAS ORACIONES SI HAY UN SOLO REVISOR]
+
 ```
 ### Revisión por pares en abierto
 
