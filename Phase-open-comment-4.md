@@ -47,15 +47,15 @@ A preview of the lesson:
 ## Español
 
 ```
-### Open Peer Review
+### Revisión por pares en abierto
 
-During Phases 2 and 3, I provided initial feedback on this lesson /  translation, then worked with @author / @translator to complete a first round of revisions.
+Durante las Fases 2 y 3, proporcioné comentarios iniciales sobre esta lección/traducción y trabajé con @autor/@traductor para completar una primera ronda de revisiones.
 
-In **Phase 4 Open Peer Review**, we invite feedback from others in our community.
+En la **Fase 4 de revisión por pares en abierto**, invitamos a otros miembros de nuestra comunidad a ofrecer comentarios. 
 
-**Welcome** Reviewer1Forename Reviewer1Surname @Reviewer and Reviewer2Forename Reviewer2Surname @Reviewer. By participating in this peer review process, you are contributing to the creation of a useful and sustainable technical resource for the whole community. **Thank you**.
+**Bienvenido/a** NombreRevisor1 ApellidosRevisor1 @Revisor y @NombreRevisor2 ApellidosRevisor2 @Revisor. Al participar en este proceso de revisión por pares, están contribuyendo a la creación de un recurso técnico útil y sostenible para toda la comunidad. **¡Gracias!**
 
-Please read the lesson/translation, test the code, and post your review as a comment in this issue by Month DD [60 DAYS BY DEFAULT BUT LONGER IF AGREED WITH EDITOR].
+Por favor, lea la lección/traducción, pruebe el código o aplicación y publique su reseña como un comentario en este ticket antes de DÍA del MES [60 DÍAS POR DEFECTO PERO MÁS EN ACUERDO CON EL EDITOR].
 
 Guía para revisores:
 - <https://programminghistorian.org/es/guia-para-revisores>
@@ -65,11 +65,11 @@ La vista previa de la lección:
 - <https://programminghistorian.github.io/ph-submissions/es/borradores/traducciones/lesson-slug>
 
 --
-**Notes**:
+**Notas**:
 
-- All participants in this discussion are advised to read and be guided by our shared [Code of Conduct](https://github.com/programminghistorian/jekyll?tab=coc-ov-file).
-- Members of the wider community may also choose to contribute reviews.
-- All participants must adhere to our anti-harassment policy:
+- Se recomienda a todos los participantes en esta discusión leer y guiarse por nuestro [Código de conducta] (https://github.com/programminghistorian/jekyll?tab=coc-ov-file).
+- Los miembros de la comunidad en general también pueden contribuir con reseñas.
+- Todos los participantes deben cumplir con nuestra política contra el acoso:
 
 >#### Política contra el acoso
 >En esta sección encontrarás una declaración de los principios que deben regir _Programming Historian en español_; también ofrece una pauta sobre el tono y el estilo que debiera predominar en todos los intercambios que tienen lugar en nuestros foros entre traductores, autores, revisores y editores.
