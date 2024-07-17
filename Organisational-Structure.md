@@ -26,7 +26,7 @@ Adam Crymble
 Zoe LeBlanc (Technical Advisor)  
 Sofia Papastamkou. 
 Jessica Parr  
-Riva Quiroga. 
+Riva Quiroga  
 Anna-Maria Sichani  
 
 
