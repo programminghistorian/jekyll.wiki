@@ -24,7 +24,7 @@ Adam Crymble
 
 **Board of Trustees**  
 Zoe LeBlanc (Technical Advisor)  
-Sofia Papastamkou. 
+Sofia Papastamkou  
 Jessica Parr  
 Riva Quiroga  
 Anna-Maria Sichani  
