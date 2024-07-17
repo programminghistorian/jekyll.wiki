@@ -57,7 +57,7 @@ ORCID ID:
 - [ ] Yes
 - [ ] No
 
-4. Could we contact you about your availability to participate in future rounds of peer review? If 'Yes', we will hold your details on our records. If 'No', we will delete your details 3 months after receiving this form.
+4. Could we contact you about your availability to participate in future rounds of peer review? If 'Yes', we will hold your details on our records. If 'No', we will delete your details 12 months after receiving this form.
 
 - [ ] Yes
 - [ ] No
