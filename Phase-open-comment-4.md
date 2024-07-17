@@ -55,7 +55,7 @@ En la **Fase 4 de revisión por pares en abierto**, invitamos a otros miembros d
 
 **Bienvenido/a** NombreRevisor1 ApellidosRevisor1 @Revisor y @NombreRevisor2 ApellidosRevisor2 @Revisor. Al participar en este proceso de revisión por pares, están contribuyendo a la creación de un recurso técnico útil y sostenible para toda la comunidad. **¡Gracias!**
 
-Por favor, lea la lección/traducción, pruebe el código o aplicación y publique su reseña como un comentario en este ticket antes de DÍA del MES [60 DÍAS POR DEFECTO PERO MÁS EN ACUERDO CON EL EDITOR].
+Por favor, lean la lección/traducción, prueben el código o aplicación y publiquen su reseña como un comentario en este ticket antes de DÍA del MES [60 DÍAS POR DEFECTO PERO MÁS EN ACUERDO CON EL EDITOR].
 
 Guía para revisores:
 - <https://programminghistorian.org/es/guia-para-revisores>
