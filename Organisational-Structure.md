@@ -9,8 +9,7 @@ Contents of this page:
 
 ---
 
-
-![Screenshot 2024-03-28 at 00 37 19](https://github.com/programminghistorian/jekyll/assets/87070441/ab601185-664a-483f-b90e-950845623b7f)
+![Screenshot 2024-07-17 at 18 44 07](https://github.com/user-attachments/assets/c62a60ff-ce46-4d1a-a95e-52f2651845a1)
 
 
 ### Publisher: ProgHist Ltd
@@ -18,16 +17,16 @@ Contents of this page:
 ---
 
 **Chair of Trustees**  
-Sofia Papastamkou
+James Baker (Finance Manager) 
 
 **Deputy Chair of Trustees**  
-Riva Quiroga
+Adam Crymble
 
 **Board of Trustees**  
-James Baker (Finance Manager)  
-Adam Crymble   
 Zoe LeBlanc (Technical Advisor)  
+Sofia Papastamkou. 
 Jessica Parr  
+Riva Quiroga. 
 Anna-Maria Sichani  
 
 
