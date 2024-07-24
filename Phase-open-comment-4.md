@@ -34,7 +34,7 @@ A preview of the lesson:
 --
 **Notes**:
 
-- All participants in this discussion are advised to read and be guided by our shared [Code of Conduct](https://github.com/programminghistorian/jekyll?tab=coc-ov-file).
+- All participants in this discussion are advised to read and be guided by our shared [Code of Conduct](https://github.com/programminghistorian/jekyll/blob/gh-pages/CODE_OF_CONDUCT.md).
 - Members of the wider community may also choose to contribute reviews.
 - All participants must adhere to our anti-harassment policy:
 
@@ -69,7 +69,7 @@ La vista previa de la lección:
 --
 **Notas**:
 
-- Se recomienda a todos los participantes en esta discusión leer y guiarse por nuestro [Código de conducta] (https://github.com/programminghistorian/jekyll?tab=coc-ov-file).
+- Se recomienda a todos los participantes en esta discusión leer y guiarse por nuestro [Código de conducta] (https://github.com/programminghistorian/jekyll/blob/gh-pages/CODE_OF_CONDUCT.md).
 - Los miembros de la comunidad en general también pueden contribuir con reseñas.
 - Todos los participantes deben cumplir con nuestra política contra el acoso:
 
@@ -82,15 +82,15 @@ La vista previa de la lección:
 ## Français
 
 ```
-### Open Peer Review
+### Evaluation ouverte par les pairs
 
-During Phases 2 and 3, I provided initial feedback on this lesson /  translation, then worked with @author / @translator to complete a first round of revisions.
+Au cours des phases 2 et 3, j'ai donné mes impressions et commentaires à propos de cette leçon / traduction, puis j'ai collaboré avec @auteur / @traducteur pour effectuer une première série de révisions.
 
-In **Phase 4 Open Peer Review**, we invite feedback from others in our community.
+Lors de la **Phase 4 : évaluation ouverte par les pairs**, nous invitons d'autres membres de notre communauté à nous faire part de leurs commentaires.
 
-**Welcome** Reviewer1Forename Reviewer1Surname @Reviewer and Reviewer2Forename Reviewer2Surname @Reviewer. By participating in this peer review process, you are contributing to the creation of a useful and sustainable technical resource for the whole community. **Thank you**.
+**Bienvenue** à Evaluateur1Prénom Surnom @Evaluateur et  Evaluateur2Prénom Surnom @Evaluateur. En participant à ce processus d'évaluation par les pairs, vous contribuez à la création d'une ressource technique utile et durable pour l'ensemble de la communauté. **Merci**.
 
-Please read the lesson/translation, test the code, and post your review as a comment in this issue by Month DD [60 DAYS BY DEFAULT BUT LONGER IF AGREED WITH EDITOR].
+Veuillez lire la leçon/traduction, tester le code et publier votre évaluation sous forme de commentaire dans ce ticket avant le JJ MOIS [60 JOURS PAR DÉFAUT, MAIS PLUS LONG SI CONVENU AVEC L'ÉDITEUR].
 
 Consignes aux évaluateurs et évaluatrices:
 - <https://programminghistorian.org/fr/consignes-evaluateurs>
@@ -102,9 +102,9 @@ L’aperçu de la leçon:
 --
 **Notes**:
 
-- All participants in this discussion are advised to read and be guided by our shared [Code of Conduct](https://github.com/programminghistorian/jekyll?tab=coc-ov-file).
-- Members of the wider community may also choose to contribute reviews.
-- All participants must adhere to our anti-harassment policy:
+- Nous recommandons à tous les participants à cette discussion de lire et suivre notre [Code de Conduite](https://github.com/programminghistorian/jekyll/blob/gh-pages/CODE_OF_CONDUCT.md).
+- Les membres de la communauté au sens large peuvent également choisir de soumettre une évaluation.
+- Tous les participants doivent adhérer à notre politique contre le harcèlement :
 
 >#### Politique contre le harcèlement
 >Vous trouverez ci-dessous les principes du _Programming Historian en français_ qui doivent inspirer les échanges entre évaluateurs et évaluatrices, auteur(e)s, rédacteurs et rédactrices, ainsi que toute personne contribuant à nos forums publics.
@@ -135,7 +135,7 @@ A pré-visualização da lição:
 --
 **Notes**:
 
-- All participants in this discussion are advised to read and be guided by our shared [Code of Conduct](https://github.com/programminghistorian/jekyll?tab=coc-ov-file).
+- All participants in this discussion are advised to read and be guided by our shared [Code of Conduct](https://github.com/programminghistorian/jekyll/blob/gh-pages/CODE_OF_CONDUCT.md).
 - Members of the wider community may also choose to contribute reviews.
 - All participants must adhere to our anti-harassment policy:
 
