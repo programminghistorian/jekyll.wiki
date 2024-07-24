@@ -84,13 +84,13 @@ La vista previa de la lección:
 ```
 ### Evaluation ouverte par les pairs
 
-Au cours des phases 2 et 3, j'ai donné mes impressions et commentaires à propos de cette leçon / traduction, puis j'ai collaboré avec @auteur / @traducteur pour effectuer une première série de révisions.
+Au cours des phases 2 et 3, j'ai pu donner un premier retour sur cette leçon / traduction, puis j'ai collaboré avec @auteur / @traducteur pour effectuer une première série de révisions.
 
 Lors de la **Phase 4 : évaluation ouverte par les pairs**, nous invitons d'autres membres de notre communauté à nous faire part de leurs commentaires.
 
 **Bienvenue** à Evaluateur1Prénom Surnom @Evaluateur et  Evaluateur2Prénom Surnom @Evaluateur. En participant à ce processus d'évaluation par les pairs, vous contribuez à la création d'une ressource technique utile et durable pour l'ensemble de la communauté. **Merci**.
 
-Veuillez lire la leçon/traduction, tester le code et publier votre évaluation sous forme de commentaire dans ce ticket avant le JJ MOIS [60 JOURS PAR DÉFAUT, MAIS PLUS LONG SI CONVENU AVEC L'ÉDITEUR].
+Veuillez lire la LEÇON/TRADUCTION, tester le code et publier votre évaluation sous forme de commentaire dans ce ticket avant le JJ MOIS [60 JOURS PAR DÉFAUT, MAIS PLUS LONG SI CONVENU AVEC L'ÉDITEUR].
 
 Consignes aux évaluateurs et évaluatrices:
 - <https://programminghistorian.org/fr/consignes-evaluateurs>
