@@ -26,9 +26,9 @@ The copyediting stage must happen when and only when these two comments have bee
 - The [pre-copyediting announcement comment](https://github.com/programminghistorian/jekyll/wiki/copyedit-comments#pre-copyedit-comment) asking authors not to touch the original file anymore
 
 These are the steps to copyedit a lesson in GitHub:
-1. Open a branch from `gh-pages` in the `ph-submissions` repository called `copyedit-lesson-slug`. The lesson slug can be found in the links to the lesson files, which are usually in one of the first comments of the related issue.
-2. Open the lesson preview (<http://programminghistorian.github.io/ph-submissions/en/drafts/originals/lesson-slug>) and read it once fully, making note of things that come to mind (general mistakes, feeling of structure, obvious issues, etc.)
-3. Within the copyedit branch, navigate to the `.md` file containing the lesson text.
+1. Open a branch from `gh-pages` in the `ph-submissions` repository called `copyedit-lesson-slug`. The lesson slug can be found in the links to the lesson files, which are usually in one of the first comments posted in the related issue.
+2. Open the lesson preview (<http://programminghistorian.github.io/ph-submissions/en/drafts/originals/lesson-slug>) and read it once fully, making note of things that come to mind (general mistakes, feeling of structure, obvious issues, etc.).
+3. Within the copyedit branch, navigate to the `lesson-slug.md` file containing the lesson text.
 4. Then, work through the lesson, as many times as needed. This may require combing through it fully 2 or even 3 times, because it is easier to get a better sense of the lesson as a whole by the second read. This is especially true for understanding how well the structure flows, or how concepts are introduced, then built upon later. Reading to the end of the lesson multiple times may help the copyeditor to better clarify some of the more obscure passages, as they will have gained a deeper understanding of what the author is truly aiming to express.
 5. Make notes as you work through the lesson, to remember what issues need to be flagged or addressed. Notes are helpful when making big changes (structure, strong editorial choices), or when there are questions that cannot be resolved without the author's input.
 6. Once all the changes are committed, create a PR and use the comment templates from the Wiki:
