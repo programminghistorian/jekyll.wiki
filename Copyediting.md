@@ -36,11 +36,11 @@ These are the steps to copyedit a lesson in GitHub:
 ```
 I've now prepared my copyedits for [EN_ES_FR_PT/lesson-slug], represented in Issue #XXX.
 ```
-- **If you made any substantial changes you want to point to specifically, or if you need the author's input about anything:** Under **Files Changed**, click on the small blue `+` sign in front of the relevant line (on the green side). Use the comment space to explain what change you made and why (or ask a question), then click _Add single comment_ (NOT _Start review_).
+- **If you made any substantial changes you want to point to specifically, or if you need the author's input about anything:** Under **Files Changed**, click on the small blue `+` sign in front of the relevant line (on the green side). Use the comment space to explain what change you made and why (or ask a question), then click _Add single comment_ (NOT _Start a review_).
 - In the PR's **Conversation** tab, post the [Pull Request comment](https://github.com/programminghistorian/jekyll/wiki/Copyedit-comments#pull-request-comment) and adjust the placeholders as needed. This will involve taking a screenshot of the _Edit File_ button under **Files Changed** (new screenshot for every lesson).
-- Request the author's review for the Pull Request by clicking (or searching for) their GitHub username under **Reviewers**
+- Request the author's review for the Pull Request by clicking (or searching for) their GitHub username under **Reviewers**.
 - In the lesson's issue, post the [Issue comment](https://github.com/programminghistorian/jekyll/wiki/Copyedit-comments#issue-comment) to let all the contributors know that the copyedits are ready for their review.
-- The author and editor may simply accept all the changes immediately, or they may engage in some back and forth to solve certain issue, before the Pull Request is ready to be merged.
+- The author and editor may simply accept all the changes immediately, or they may engage in some back and forth to solve certain issues, before the Pull Request is ready to be merged.
 
 ## Considerations when Copyediting
 
