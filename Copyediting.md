@@ -51,9 +51,9 @@ I've now prepared my copyedits for [EN_ES_FR_PT/lesson-slug], represented in Iss
     - the endnotes and/or bibliography, when present
     - the in-line comments in the code blocks (starting with a hashtag)
 
- - Focus on making sure that the lesson is well-written and pleasant to read. It's important to keep the language clear, lucid and correct. For this, it is best to prioritise short sentences and straight-forward instructions. It can be helpful to break down long sentences, and remove unessential words, sentences or even whole paragraphs! Sometimes, paragraphs work better as bullet points, or numbered lists. Copyediting may even involve adding a sentence or two for further clarification, especially when steps are too vague. If there are difficult technical terms that are not explained, you can embed links to the relevant Wikipedia pages (if it exists).
+ - Focus on making sure that the lesson is well-written and pleasant to read. It's important to keep the language clear, lucid and correct. For this, it is best to prioritise short sentences and straightforward instructions. It can be helpful to break down long sentences, and remove unessential words, sentences or even whole paragraphs! Sometimes, paragraphs work better as bullet points, or numbered lists. Copyediting may even involve adding a sentence or two for further clarification, especially when steps are too vague. If there are difficult technical terms that are not explained, you can embed links to a relevant Wikipedia page (if it exists).
 
-- Ensure that the sign-posting is accurate and sufficient throughout the lesson:
+- Ensure that the signposting is accurate and sufficient throughout the lesson:
     - Consecutive steps are numbered or introduced in a clear, coherent way.
     - Where the author refers to another section in the lesson, ensure they are linking to it using `[Section Name](#section-name)`; check the section actually exists; and check that the information they are referring to is actually found within. (Sometimes, headings may have been renamed or removed.).
     - We cannot link directly to figures in the lesson, but you should make sure that any mention of a figure includes its number. For example: "as seen in Figure 4 above [...]". Take this opportunity to also ensure that the image does clearly show what is being discussed.
