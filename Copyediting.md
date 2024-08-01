@@ -42,7 +42,7 @@ I've now prepared my copyedits for [EN_ES_FR_PT/lesson-slug], represented in Iss
 - In the lesson's issue, post the [Issue comment](https://github.com/programminghistorian/jekyll/wiki/Copyedit-comments#issue-comment) to let all the contributors know that the copyedits are ready for their review.
 - The author and editor may simply accept all the changes immediately, or they may engage in some back and forth to solve certain issues, before the Pull Request is ready to be merged.
 
-## Considerations when Copyediting
+## Important Considerations
 
 - Check the spelling, punctuation and grammar in all of the lesson text. This includes:
     - the lesson body
