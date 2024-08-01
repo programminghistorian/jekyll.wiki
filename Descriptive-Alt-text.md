@@ -22,6 +22,8 @@ What Amy Cesal's guide achieves which we think is important, is prompting an aut
 - It is not necessary to describe the visual attributes of the graph (colour, shading, line-style etc.) unless there is an explicit need
 - Often, data shown in a graph can be converted into accessible tables
 
+For general images, [Harvard's guidance](https://accessibility.huit.harvard.edu/describe-content-images) notes some useful ideas. A key point is to keep descriptions simple, and adapt them to the context and purpose for which the image is being included.
+
 
 ### Template comment to guide authors
 
