@@ -31,12 +31,12 @@ These are the steps to copyedit a lesson in GitHub:
 3. Within the copyedit branch, navigate to the `lesson-slug.md` file containing the lesson text.
 4. Then, work through the lesson, as many times as needed. This may require combing through it fully 2 or even 3 times, because it is easier to get a better sense of the lesson as a whole by the second read. This is especially true for understanding how well the structure flows, or how concepts are introduced, then built upon later. Reading to the end of the lesson multiple times may help the copyeditor to better clarify some of the more obscure passages, as they will have gained a deeper understanding of what the author is truly aiming to express.
 5. Make notes as you work through the lesson, to remember what issues need to be flagged or addressed. Notes are helpful when making big changes (structure, strong editorial choices), or when there are questions that cannot be resolved without the author's input.
-6. Once all the changes are committed, create a Pull Request and prepare with the following steps:
+6. Once all the changes are committed, create a Pull Request and prepare the following steps:
 - The description should read something like this: 
 ```
 I've now prepared my copyedits for [EN_ES_FR_PT/lesson-slug], represented in Issue #XXX.
 ```
-- **If you made any substantial changes you want to point to specifically, or if need the author's input about anything:** Under **Files Changed**, click on the small blue `+` sign in front of the relevant line (on the green side). Use the comment space to explain what change you made and why (or ask a question), then click _Add single comment_ (NOT _Start review_).
+- **If you made any substantial changes you want to point to specifically, or if you need the author's input about anything:** Under **Files Changed**, click on the small blue `+` sign in front of the relevant line (on the green side). Use the comment space to explain what change you made and why (or ask a question), then click _Add single comment_ (NOT _Start review_).
 - In the PR's **Conversation** tab, post the [Pull Request comment](https://github.com/programminghistorian/jekyll/wiki/Copyedit-comments#pull-request-comment) and adjust the placeholders as needed. This will involve taking a screenshot of the _Edit File_ button under **Files Changed** (new screenshot for every lesson).
 - Request the author's review for the Pull Request by clicking (or searching for) their GitHub username under **Reviewers**
 - In the lesson's issue, post the [Issue comment](https://github.com/programminghistorian/jekyll/wiki/Copyedit-comments#issue-comment) to let all the contributors know that the copyedits are ready for their review.
