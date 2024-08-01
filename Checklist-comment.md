@@ -14,7 +14,7 @@ Contents of this page:
 The following can be used as a template for our sustainability + accessibility checklist (original lessons):
 
 ```
-Hello @Managaing-Editor,
+Hello @Managing-Editor,
 
 This lesson's sustainability + accessibility checks are in progress.
 
