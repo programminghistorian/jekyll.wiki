@@ -48,9 +48,9 @@ I've now prepared my copyedits for [EN_ES_FR_PT/lesson-slug], represented in Iss
 - Check the spelling, punctuation and grammar in all of the lesson text. This includes:
     - the lesson body
     - the alt text and captions in the figures' liquid syntax
-    - the abstract and avatar alt text in the YAML header, at the very top
+    - the abstract and avatar alt text (found in the YAML header, which is always at the very top of the page and indicated by two sets of `---` signs)
     - the endnotes and/or bibliography, when present
-    - the in-line comments in the code blocks (starting with a hashtag)
+    - the in-line comments included the code blocks (lines starting with a hashtag `#`)
 
  - Focus on making sure that the lesson is well-written and pleasant to read. It's important to keep the language clear, lucid and correct. For this, it is best to prioritise short sentences and straightforward instructions. It can be helpful to break down long sentences, and remove unessential words, sentences or even whole paragraphs! Sometimes, paragraphs work better as bullet points, or numbered lists. Copyediting may even involve adding a sentence or two for further clarification, especially when steps are too vague. If there are difficult technical terms that are not explained, you can embed links to a relevant Wikipedia page (if it exists).
 
@@ -60,6 +60,7 @@ I've now prepared my copyedits for [EN_ES_FR_PT/lesson-slug], represented in Iss
     - We cannot link directly to figures in the lesson, but you should make sure that any mention of a figure includes its number. For example: "as seen in Figure 4 above [...]". Take this opportunity to also ensure that the image does clearly show what is being discussed.
     - Also check that filenames, website names, tabs, etc. are consistent throughout, as sometimes small mistakes slip through. This involves carefully reading through the lesson as though you were actually following it as a reader, and making notes of pieces of information that are crucial to successfully completing the lesson. 
     - Check that acronyms are introduced in full the first time they are used, then used consistently. An acronym could be reintroduced later down if the lesson uses many acronyms, or if we haven’t encountered it for a long time. 
+    - Be attentive to extended or multi-part numbered lists, which can become confusing for readers to navigate.
 
 - Remember that our lessons are written for a global audience: readers will come from very different cultural backgrounds. Mentions of persons, organisations, or historical details should always come with contextual information. Assume no prior knowledge, even of widely known cultural references (eg, [the Beatles](https://en.wikipedia.org/wiki/The_Beatles)). Use generic terms rather than trademarks (_tissue_ rather than _Kleenex_). Links to [Wikipedia](https://www.wikipedia.org/) should be used liberally to give context where needed. Be aware that historical events often have different names in different countries. Similarly, when referencing places, be specific: does 'south-west' mean Valencia? Canada? Africa? Always write out the full name of the area the first time you use it.
 
