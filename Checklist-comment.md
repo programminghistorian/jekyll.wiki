@@ -104,9 +104,9 @@ Promotion:
 - [ ] Prepare announcement post (using template)
 - [ ] Prepare evergreen posts – @ManagingEditor, could you please provide x2 posts for future promotion via our social media channels? You can add these directly to the `ph-evergreens-twitter-x` spreadsheet that has been shared with you, or email them to me at publishing.assistant[@]programminghistorian.org.
 
-Post-publication tasks:
+Publisher's post-publication tasks:
 - [ ] Add lesson slug to the Annual Count of Published Lessons
-- [ ] Update the Unique Contributors data folder
+- [ ] Update the ph_data folder in the ph-contributors repository 
 ```
 
 
@@ -172,7 +172,7 @@ Promotion:
 - [ ] Prepare announcement post (using template)
 - [ ] Prepare evergreen posts – @ManagingEditor, could you please provide x2 posts for future promotion via our social media channels? You can add these directly to the `ph-evergreens-twitter-x` spreadsheet that has been shared with you, reply in a comment below, or email them to me at publishing.assistant[@]programminghistorian.org.
 
-Post-publication tasks:
+Publisher's post-publication tasks:
 - [ ] Add lesson slug to the Annual Count of Published Lessons
-- [ ] Update the Unique Contributors data folder
+- [ ] Update the ph_data folder in the ph-contributors repository 
 ```
