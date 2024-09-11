@@ -45,6 +45,10 @@ The next step is to log into the [DARIAH-Campus CMS](https://campus.dariah.eu/ad
 - Forename Surname] 
 ```
 Then, insert the heading ## Learning Outcomes in markdown, and follow with the Learning Outcomes as provided in the Resource Proposal form.
+Finally, add this line of code, ensuring you insert the relevant DOI:
+```
+<ExternalResource title="Interested in learning more?" subtitle="Check out this lesson on Programming Historian's website" url="https://doi.org/10.46430/phenXXXX" />
+```
 - Domain: Social Sciences and Humanities
 - Target group: Domain Researchers
 - Content type: Training Module
