@@ -20,7 +20,9 @@ We name the PDF `YYYY-MM-DD-bulletin-issue-XX.pdf`, download it to PDF Standard 
 
 We use the [template](https://github.com/programminghistorian/jekyll/wiki/markdown-template) found on the Wiki. 
 
-The bottom link to 'download the bulletin as a PDF' should always be linked to the relevant PDF uploaded to [/assets/bulletin/](https://github.com/programminghistorian/jekyll/tree/gh-pages/assets/bulletin).
+The bottom link to 'download the bulletin as a PDF' should always be linked to the relevant PDF uploaded to [/assets/bulletin/](https://github.com/programminghistorian/jekyll/tree/gh-pages/assets/bulletin):
+
+`You can also [download this Bulletin](/assets/bulletin/YYYY-MM-DD-bulletin-issue-XX.pdf) as a PDF.`
 
 We name the Markdown file `YYYY-MM-DD-bulletin-issue-XX.md` and upload it to [/_posts](https://github.com/programminghistorian/jekyll/tree/gh-pages/_posts).
 
