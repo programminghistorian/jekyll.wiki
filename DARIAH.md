@@ -1,6 +1,6 @@
 Our lessons by _Programming Historian in English_ from 2022 onwards are indexed by [DARIAH-Campus](https://campus.dariah.eu/sources/page/1). 
 
-We send [quarterly?] updates using their GitHub-based CMS. DARIAH has [their own documentation](https://campus.dariah.eu/docs/using-the-content-management-system) to help with the process. Follow the steps below for more details:
+We send quarterly updates using their GitHub-based CMS. DARIAH has [their own documentation](https://campus.dariah.eu/docs/using-the-content-management-system) to help with the process. Follow the steps below for more details:
 
 1. First, we must [propose a new resource](https://github.com/DARIAH-ERIC/dariah-campus/issues/new?assignees=ttasovac%2CVickyGarnett&labels=new+resource&template=propose_resource.yml&title=%5Bnew+resource%5D%3A+) for each lesson to be added.
 2. Fill in the fields in the following manner:    
