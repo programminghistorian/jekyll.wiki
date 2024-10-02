@@ -19,7 +19,8 @@
 [Handover comment](https://github.com/programminghistorian/jekyll/wiki/Handover-comment)   
 [Closing comment](https://github.com/programminghistorian/jekyll/wiki/Closing-comment)  
 
-#### Mermaid diagram templates  
+#### Phase change templates
+[Opening comment Phase 0](https://github.com/programminghistorian/jekyll/wiki/opening-comment-phase-0)  
 [Phase change comment 1 to 2](https://github.com/programminghistorian/jekyll/wiki/phase-change-comment-1-to-2)  
 [Phase change comment 2 to 3](https://github.com/programminghistorian/jekyll/wiki/phase-change-comment-2-to-3)  
 [Phase change comment 3 to 4](https://github.com/programminghistorian/jekyll/wiki/phase-change-comment-3-to-4)  
