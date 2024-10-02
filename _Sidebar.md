@@ -19,7 +19,8 @@
 - [[Handover comment]]     
 - [[Closing comment]]
 
-#### Mermaid diagram templates
+#### Phase change templates
+- [[Opening comment Phase 0]]
 - [[Phase change comment 1 to 2]]
 - [[Phase change comment 2 to 3]]  
 - [[Phase change comment 3 to 4]] 
