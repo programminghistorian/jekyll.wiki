@@ -183,6 +183,11 @@ partnership-url: /pt/jisc-tna-parceria
 
 ```
 <div class="table-wrapper" markdown="block">
+[LINE BREAK]
+| Table Columns | 
+| ---- |
+| Entries |
+[LINE BREAK]
 </div>
 ```
 
