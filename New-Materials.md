@@ -129,7 +129,11 @@ Code blocks are created with three backticks above ```, and three backticks belo
 [^1]: Note1 Use [Chicago Manual of Style](https://www.chicagomanualofstyle.org/tools_citationguide/citation-guide-1.html) to format endnotes.    
 [^2]: Note2 This [practical guide from the University of York](https://subjectguides.york.ac.uk/referencing-style-guides/chicago) is useful.  
 [^3]: Note3  
-[^4]: Note4
+[^4]: Note4 with bullet points
+    - Bullet 1
+    - Bullet 2
+    - Bullet 3 (indented by 4 spaces)
+
 
 ```
 
