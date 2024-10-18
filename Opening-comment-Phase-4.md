@@ -22,7 +22,7 @@ In **Phase 4 Open Peer Review**, we invite feedback from others in our community
 
 **Welcome** Reviewer1Forename Reviewer1Surname @Reviewer and Reviewer2Forename Reviewer2Surname @Reviewer. By participating in this peer review process, you are contributing to the creation of a useful and sustainable technical resource for the whole community. **Thank you**.
 
-Please read the lesson/translation, test the code, and post your review as a comment in this issue by Month DD [60 DAYS BY DEFAULT BUT LONGER IF AGREED WITH EDITOR].
+Please read the lesson/translation, test the code, and post your review as a comment in this issue by Month DD [30 DAYS BY DEFAULT BUT LONGER IF AGREED WITH EDITOR].
 
 Reviewer Guidelines:
 - <https://programminghistorian.org/en/reviewer-guidelines>
@@ -57,7 +57,7 @@ En la **Fase 4 de revisión por pares en abierto**, invitamos a otros miembros d
 
 **Bienvenido/a** NombreRevisor1 ApellidosRevisor1 @Revisor y @NombreRevisor2 ApellidosRevisor2 @Revisor. Al participar en este proceso de revisión por pares, están contribuyendo a la creación de un recurso técnico útil y sostenible para toda la comunidad. **¡Gracias!**
 
-Por favor, lean la lección/traducción, prueben el código o aplicación y publiquen su reseña como un comentario en este ticket antes de DÍA del MES [60 DÍAS POR DEFECTO PERO MÁS EN ACUERDO CON EL EDITOR].
+Por favor, lean la lección/traducción, prueben el código o aplicación y publiquen su reseña como un comentario en este ticket antes de DÍA del MES [30 DÍAS POR DEFECTO PERO MÁS EN ACUERDO CON EL EDITOR].
 
 Guía para revisores:
 - <https://programminghistorian.org/es/guia-para-revisores>
@@ -90,7 +90,7 @@ Lors de la **Phase 4 : évaluation ouverte par les pairs**, nous invitons d'autr
 
 **Bienvenue** à Evaluateur1Prénom Surnom @Evaluateur et  Evaluateur2Prénom Surnom @Evaluateur. En participant à ce processus d'évaluation par les pairs, vous contribuez à la création d'une ressource technique utile et durable pour l'ensemble de la communauté. **Merci**.
 
-Veuillez lire la LEÇON/TRADUCTION, tester le code et publier votre évaluation sous forme de commentaire dans ce ticket avant le JJ MOIS [60 JOURS PAR DÉFAUT, MAIS PLUS LONG SI CONVENU AVEC L'ÉDITEUR].
+Veuillez lire la LEÇON/TRADUCTION, tester le code et publier votre évaluation sous forme de commentaire dans ce ticket avant le JJ MOIS [30 JOURS PAR DÉFAUT, MAIS PLUS LONG SI CONVENU AVEC L'ÉDITEUR].
 
 Consignes aux évaluateurs et évaluatrices:
 - <https://programminghistorian.org/fr/consignes-evaluateurs>
@@ -123,7 +123,7 @@ In **Phase 4 Open Peer Review**, we invite feedback from others in our community
 
 **Welcome** Reviewer1Forename Reviewer1Surname @Reviewer and Reviewer2Forename Reviewer2Surname @Reviewer. By participating in this peer review process, you are contributing to the creation of a useful and sustainable technical resource for the whole community. **Thank you**.
 
-Please read the lesson/translation, test the code, and post your review as a comment in this issue by Month DD [60 DAYS BY DEFAULT BUT LONGER IF AGREED WITH EDITOR].
+Please read the lesson/translation, test the code, and post your review as a comment in this issue by Month DD [30 DAYS BY DEFAULT BUT LONGER IF AGREED WITH EDITOR].
 
 Diretrizes para Revisores:
 - <https://programminghistorian.org/pt/directrizes-revisor>
