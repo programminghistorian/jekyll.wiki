@@ -85,7 +85,7 @@ When you're both happy, we can merge in the PR.
 **FR**
 
 ```
-Bonjour @rédactuer·ice et @auteur·e,
+Bonjour @rédacteur·ice et @auteur·e,
 
 J'ai préparé une [« Pull Request »](https://github.com/programminghistorian/ph-submissions/pull/XXX) (demande de tirage) avec les corrections.
 
