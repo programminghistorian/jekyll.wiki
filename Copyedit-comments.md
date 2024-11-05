@@ -97,6 +97,8 @@ Lorsque vous serez satisfait·es, nous pourrons fusionner la branche de correcti
 #### Pull Request comment
 This comment can be use as a template to post in the **Pull Request** comment thread when the copyedits are ready to be reviewed by the author and editor:
 
+**EN**
+
 ```
 Hello @author and @editor. I've now prepared the copyedits for this lesson. I'd be grateful if you could review the adjustments and confirm that you are happy for me to merge these. You can see the details of my edits under the [files changed](https://github.com/programminghistorian/ph-submissions/pull/XXX/files) tab!
 
@@ -111,6 +113,7 @@ If you want to make edits, please work [here](https://github.com/programminghist
 
 **FR**
 
+```
 J'ai maintenant préparé les corrections pour cette leçon. Je vous serais reconnaissant·e de bien vouloir examiner mes ajustements et de confirmer que vous êtes d'accord. Vous pouvez voir les détails de mes modifications sous l'onglet [Files changed](https://github.com/programminghistorian/ph-submissions/pull/XXX/files) en haut de cette page.
 
 J'aimerais attirer votre attention sur les commentaires que j'ai joints à certaines lignes. Vous pouvez répondre à toutes mes suggestions via les commentaires ci-dessous, ou cliquer sur _Resolve conversation_ si vous êtes satisfait·es :
