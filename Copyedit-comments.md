@@ -72,12 +72,26 @@ Agradecemos a compreensão.
 #### Issue comment
 This comment can be used as a template to post in the **Issue** comment thread when the copyedits are ready to be reviewed by the author and editor:
 
+**EN**
+
 ```
 Hello @author and @editor, I've prepared a [PR with the copyedits for your review](https://github.com/programminghistorian/ph-submissions/pull/XXX).
 
 There, you'll be able to [review the 'rich-diff'](https://github.com/programminghistorian/ph-submissions/pull/XXX/files) to see my edits in detail. You'll also find brief instructions for how to reply to any questions or comments which came up during the copyedit.
 
 When you're both happy, we can merge in the PR.
+```
+
+**FR**
+
+```
+Bonjour @rédactuer·ice et @auteur·e,
+
+J'ai préparé une [« Pull Request »](https://github.com/programminghistorian/ph-submissions/pull/XXX) (demande de tirage) avec les corrections.
+
+Vous pourrez y [consulter le « rich-diff »](https://github.com/programminghistorian/ph-submissions/pull/XXX/files) pour voir mes modifications en détail. Vous trouverez également de brèves instructions sur la manière de répondre aux questions ou aux commentaires qui ont été formulés pendant la correction du texte.
+
+Lorsque vous serez satisfait·es, nous pourrons fusionner la branche de correction.
 ```
 
 #### Pull Request comment
@@ -93,3 +107,17 @@ I'd like to bring your attention to the comments I have attached to specific lin
 If you want to make edits, please work [here](https://github.com/programminghistorian/ph-submissions/pull/XXX/files) by clicking the three dots at the upper right of the file, then _Edit file_:
 
 #Take screenshot of relevant lesson
+```
+
+**FR**
+
+J'ai maintenant préparé les corrections pour cette leçon. Je vous serais reconnaissant·e de bien vouloir examiner mes ajustements et de confirmer que vous êtes d'accord. Vous pouvez voir les détails de mes modifications sous l'onglet [Files changed](https://github.com/programminghistorian/ph-submissions/pull/XXX/files) en haut de cette page.
+
+J'aimerais attirer votre attention sur les commentaires que j'ai joints à certaines lignes. Vous pouvez répondre à toutes mes suggestions via les commentaires ci-dessous, ou cliquer sur _Resolve conversation_ si vous êtes satisfait·es :
+
+![image](https://github.com/programminghistorian/jekyll/assets/143802849/6a73acb9-215d-4fe1-8ab7-247921a3e6a4)
+
+Si vous souhaitez apporter des modifications, veuillez le faire [ici](https://github.com/programminghistorian/ph-submissions/pull/XXX/files) en cliquant sur les trois petits points en haut à droite du fichier, puis sur _Edit file_ :
+
+#Prendre capture d'écran de la leçon
+```
