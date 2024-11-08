@@ -22,7 +22,7 @@ layout: post
 categories: posts 
 ---
 
-_Programming Historian in English_ are seeking volunteer peer reviewers to contribute to the development of lessons to be published in 2025.
+_Programming Historian in English_ are seeking volunteer peer reviewers to contribute to the development of lessons for publication in 2025.
 
 ### What is open peer review?
 
@@ -30,7 +30,7 @@ _Programming Historian in English_ are seeking volunteer peer reviewers to contr
 
 We are very proud to use an **open** system, in which peer reviewers and authors/translators are known to each other, and where reviews are posted openly within a public issue on our GitHub repository. This openness promotes constructive knowledge exchange, and helps us to shape lessons that are practical, accessible, and sustainable.
 
-Our open peer review phase follows the editor's initial feedback, and the author's/translator’s first round of revisions. The feedback shared guides a second round of revisions, before the lesson onwards through our sustainability and accessibility checks that precede publication.
+Our open peer review phase follows the editor's initial feedback, and the author's/translator’s first round of revisions. The feedback shared in review guides a second round of revisions, before the lesson moves onwards through our sustainability and accessibility checks that precede publication.
 
 
 ### Who can participate?
