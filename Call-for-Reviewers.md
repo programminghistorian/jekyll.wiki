@@ -14,7 +14,55 @@ Contents of this page:
 
 **This is the blog post content:**
 ```
-TBC
+---
+title: Call for Reviewers (English edition)
+authors: 
+- Alex Wermer-Colan
+layout: post
+categories: posts 
+---
+
+_Programming Historian in English_ are seeking volunteer peer reviewers to contribute to the development of lessons to be published in 2025.
+
+### What is open peer review?
+
+**Peer review** is at the centre of our editorial workflow. It marks an opportunity for our authors/translators to receive feedback from peers in the community about their experiences of reading and working through a lesson. 
+
+We are very proud to use an **open** system, in which peer reviewers and authors/translators are known to each other, and where reviews are posted openly within a public issue on our GitHub repository. This openness promotes constructive knowledge exchange, and helps us to shape lessons that are practical, accessible, and sustainable.
+
+Our open peer review phase follows the editor's initial feedback, and the author's/translator’s first round of revisions. The feedback shared guides a second round of revisions, before the lesson onwards through our sustainability and accessibility checks that precede publication.
+
+
+### Who can participate?
+
+Any one who is working, teaching, or learning with computational methods across the fields of history, the humanities, social and information sciences. 
+
+You might be an educator, a researcher, a PhD candidate, a Research Software Engineer, a librarian, a linguist, a historian - if you share our interest in using digital methods to acquire, transform, analyse, present or preserve data, we’d like to hear from you.
+
+This time, the English team are specifically seeking reviewers **who are available to participate within the next [6 months]**, with interest or expertise in the following tools, methodologies, and technologies:
+
+- SUBJECT
+- SUBJECT
+- SUBJECT
+- SUBJECT
+- SUBJECT
+
+If you have other knowledge, skills, or experience, you can still register your interest - we’ll contact you in the future if we need a reviewer who matches your profile.
+
+### What are the benefits of taking part?
+
+Reviewing for _Programming Historian_ is a great opportunity to:
+
+- learn new technical skills
+- engage with the digital humanities community
+- contribute to collaborative, sustainable, open scholarship
+
+We are committed to recognising every individual who contributes to the development of our lessons, so we include peer reviewers’ names in each lesson we publish.
+
+### Where can I register my interest?
+
+If you would like to contribute as a peer reviewer, please take a few minutes to register your interest via our [Google Form](https://forms.gle/Fdm8JXstKEKZX2xt6) which you can submit directly online. There’s also a [plain-text version](/assets/forms/en-ph-peer-review-form.txt) which you can [send to us by email](mailto:publishing.assistant@programminghistorian.org), if you prefer.
+
 ```
 
 **This is the `en-ph-peer-review-form` Google Form content transcribed in plain text:**
