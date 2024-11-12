@@ -52,7 +52,7 @@ Authorial / editorial input to YAML:
 >Switzerland](https://www.e-codices.unifr.ch/en) are useful places to search
 
 - [ ] Provide `avatar_alt:` (visual description of that thumbnail image)
-- [ ] Provide author(s) bio for `ph_authors.yml` using this template:
+- [ ] Provide author(s) bio for [ph_authors.yml](https://github.com/programminghistorian/jekyll/blob/gh-pages/_data/ph_authors.yml) using this template:
 
 [REPLACE WITH THREE BACKTICKS ```]
 - name: Forename Surname
@@ -140,7 +140,7 @@ Publisher's sustainability + accessibility actions:
 Editorial input to YAML:
 - [ ] Translation of `avatar_alt:`
 - [ ] Translation of `abstract:`
-- [ ] Translation of author(s) bio for `ph_authors.yml`
+- [ ] Translation of author(s) bio for [ph_authors.yml](https://github.com/programminghistorian/jekyll/blob/gh-pages/_data/ph_authors.yml)
 
 
 Files we are preparing for transfer to Jekyll:
