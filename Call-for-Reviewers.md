@@ -18,11 +18,12 @@ Contents of this page:
 title: Call for Reviewers (English edition)
 authors: 
 - Alex Wermer-Colan
+- Forename Surname
 layout: post
 categories: posts 
 ---
 
-_Programming Historian in English_ are seeking volunteer peer reviewers to contribute to the development of lessons for publication in 2025.
+_Programming Historian in English_ are seeking volunteer peer reviewers to contribute to the development of lessons for publication in YYYY.
 
 ### What is open peer review?
 
@@ -65,7 +66,7 @@ We are committed to recognising every individual who contributes to the developm
 
 If you would like to contribute as a peer reviewer, please take a few minutes to register your interest via our [Google Form](https://forms.gle/Fdm8JXstKEKZX2xt6) which you can submit directly online. There’s also a [plain-text version](/assets/forms/en-ph-peer-review-form.txt) which you can [send to us by email](mailto:publishing.assistant@programminghistorian.org), if you prefer.
 
-We are currently seeking reviewers **who may be available to participate within the next [6 months]**. We’ll contact you if we are developing a lesson which we think could benefit from your knowledge, skills, or experience. **We will ask if you have capacity to prepare a review within the following 60 days**. If you are available, we will share instructions, and support you through the review process. 
+We are currently seeking reviewers **who may be available to participate within the next [X months]**. We’ll contact you if we are developing a lesson which we think could benefit from your knowledge, skills, or experience. **We will ask if you have capacity to prepare a review within the following 60 days**. If you are available, we will share instructions, and support you through the review process. 
 
 
 Thank you.
@@ -139,7 +140,61 @@ Charlotte Chevrie (Publishing Assistant)
 
 **This is the blog post content:**
 ```
-TBC
+---
+title: Buscamos revisores para nuestra edición en español
+authors: 
+- Jennifer Isasi
+- Forename Surname
+layout: post
+categories: posts 
+---
+
+En _Programming Historian en español_ buscamos revisores voluntarios para contribuir al desarrollo de lecciones que se publicarán a lo largo de YYYY. 
+
+### ¿Qué es la revisión por pares en abierto?
+
+La **revisión por pares** es el eje central de nuestro flujo de trabajo editorial. Es una oportunidad para que autores y traductores reciban comentarios de sus pares de la comunidad sobre la experiencia al leer y probar la lección.
+
+Estamos muy orgullosos de utilizar un sistema **abierto** en el que los revisores y los autores/traductores se conocen entre sí, y donde las revisiones se publican en abierto dentro de un ticket público de nuestro repositorio en GitHub. Esta apertura promueve un intercambio constructivo de conocimientos y nos ayuda a diseñar lecciones que sean prácticas, accesibles y sostenibles.
+
+Nuestra fase de revisión por pares sigue los comentarios editoriales iniciales y la primera ronda de revisiones por parte del autor o traductor. Los comentarios realizados por los revisores orientan la segunda ronda de revisiones antes de continuar con la lección a través de nuestros controles de sostenibilidad y accesibilidad para culminar en su publicación.
+
+
+### ¿Quién puede participar?
+
+Cualquier persona que trabaje con, enseñe o esté aprendiendo métodos computacionales en los campos de Historia, las Humanidades, las Ciencias Sociales y las Ciencias de la Información.
+
+Si eres docente, investigadora, candidatx a doctorado, trabajas en ingeniería de software, en una biblioteca, investigas lingüística o cultura y compartes nuestro interés en utilizar métodos digitales para adquirir, transformar, analizar presentar o preservar datos, nos gustaría saber de ti. 
+
+
+En este momento, el equipo en español busca revisores y revisoras con interés o experiencia en las siguientes herramientas, metodologías y tecnologías: 
+
+- SUBJECT
+- SUBJECT
+- SUBJECT
+- SUBJECT
+- SUBJECT 
+
+Si tienes otros conocimientos, habilidades o experiencia también puedes apuntarte: Nos comunicaremos contigo en el futuro si necesitamos una revisión que coincida con tu perfil.
+
+### ¿Cuáles son los beneficios por participar?
+
+Revisar para _Programming Historian_ es una fantástica oportunidad para: 
+
+- Aprender nuevas habilidades técnicas    
+- Interactuar con la comunidad de humanidades digitales  
+- Contribuir a la investigación colaborativa, sostenible y abierta  
+
+Como proyecto, nos comprometemos a reconocer a cada una de las personas que contribuyen al desarrollo de nuestras lecciones, por lo que incluímos tu nombre en las lecciones que revisas.
+
+>_Programming Historian en español_ está comprometido con generar entornos académicos seguros y abiertos. Todos los participantes en las discusiones de revisión por pares deben leer y guiarse por nuestro [código de conducta](https://github.com/programminghistorian/jekyll/blob/gh-pages/CODE_OF_CONDUCT.md).
+### ¿Dónde puedo expresar mi interés en colaborar?
+
+Si quieres contribuir con tu revisión, por favor toma unos minutos para registrar tu interés a través de nuestro [formulario de Google](https://forms.gle/L1vXpoave9P7M7U76) directamente online. También tenemos [un archivo de texto plano](/assets/forms/es-ph-revisi%C3%B3n-por-pares-formulario.txt) que puedes enviarnos [por email](mailto:publishing.assistant@programminghistorian.org), si lo prefieres.
+
+Estamos buscando revisores **que estén disponibles para participar con una revisión en los próximos X meses.** Nos pondremos en contacto contigo si estamos trabajando en una lección que puede beneficiarse de tus conocimientos, habilidades y experiencia. **Te preguntaremos si tienes disponibilidad para preparar una revisión en los siguientes 60 días.** Y en caso de que estés disponible, te daremos instrucciones claras y te ofreceremos apoyo durante el proceso de revisión.
+
+¡Gracias!
 ```
 
 **This is the `es-ph-revisión-por-pares-formulario` Google Form content transcribed in plain text:**
