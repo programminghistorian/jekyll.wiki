@@ -39,7 +39,7 @@ Any one who is working, teaching, or learning with computational methods across 
 
 You might be an educator, a researcher, a PhD candidate, a Research Software Engineer, a librarian, a linguist, a historian - if you share our interest in using digital methods to acquire, transform, analyse, present or preserve data, we’d like to hear from you.
 
-This time, the English team are specifically seeking reviewers **who are available to participate within the next [6 months]**, with interest or expertise in the following tools, methodologies, and technologies:
+This time, the English team are specifically seeking reviewers with interest or expertise in the following tools, methodologies, and technologies:
 
 - SUBJECT
 - SUBJECT
@@ -62,6 +62,12 @@ We are committed to recognising every individual who contributes to the developm
 ### Where can I register my interest?
 
 If you would like to contribute as a peer reviewer, please take a few minutes to register your interest via our [Google Form](https://forms.gle/Fdm8JXstKEKZX2xt6) which you can submit directly online. There’s also a [plain-text version](/assets/forms/en-ph-peer-review-form.txt) which you can [send to us by email](mailto:publishing.assistant@programminghistorian.org), if you prefer.
+
+We are currently seeking reviewers **who may be available to participate within the next [6 months]**. We’ll contact you if we are developing a lesson which we think could benefit from your knowledge, skills, or experience. **We will ask if you have capacity to prepare a review within the following 60 days**. If you are available, we will share instructions, and support you through the review process. 
+
+
+Thank you.
+
 
 ```
 
