@@ -59,6 +59,8 @@ Reviewing for _Programming Historian_ is a great opportunity to:
 
 We are committed to recognising every individual who contributes to the development of our lessons, so we include peer reviewers’ names in each lesson we publish.
 
+>_Programming Historian in English_ is dedicated to providing a safe, open scholarly environment. All participants in Open Peer Review discussions must read and be guided by our shared [Code of Conduct](https://github.com/programminghistorian/jekyll/blob/gh-pages/CODE_OF_CONDUCT.md).
+
 ### Where can I register my interest?
 
 If you would like to contribute as a peer reviewer, please take a few minutes to register your interest via our [Google Form](https://forms.gle/Fdm8JXstKEKZX2xt6) which you can submit directly online. There’s also a [plain-text version](/assets/forms/en-ph-peer-review-form.txt) which you can [send to us by email](mailto:publishing.assistant@programminghistorian.org), if you prefer.
