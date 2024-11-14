@@ -68,9 +68,17 @@ If you would like to contribute as a peer reviewer, please take a few minutes to
 
 We are currently seeking reviewers **who may be available to participate within the next [X months]**. We’ll contact you if we are developing a lesson which we think could benefit from your knowledge, skills, or experience. **We will ask if you have capacity to prepare a review within the following 60 days**. If you are available, we will share instructions, and support you through the review process. 
 
-
 Thank you.
 
+## Questions
+
+If you’d like to ask any questions, please write to the Managing Editor of _Programming Historian_ in English, [Alex Wermer-Colan](mailto:english@programminghistorian.org) or to our Publishing Manager, [Anisa Hawes](mailto:admin@programminghistorian.org).
+
+## Some background about _Programming Historian_
+
+Launched in 2012, _Programming Historian_ offers more than 200 novice-friendly, multilingual peer-reviewed lessons that help humanists learn a wide range of digital tools, techniques, and workflows to facilitate their research. In recent years, our interdisciplinary publication has expanded to include [Spanish](/es/lecciones/), [French](/fr/lecons/), and [Portuguese](/pt/licoes/) editions. Our journals are Diamond Open Access and in that spirit: authors retain copyright, never pay any fees to publish with us, all content is peer-reviewed, and access is always free for readers.
+
+We’re a volunteer-led initiative, supported by the Board of the charity ProgHist Ltd, a small team of publishing staff, and a global community of contributors. We’re funded by [a growing network of organisations](/en/supporters) across Europe, Canada, North America and Latin America who have invested in our success by subscribing to our [Institutional Partner Programme](/en/ipp).
 
 ```
 
@@ -195,6 +203,16 @@ Si quieres contribuir con tu revisión, por favor toma unos minutos para registr
 Estamos buscando revisores **que estén disponibles para participar con una revisión en los próximos X meses.** Nos pondremos en contacto contigo si estamos trabajando en una lección que puede beneficiarse de tus conocimientos, habilidades y experiencia. **Te preguntaremos si tienes disponibilidad para preparar una revisión en los siguientes 60 días.** Y en caso de que estés disponible, te daremos instrucciones claras y te ofreceremos apoyo durante el proceso de revisión.
 
 ¡Gracias!
+
+## Preguntas
+
+Si tienes alguna pregunta, por favor escribe a la Editora Jefe de _Programming Historian_ en español, [Jennifer Isasi](mailto:espanol@programminghistorian.org) o a la Directora de Publicaciones, [Anisa Hawes](mailto:admin@programminghistorian.org.
+
+## Información sobre _Programming Historian_
+
+Desde su publicación en 2012, _Programming Historian_ ofrece más de 200 lecciones revisadas por pares, multilingües y fáciles de usar y que ayudan a los humanistas a aprender una amplia gama de herramientas y técnicas digitales y flujos de trabajo que facilitan la investigación. En los últimos años, nuestra publicación interdisciplinaria se amplió para incluir ediciones en [español](/es/lecciones/), [francés](/fr/lecons/) y [portugués](/pt/licoes/). Nuestras revistas son de acceso abierto Diamond y con ese espíritu: los autores conservan los derechos de autor, nunca pagan ninguna tarifa para publicar con nosotros, todo el contenido es revisado por pares y el acceso siempre es gratuito para los lectores.
+
+Somos una iniciativa liderada por voluntarios, apoyada por la Junta Directiva de la organización benéfica ProgHist Ltd, un pequeño equipo de personal editorial y una comunidad global de colaboradores. Estamos financiados por [una red de organizaciones](/es/seguidores) en Europa, Canadá, América del Norte y América Latina y que han invertido en nuestro éxito suscribiéndose a nuestro [Programa de instituciones asociadas](/es/ipp).
 ```
 
 **This is the `es-ph-revisión-por-pares-formulario` Google Form content transcribed in plain text:**
