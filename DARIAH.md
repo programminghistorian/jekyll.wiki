@@ -18,6 +18,8 @@ After completing this lesson, you will be able to:
 ```
 - Abstract: Use the lesson abstract    
 
+
+Now you must wait for a staff member at DARIAH to approve the proposal requests: you'll be tagged in an issue on GitHub which lets you know you can move on to the next step.
 ----
 
 The next step is to log into the [DARIAH-Campus CMS](https://campus.dariah.eu/admin) using a GitHub username. You will see three tabs at the top of the page: **Contents**, **Workflow** and **Media**. **Contents** is the space to add new resources, while **Workflow** shows what has been saved as a draft (in the left-hand column), and what has been sent for publication that is waiting to be approved by the administrators (on the right-hand side). 
