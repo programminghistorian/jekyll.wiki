@@ -102,7 +102,7 @@ Files we are preparing for transfer to Jekyll:
 
 Promotion:
 - [ ] Prepare announcement post (using template)
-- [ ] Prepare evergreen posts – @ManagingEditor, could you please provide x2 posts for future promotion via our social media channels? You can add these directly to the `ph-evergreens-twitter-x` spreadsheet that has been shared with you, or email them to me at publishing.assistant[@]programminghistorian.org.
+- [ ] Prepare evergreen posts – @ManagingEditor, could you please provide x2 posts for future promotion via our social media channels? You can add these directly to the `ph-evergreens-bluesky` spreadsheet that has been shared with you, or email them to me at publishing.assistant[@]programminghistorian.org.
 
 Publisher's post-publication tasks:
 - [ ] Add lesson slug to the Annual Count of Published Lessons
@@ -170,7 +170,7 @@ Files we are preparing for transfer to Jekyll:
 
 Promotion:
 - [ ] Prepare announcement post (using template)
-- [ ] Prepare evergreen posts – @ManagingEditor, could you please provide x2 posts for future promotion via our social media channels? You can add these directly to the `ph-evergreens-twitter-x` spreadsheet that has been shared with you, reply in a comment below, or email them to me at publishing.assistant[@]programminghistorian.org.
+- [ ] Prepare evergreen posts – @ManagingEditor, could you please provide x2 posts for future promotion via our social media channels? You can add these directly to the `ph-evergreens-bluesky` spreadsheet that has been shared with you, reply in a comment below, or email them to me at publishing.assistant[@]programminghistorian.org.
 
 Publisher's post-publication tasks:
 - [ ] Add lesson slug to the Annual Count of Published Lessons
