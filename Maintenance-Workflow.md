@@ -1,4 +1,14 @@
-## Lessons  
+## Lesson Production and Development
+
+### Maintenance Workflow
+
+---
+
+Contents of this page:
+- [Maintenance Workflow](#maintenance-workflow)
+- [List of Approved External Assessors](#list-of-approved-external-assessors)  
+- [Interim Banner](#interim-banner)   
+
 
 ### Maintenance Workflow
 
@@ -53,13 +63,26 @@ Any user/PH Team member/Editor/Editor of Translation/Managing Editor may report 
 This workflow will be revisited at least once per year at the ProgHist Ltd AGM.
 
 
-List of approved external assessors.
+### List of Approved External Assessors
 
-## English & French
+**English & French**
 
 * 
 
-## Spanish
+**Spanish**
 
 * Jairo Melo  
 
+### Interim Banner
+
+**English**
+
+```
+This lesson is under maintenance. Learn more in [Issue XXX](LINK) where we are discussing the problem, and contribute if you can!
+```
+
+**Français**
+
+```
+Cette leçon est en cours d'entretien. Apprenez-en plus dans l'[Issue XXX] où nous discutons du problème, et contribuez si vous le pouvez ! 
+```
