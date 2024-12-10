@@ -78,11 +78,20 @@ This workflow will be revisited at least once per year at the ProgHist Ltd AGM.
 **English**
 
 ```
-This lesson is under maintenance. Learn more in [Issue XXX](LINK) where we are discussing the problem, and contribute if you can!
+<div class="alert alert-warning">
+This lesson is under maintenance. Learn more in <a href='LINK'>Issue XXX</a> where we are discussing the problem, and contribute if you can!
+</div>
 ```
+
+**Español**
+
 
 **Français**
 
 ```
-Cette leçon est en cours d'entretien. Apprenez-en plus dans l'[Issue XXX] où nous discutons du problème, et contribuez si vous le pouvez ! 
+<div class="alert alert-warning">
+Cette leçon est en cours d'entretien. Apprenez-en plus dans l'<a href='LIEN'>Issue XXX</a> où nous discutons du problème, et contribuez si vous le pouvez ! 
+</div>
 ```
+
+**Português**
