@@ -72,7 +72,7 @@ Thank you.
 
 ## Questions
 
-If you’d like to ask any questions, please write to the Managing Editor of _Programming Historian_ in English, [Alex Wermer-Colan](mailto:english@programminghistorian.org) or to our Publishing Manager, [Anisa Hawes](mailto:admin@programminghistorian.org).
+If you’d like to ask any questions, please write to the Managing Editor of _Programming Historian in English_, [Alex Wermer-Colan](mailto:english@programminghistorian.org) or to our Publishing Manager, [Anisa Hawes](mailto:admin@programminghistorian.org).
 
 ## Some background about _Programming Historian_
 
@@ -281,7 +281,70 @@ Charlotte Chevrie (Asistente de publicación)
 
 **This is the blog post content:**
 ```
-TBC
+---
+title: Appel à Évaluateurs (édition française)
+authors: 
+- Marie Flesch
+layout: post
+categories: posts 
+---
+
+_Programming Historian en français_ recherche des évaluateurs·ices volontaires pour contribuer au développement de leçons qui seront publiées en YYYY.
+
+### Qu'est-ce que l'évaluation ouverte ?
+
+**L'évaluation par les pairs** est au centre de notre processus éditorial. Elle donne l'occasion à nos auteurs·ices/traducteurs·ices de recevoir les avis de membres de la communauté sur leur expérience de lecture et travail de la leçon.
+
+Nous sommes fiers d'utiliser un système **ouvert**, dans lequel les pairs évaluateurs et les auteurs·ices/traducteurs·ices se connaissent, et où les évaluations sont publiées ouvertement dans un ticket public sur notre dépôt GitHub. Cette ouverture favorise l'échange constructif de connaissances et nous aide à élaborer des leçons pratiques, accessibles et durables.
+
+Notre phase d'évaluation ouverte par les pairs vient après les premiers commentaires de l'éditeur·ice et la première série de révisions de l'auteur·ice/traducteur·ice. Les commentaires échangés lors de l'évaluation vont ensuite guider une deuxième série de révisions, avant que la leçon ne passe par nos contrôles de durabilité et d'accessibilité qui précèdent la publication.
+
+
+### Qui peut participer ?
+
+Toute personne qui travaille, enseigne ou apprend avec des méthodes informatiques dans les domaines de l'histoire, des sciences humaines, des sciences sociales et des sciences de l'information. 
+
+Vous pouvez être un·e éducateur°ices, un·e chercheur·se, un· doctorant·e, un·e ingénieur·e logiciel de recherche, un·e bibliothécaire, un·e linguiste, un·e historien·nne - si vous partagez notre intérêt pour l'utilisation de méthodes numériques pour acquérir, transformer, analyser, présenter ou préserver des données, nous aimerions vous entendre.
+
+Cette fois-ci, l'équipe française recherche en particulier des évaluateurs·ices ayant un intérêt ou une expertise dans les outils, méthodologies et technologies suivants :
+
+- SUBJECT
+- SUBJECT
+- SUBJECT
+- SUBJECT
+- SUBJECT
+
+Si vous avez d'autres connaissances, compétences ou expériences, vous pouvez toujours manifester votre intérêt. Nous vous contacterons à l'avenir si nous avons besoin d'un·e évaluateur·ice correspondant à votre profil.
+
+### Quels sont les avantages de participer ?
+
+Évaluer une leçon pour _Programming Historian_ est une excellente occasion de... :
+
+- acquérir de nouvelles compétences techniques
+- s'engager dans la communauté des humanités numériques
+- contribuer à une recherche collaborative, durable et ouverte
+
+Nous nous engageons à reconnaitre chaque personne qui contribue au développement de nos leçons. C'est pourquoi nous incluons les noms des évaluateurs·ices dans chaque leçon que nous publions.
+
+>_Programming Historian en français_ s'engage à fournir un environnement scientifique respectueux et ouvert. Tous les participants aux discussions de l'évaluation ouverte par les pairs doivent lire et respecter notre [Code de conduite] (https://github.com/programminghistorian/jekyll/blob/gh-pages/CODE_OF_CONDUCT.md).
+
+### Où puis-je manifester mon intérêt ?
+
+Si vous souhaitez participer en tant qu'évaluateur·ice, prenez quelques minutes pour manifester votre intérêt via notre [Formulaire Google](https://forms.gle/XXnneqpxxYqvneq58) que vous pouvez soumettre directement en ligne. Il existe également une [version texte](/assets/forms/en-ph-peer-review-form.txt) que vous pouvez [nous envoyer par courriel](mailto:publishing.assistant@programminghistorian.org), si vous préférez.
+
+Nous recherchons actuellement des évaluateurs·ices **disponibles pour participer dans les [X prochains mois]**. Nous vous contacterons si nous développons une leçon qui pourrait bénéficier de vos connaissances, de vos compétences ou de votre expérience. **Nous vous demanderons si vous êtes en mesure de préparer une évaluation dans un délai de 60 jours**. Si vous êtes disponible, nous vous communiquerons des instructions et vous guiderons tout au long du processus d'évaluation. 
+
+Merci.
+
+## Questions
+
+Si vous avez des questions, veuillez écrire à la rédactrice en chef de _Programming Historian en français_, [Marie Felsch](mailto:francais@programminghistorian.org), ou notre responsable de publication, [Anisa Hawes](mailto:admin@programminghistorian.org).
+
+## À propos de _Programming Historian_
+
+Lancé en 2012, _Programming Historian_ propose plus de 200 leçons multilingues pour novices, évaluées par des pairs, qui aident les chercheur·es en sciences humaines et sociales à apprendre un large éventail d'outils numériques, de techniques et de méthodes de travail pour faciliter leurs recherches. Ces dernières années, notre publication interdisciplinaire anglophone s'est enrichie d'éditions en [espagnol](/es/lecciones/), en [français](/fr/lecons/) et en [portugais](/pt/licoes/). Nos revues sont en libre accès Diamant et, dans cet esprit&nbsp;: les auteur·es conservent leurs droits d'auteur&nbsp;; nous ne demandons jamais de frais de publication&nbsp;; tout le contenu est évalué par les pairs&nbsp;; et l'accès est toujours gratuit pour les lecteurs et lectrices.
+
+Nous sommes une initiative dirigée par des bénévoles, soutenue par le conseil d'administration de l'organisation caritative ProgHist Ltd, une petite équipe de rédactrices et rédacteurs, et une communauté mondiale de contributeurs et contributrices. Nous sommes financés par un [réseau croissant d'organisations](/fr/nos-soutiens) à travers l'Europe, l'Amérique du Nord et l'Amérique latine, qui ont investi dans notre succès en souscrivant à notre [Programme de Partenariat Institutionnel](/fr/pi).
 ```
 
 **This is the `fr-ph-evaluation-par-les-pairs-formulaire` Google Form content transcribed in plain text:**
