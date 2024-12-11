@@ -282,7 +282,7 @@ Charlotte Chevrie (Asistente de publicación)
 **This is the blog post content:**
 ```
 ---
-title: Appel à Évaluateurs (édition française)
+title: Appel à Évaluateurs·ices (édition française)
 authors: 
 - Marie Flesch
 layout: post
@@ -291,34 +291,33 @@ categories: posts
 
 _Programming Historian en français_ recherche des évaluateurs·ices volontaires pour contribuer au développement de leçons qui seront publiées en YYYY.
 
-### Qu'est-ce que l'évaluation ouverte ?
+### Qu'est-ce que l'évaluation ouverte par les pairs&nbsp;?
 
-**L'évaluation par les pairs** est au centre de notre processus éditorial. Elle donne l'occasion à nos auteurs·ices/traducteurs·ices de recevoir les avis de membres de la communauté sur leur expérience de lecture et travail de la leçon.
+**L'évaluation par les pairs** est au centre de notre processus éditorial. Elle donne l'occasion à nos auteurs·ices/traducteurs·ices de recevoir les avis de membres de la communauté sur leur expérience de lecture et du travail de la leçon.
 
 Nous sommes fiers d'utiliser un système **ouvert**, dans lequel les pairs évaluateurs et les auteurs·ices/traducteurs·ices se connaissent, et où les évaluations sont publiées ouvertement dans un ticket public sur notre dépôt GitHub. Cette ouverture favorise l'échange constructif de connaissances et nous aide à élaborer des leçons pratiques, accessibles et durables.
 
 Notre phase d'évaluation ouverte par les pairs vient après les premiers commentaires de l'éditeur·ice et la première série de révisions de l'auteur·ice/traducteur·ice. Les commentaires échangés lors de l'évaluation vont ensuite guider une deuxième série de révisions, avant que la leçon ne passe par nos contrôles de durabilité et d'accessibilité qui précèdent la publication.
 
-
-### Qui peut participer ?
+### Qui peut participer&nbsp;?
 
 Toute personne qui travaille, enseigne ou apprend avec des méthodes informatiques dans les domaines de l'histoire, des sciences humaines, des sciences sociales et des sciences de l'information. 
 
-Vous pouvez être un·e éducateur°ices, un·e chercheur·se, un· doctorant·e, un·e ingénieur·e logiciel de recherche, un·e bibliothécaire, un·e linguiste, un·e historien·nne - si vous partagez notre intérêt pour l'utilisation de méthodes numériques pour acquérir, transformer, analyser, présenter ou préserver des données, nous aimerions vous entendre.
+Vous pouvez être un·e éducateur·ice, un·e chercheur·se, un· doctorant·e, un·e ingénieur·e logiciel de recherche, un·e bibliothécaire, un·e linguiste, un·e historien·nne&nbsp;- si vous partagez notre intérêt pour l'utilisation de méthodes numériques pour acquérir, transformer, analyser, présenter ou préserver des données, nous aimerions vous entendre.
 
-Cette fois-ci, l'équipe française recherche en particulier des évaluateurs·ices ayant un intérêt ou une expertise dans les outils, méthodologies et technologies suivants :
+Cette fois-ci, l'équipe française recherche en particulier des évaluateurs·ices ayant un intérêt ou une expertise dans les outils, méthodologies et technologies suivants&nbsp;:
 
-- SUBJECT
-- SUBJECT
-- SUBJECT
-- SUBJECT
-- SUBJECT
+- SUJECT
+- SUJECT
+- SUJECT
+- SUJECT
+- SUJECT
 
-Si vous avez d'autres connaissances, compétences ou expériences, vous pouvez toujours manifester votre intérêt. Nous vous contacterons à l'avenir si nous avons besoin d'un·e évaluateur·ice correspondant à votre profil.
+Si vous avez d'autres connaissances, compétences ou expériences, vous pouvez tout de même manifester votre intérêt. Nous vous contacterons si nous avons besoin d'un·e évaluateur·ice correspondant à votre profil.
 
-### Quels sont les avantages de participer ?
+### Quels sont les avantages de participer&nbsp;?
 
-Évaluer une leçon pour _Programming Historian_ est une excellente occasion de... :
+Évaluer une leçon pour _Programming Historian_ est une excellente façon de...&nbsp;:
 
 - acquérir de nouvelles compétences techniques
 - s'engager dans la communauté des humanités numériques
@@ -326,9 +325,9 @@ Si vous avez d'autres connaissances, compétences ou expériences, vous pouvez t
 
 Nous nous engageons à reconnaitre chaque personne qui contribue au développement de nos leçons. C'est pourquoi nous incluons les noms des évaluateurs·ices dans chaque leçon que nous publions.
 
->_Programming Historian en français_ s'engage à fournir un environnement scientifique respectueux et ouvert. Tous les participants aux discussions de l'évaluation ouverte par les pairs doivent lire et respecter notre [Code de conduite] (https://github.com/programminghistorian/jekyll/blob/gh-pages/CODE_OF_CONDUCT.md).
+>_Programming Historian en français_ s'engage à fournir un environnement de recherche respectueux et ouvert. Tous·tes les évaluateurs·ices doivent lire et respecter notre [code de conduite](https://github.com/programminghistorian/jekyll/blob/gh-pages/CODE_OF_CONDUCT.md).
 
-### Où puis-je manifester mon intérêt ?
+### Où puis-je manifester mon intérêt&nbsp;?
 
 Si vous souhaitez participer en tant qu'évaluateur·ice, prenez quelques minutes pour manifester votre intérêt via notre [Formulaire Google](https://forms.gle/XXnneqpxxYqvneq58) que vous pouvez soumettre directement en ligne. Il existe également une [version texte](/assets/forms/en-ph-peer-review-form.txt) que vous pouvez [nous envoyer par courriel](mailto:publishing.assistant@programminghistorian.org), si vous préférez.
 
