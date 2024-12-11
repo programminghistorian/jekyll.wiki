@@ -110,7 +110,7 @@ English:
 * Jessica Parr (2017-2018)
 * Anandi Silva Knuppel (2018-2019)
 * Sarah Melton (2019-2022)
-* Alex Wermer-Colan (2022-Present)
+* Alex Wermer-Colan (2023-Present)
 
 Spanish:
 * Antonio Rojas (2017-2018)
