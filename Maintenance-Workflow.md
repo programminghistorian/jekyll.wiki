@@ -85,6 +85,11 @@ This lesson is under maintenance. Learn more in <a href='LINK'>Issue XXX</a> whe
 
 **Español**
 
+```
+<div class="alert alert-warning">
+Esta lección está en mantenimiento. Puedes ver nuestro progreso en <a href='LINK'>Issue XXX</a>, donde estamos discutiendo el problema, y puedes contribuir si quieres!
+</div>
+```
 
 **Français**
 
