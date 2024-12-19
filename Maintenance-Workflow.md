@@ -24,7 +24,7 @@ Any user/PH Team member/Editor/Editor of Translation/Managing Editor may report 
   
 	a) If the Publishing Assistant can identify a fix, she will propose a solution and generate a Pull Request to edit the lesson appropriately, moving to step 5).  
 
-	b) In the case that the Publishing Assistant cannot identify a fix, she will post an [Interim Banner](#interim-banner) at the top of lesson before moving to step 3).  
+	b) In the case that the Publishing Assistant cannot identify a fix, she will post an [Interim Banner](#interim-banner) at the top of the affected lesson before moving to step 3).  
 
 
 3) 	a) Publishing Assistant will propose adding a warning to the lesson explaining that some users may encounter an error. Where possible, this warning should include links to further reading, empowering users to identify a solution themselves. She will generate a Pull Request to edit the lesson appropriately, then move to step 5).
