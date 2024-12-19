@@ -17,14 +17,14 @@ Any user/PH Team member/Editor/Editor of Translation/Managing Editor may report 
 1) Upon receiving a report, our Publishing Assistant will open an Issue on GitHub. She will then carry out an initial assessment to confirm whether the bug reported represents an error caused by the user (editing the lesson's code or changing its dataset, for example) or an error within the lesson itself. 
 
 	a) If the former, our Publishing Assistant will close the Issue.  
-	b) If the latter, our Publishing Assistant will re-test the relevant part(s) of the lesson and undertake research to identify a fix, step 2).  
+	b) If the latter, our Publishing Assistant will re-test the relevant part(s) of the lesson and undertake research to identify a fix (step 2).  
 
 
 2) Publishing Assistant will assess, test and research a fix. As part of this process, she may contact extended members of the *Programming Historian* team and (if appropriate) the author, to ask for advice.  
   
 	a) If the Publishing Assistant can identify a fix, she will propose a solution and generate a Pull Request to edit the lesson appropriately, moving to step 5).  
 
-	b) In the case that the Publishing Assistant cannot identify a fix, she will move to step 3).  
+	b) In the case that the Publishing Assistant cannot identify a fix, she will post an [Interim Banner](#interim-banner) at the top of lesson before moving to step 3).  
 
 
 3) 	a) Publishing Assistant will propose adding a warning to the lesson explaining that some users may encounter an error. Where possible, this warning should include links to further reading, empowering users to identify a solution themselves. She will generate a Pull Request to edit the lesson appropriately, then move to step 5).
