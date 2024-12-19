@@ -100,3 +100,9 @@ Cette leçon est en cours d'entretien. Apprenez-en plus dans l'<a href='LIEN'>Is
 ```
 
 **Português**
+
+```
+<div class="alert alert-warning">
+Esta lição está em manutenção. Saiba mais na <a href='LINK'>Issue XXX</a>, onde estamos discutindo o problema. Contribua, se puder!
+</div>
+```
