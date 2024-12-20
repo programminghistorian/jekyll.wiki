@@ -39,7 +39,7 @@ We open an issue in Jekyll called `Bulletin Issue XX - Month YYYY` in which we m
 Once the blog post is published, we aim to circulate each Bulletin around the following channels:
 - Bluesky (link to blog post with square bulletin logo)
 - Mastodon (link to blog post with square bulletin logo)
-- Patreon (attach the `.pdf` and link to blog post)
+- Patreon (attach the `.pdf` and link to blog post, with long logo banner)
 - LinkedIn (attach the `.pdf` and link to blog post)
 - Email to the project team (attach the `.pdf` and link to blog post)
 - Email to our IPPs (attach the `.pdf` and link to blog post)
