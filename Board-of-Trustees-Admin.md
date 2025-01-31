@@ -1,6 +1,5 @@
 ## Administration and Documentation
-### Members Admin
-#### Board of Trustees
+### Board of Trustees
 ---
 
 Contents of this page:
