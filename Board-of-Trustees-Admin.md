@@ -6,6 +6,7 @@
 Contents of this page:
 - [Orientation checklist](#Orientation-checklist)
 - [Project Team page update](#project-team-page-update)
+- [Closing tasks](#closing-tasks)
 
 ---
 
@@ -81,5 +82,7 @@ We have invited you to join the team because we value your opinions. We encourag
 - `team_roles` and `status` should be selected from the [teamroles.yml](https://github.com/programminghistorian/jekyll/blob/gh-pages/_data/teamroles.yml) file.
 
 ---
+
+## Closing Tasks
 
 If a Trustee steps down from their role, refer to [Closing tasks checklist](https://github.com/programminghistorian/jekyll/wiki/editorial-team-admin#Closing-tasks-checklist), [Closing PR template](https://github.com/programminghistorian/jekyll/wiki/editorial-team-admin#Closing-PR-template), [Closing commit template](https://github.com/programminghistorian/jekyll/wiki/editorial-team-admin#Closing-Commit-template).
