@@ -60,13 +60,13 @@ Authorial / editorial input to YAML:
   team: false
   bio:
     en: |
-      Forename Surname is an Assistant Professor in the Department of Subject at the University of City.
+      Forename Surname is Role at Department in Institution, City, Country.
     es: |
-      Forename Surname es profesor adjunto en el Departamento de Asignaturas de la Universidad de Ciudad.
+      Nombre Apellido es Función en el Departamento de la Institución, Ciudad, País.
     fr: |
-      Forename Surname est professeur assistant au département des matières à l'université de City.
+      Prénom Nom est Rôle du Département de l'Institution, Ville, Pays.
     pt: |
-      Forename Surname é professor assistente no Departamento de Assunto da Universidade da Cidade.
+      Nome Próprio Apelido é Função no Departamento na Instituição, Cidade, País.
 [REPLACE WITH THREE BACKTICKS ```]
 
 
