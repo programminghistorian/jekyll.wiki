@@ -28,6 +28,10 @@ Welcome to ProgHist Ltd's Board! ✨
 ## What you need to do:
 
 - [ ] Read [The Essential Trustee guidance](https://www.gov.uk/government/publications/the-essential-trustee-what-you-need-to-know-cc3/the-essential-trustee-what-you-need-to-know-what-you-need-to-do)
+- [ ] Provide/set up a Google-enabled email address for our Google Group
+- [ ] Provide/set up a GitHub username for our Submissions Repository
+- [ ] Read the [Privileges and Responsibilities of Membership page of our Wiki](https://github.com/programminghistorian/jekyll/wiki/Privileges-and-Responsibilities-of-Membership) (for general information about how the project functions)
+- [ ] Read the [Code of Conduct](https://github.com/programminghistorian/jekyll?tab=coc-ov-file#code-of-conduct)
 
 
 ## The Culture of our Project
