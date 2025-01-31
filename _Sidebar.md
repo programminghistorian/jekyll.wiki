@@ -50,7 +50,7 @@
 
 ### Administration and Documentation
 #### Members 
-- [[Members Admin]]
+- [[Editorial Team Admin]]
 
 #### Internal records 
 - [[Meeting Minutes]]
