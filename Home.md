@@ -49,6 +49,8 @@
 [Call for Reviewers](https://github.com/programminghistorian/jekyll/wiki/call-for-reviewers)   
 
 ### Administration and Documentation
+#### Members Admin
+[Editorial Team Admin](https://github.com/programminghistorian/jekyll/wiki/editorial-team-admin)
 #### Internal Records 
 [Meeting Minutes](https://github.com/programminghistorian/jekyll/wiki/meeting-minutes)   
 
