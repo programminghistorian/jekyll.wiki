@@ -51,6 +51,7 @@
 ### Administration and Documentation
 #### Members 
 - [[Editorial Team Admin]]
+- [[Board of Trustees Admin]]
 
 #### Internal records 
 - [[Meeting Minutes]]
