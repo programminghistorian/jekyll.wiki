@@ -6,9 +6,6 @@
 Contents of this page:
 - [Orientation checklist](#Orientation-checklist)
 - [Project Team page update](#project-team-page-update)
-- [Closing tasks checklist](#Closing-tasks-checklist)
-- [Closing PR template](#Closing-PR-template)
-- [Closing commit template](#Closing-Commit-template)
 
 ---
 
