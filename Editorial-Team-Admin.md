@@ -1,5 +1,5 @@
 ## Administration and Documentation
-### Members Admin
+### Editorial Team Admin
 
 ---
 
