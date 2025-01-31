@@ -49,7 +49,7 @@ We have invited you to join the team because we value your opinions. We encourag
 ```
 
 ---
-### Project team page updates
+### Project Team page update
 
 Entries for new project team members in the ph_authors.yml file must contain the following information:
 
