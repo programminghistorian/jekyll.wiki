@@ -71,9 +71,9 @@ We have invited you to join the team because we value your opinions. We encourag
       Prénom Nom est Rôle du Département de l'Institution, Ville, Pays.
     pt: |
       Nome Próprio Apelido é Função no Departamento na Instituição, Cidade, País.
-  team_roles:
-    - 
-  status: 
+   team_roles:
+    - proghist
+  status: volunteer
 ```
 
 **Note:** 
