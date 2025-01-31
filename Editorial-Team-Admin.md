@@ -76,6 +76,12 @@ Entries for new project team members in the ph_authors.yml file must contain the
   bio:
     en: |
       Forename Surname is Role at Department in Institution, City, Country.
+    es: |
+      Nombre Apellido es Función en el Departamento de la Institución, Ciudad, País.
+    fr: |
+      Prénom Nom est Rôle du Département de l'Institution, Ville, Pays.
+    pt: |
+      Nome Próprio Apelido é Função no Departamento na Instituição, Cidade, País.
   team_roles:
     - english/spanish/french/portuguese
     - editorial
