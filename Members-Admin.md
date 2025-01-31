@@ -5,6 +5,7 @@
 
 Contents of this page:
 - [Orientation checklist](#Orientation-checklist)
+- [Project Team page update](#project-team-page-update)
 - [Closing tasks checklist](#Closing-tasks-checklist)
 - [Closing PR template](#Closing-PR-template)
 - [Closing commit template](#Closing-Commit-template)
@@ -48,7 +49,40 @@ We have invited you to join the team because we value your opinions. We encourag
 ```
 
 ---
+### Project team page updates
 
+Entries for new project team members in the ph_authors.yml file must contain the following information:
+
+```
+- name: Forename Surname
+  orcid: 0000-0000-0000-0000
+  github: 
+  email: 
+  team: true
+  team_start: YYYY
+  institution: 
+  sortname: Surname
+  affiliation:
+    en: |
+      Institution, City, Country
+    es: |
+      Institution, City, País
+    fr: |
+      Institution, City, Pays
+    pt: |
+      Institution, City, País
+  bio:
+    en: |
+      Forename Surname is Role at Department in Institution, City, Country.
+  team_roles:
+    - english/spanish/french/portuguese
+    - editorial
+  status: volunteer
+```
+
+**Note:** while the `affiliation` field must be filled in every language, `bio` only needs one.
+
+---
 ### Closing tasks checklist 
 
 ```
