@@ -11,7 +11,8 @@ Contents of this page:
 
 ## Orientation checklist
 
-```This Issue represents introductory tasks for the orientation of **Forename Surname** @github-username who is a new member of ProgHist Ltd's Board of Trustees.
+```
+This Issue represents introductory tasks for the orientation of **Forename Surname** @github-username who is a new member of ProgHist Ltd's Board of Trustees.
 
 ## Welcome
 
