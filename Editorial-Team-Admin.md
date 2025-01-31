@@ -56,6 +56,8 @@ Entries for new project team members in the ph_authors.yml file must contain the
 ```
 - name: Forename Surname
   orcid: 0000-0000-0000-0000
+  twitter:
+  url: "url"
   github: 
   email: 
   team: true
@@ -80,7 +82,8 @@ Entries for new project team members in the ph_authors.yml file must contain the
   status: volunteer
 ```
 
-**Note:** while the `affiliation` field must be filled in every language, `bio` only needs one.
+**Note:** 
+- While the `affiliation` field must be filled in every language, `bio` only needs one.
 
 ---
 ### Closing tasks checklist 
