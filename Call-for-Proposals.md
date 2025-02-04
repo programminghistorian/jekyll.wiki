@@ -11,7 +11,7 @@ Contents of this page:
 
 ---
 
-#### English
+## English
 
 This is the reference text for calls for proposals in English. It is posted on our blog and circulated on our social media through the tinyurl link.
 
@@ -152,7 +152,23 @@ Our readers work with different operating systems and have varying computational
 Please send this form to the Managing Editor of _Programming Historian_ in English, [Alex Wermer-Colan](mailto:english@programminghistorian.org).
 ```
 
-#### Español
+#### Text boxes on website
+
+- **When call is open**
+```
+<div class="alert alert-success">
+Our English journal is currently seeking proposals for new original lessons or translations to be considered for publication in YYYY. Learn more in our <a href="/posts/NEW-CFP-BLOG-POST">call for proposals</a>, open until DD January YYYY. Submissions to our <a href="/es/guia-para-autores#paso-1-proponer-una-nueva-lección">Spanish</a>, <a href="/posts/appel-a-propositions">French</a> and <a href="/pt/directrizes-autor#etapa-1-propor-uma-nova-lição">Portuguese</a> journals are open year-round.
+</div>
+```
+
+- **When call is closed**
+```
+<div class="alert alert-success">
+Our English journal will open its next annual submission window in October YYYY. In the meantime, you may find it useful to <a href="/posts/MOST-RECENT-CFP">consult our past call for proposals</a> (closed in January YYYY). Submissions to our <a href="/es/guia-para-autores#paso-1-proponer-una-nueva-lección">Spanish</a>, <a href="/fr/consignes-auteurs#étape-1-proposer-une-nouvelle-leçon">French</a> and <a href="/pt/directrizes-autor#etapa-1-propor-uma-nova-lição">Portuguese</a> journals are open year-round.
+</div>
+```
+
+## Español
 
 Call for Proposals text:
 
@@ -167,7 +183,7 @@ TO BE TRANSLATED
 ```
 
 
-#### Français
+## Français
 
 Voici le texte de référence pour les appels à contributions de l'édition française. Il est publié sur notre blog et partagé sur nos réseaux sociaux à travers le lien tinyurl.
 
@@ -313,7 +329,7 @@ Adresse mail :
 Veuillez envoyer ce formulaire à la rédactrice en chef de Programming Historian en français, [Marie Flesch](mailto:francais@programminghistorian.org).
 ```
 
-#### Português
+## Português
 
 Call for Proposals text:
 
