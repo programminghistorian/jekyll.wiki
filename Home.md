@@ -26,6 +26,7 @@
 [Phase change comment 3 to 4](https://github.com/programminghistorian/jekyll/wiki/phase-change-comment-3-to-4)  
 - [Opening comment Phase 4](https://github.com/programminghistorian/jekyll/wiki/opening-comment-Phase-4)  
 - [Request editor's summary of reviews](https://github.com/programminghistorian/jekyll/wiki/request-editor's-summary-of-reviews)    
+
 [Phase change comment 4 to 5](https://github.com/programminghistorian/jekyll/wiki/phase-change-comment-4-to-5)  
 [Phase change comment 5 to 6](https://github.com/programminghistorian/jekyll/wiki/phase-change-comment-5-to-6)  
 [Phase change comment 6 to 7](https://github.com/programminghistorian/jekyll/wiki/phase-change-comment-6-to-7)  
