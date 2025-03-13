@@ -5,7 +5,7 @@
 Contents of this page:
 - [Orientation checklist](#Orientation-checklist)
 - [Project Team page update](#project-team-page-update)
-- [Closing tasks](#closing-tasks)
+- [Closing tasks checklist](#closing-tasks-checklist)
 
 ---
 
@@ -82,6 +82,31 @@ We have invited you to join the team because we value your opinions. We encourag
 
 ---
 
-## Closing Tasks
+## Closing Tasks Checklist
 
-If a Trustee steps down from their role, refer to [Closing tasks checklist](https://github.com/programminghistorian/jekyll/wiki/editorial-team-admin#Closing-tasks-checklist), [Closing PR template](https://github.com/programminghistorian/jekyll/wiki/editorial-team-admin#Closing-PR-template), [Closing commit template](https://github.com/programminghistorian/jekyll/wiki/editorial-team-admin#Closing-Commit-template).
+If a Trustee steps down from their role, also refer to [Closing PR template](https://github.com/programminghistorian/jekyll/wiki/editorial-team-admin#Closing-PR-template), [Closing commit template](https://github.com/programminghistorian/jekyll/wiki/editorial-team-admin#Closing-Commit-template).
+
+```
+Title: BoT closing tasks for Forename Surname
+
+This Issue represents closing tasks for Forename Surname @trustee who is retiring from ProgHist Ltd's Board of Trustees.
+
+Sincere thanks, NAME, for all that you have contributed and helped us achieve during your time working on the project. ✨ 
+
+---
+
+## What the PH team will do:
+
+- [ ] Our Publishing Team will update your profile information on [the Project Team pages](https://programminghistorian.org/en/project-team#proghist-ltd) of our website + add your name to the Membership History list on the Project Team pages
+- [ ] @anisa-hawes will review all service integrations, to ensure none remain connected to your account
+- [ ] @anisa-hawes will remove your membership to our Github Organisation
+- [ ] @anisa-hawes will remove your Write access to ph_submissions
+- [ ] @anisa-hawes will remove you from the private #trustees Slack channel
+- [ ] @anisa-hawes will remove your access to our internal social channels 
+- [ ] @anisa-hawes will remove you from our Project Team Google Group
+- [ ] @anisa-hawes will cancel your invitations to any forthcoming BoT meetings
+- [ ] @drjwbaker will remove you from the [Charity Commission's record of ProgHist Ltd's Trustees](https://register-of-charities.charitycommission.gov.uk/en/charity-search/-/charity-details/5181272/trustees)
+- [ ] @drjwbaker will remove you from the [Companies House record of ProgHist Ltd's Trustees](https://find-and-update.company-information.service.gov.uk/company/12192946/officers) 
+
+--
+
