@@ -50,6 +50,28 @@ Our dedicated ombudsperson is [Ian Milligan (English)](mailto:i2milligan@uwaterl
 
 ```
 
+## Español
+
+```
+Programming Historian en español ha recibido y aceptado una nueva propuesta con el título provisional "TÍTULO PROVISIONAL" por @author / una traducción de '[ORIGINAL LESSON TITLE](link-to-original-lesson)' por @translator.
+
+Los objetivos de la lección propuesta son:
+
+- objetivo de la lección 1
+- objetivo de la lección 2
+- objetivo de la lección 3 ...
+
+El paquete de envío del tutorial debe incluir:
+
+Lesson text (written in Markdown)
+Figures: images / plots / graphs (if using)
+Data assets: codebooks, sample dataset (if using)
+
+@author enviará el paquete al [equipo de publicaciones por email](mailto:admin@programminghistorian.org), con copia a @editor y @ManagingEditor.
+
+La propuesta será recibida para mediados de [FECHA] o, de ser necesario, la autora contactará a los editores para hacerles saber de su retraso o cambio de planes.
+```
+
 ## Français
 
 ```
