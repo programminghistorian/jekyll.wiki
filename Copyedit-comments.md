@@ -20,7 +20,7 @@ Hello @author,
 
 This lesson is now with our copyeditor @copyeditor who aims to complete the work by ~[DATE].
 
-@author please note that you won't have direct access to make further edits to your files during this Phase.
+**Please note that you won't have direct access to make further edits to your files during this phase.**
 
 Any further revisions can be discussed with your editor @editor after copyedits are complete. 
 
@@ -33,7 +33,7 @@ Hola @autor,
 
 Esta lección está ahora con nuestro/a corrector/a de estilo @copyeditor, cuyo objetivo es completar el trabajo antes del ~[FECHA].
 
-@autor, tenga en cuenta que no tendrá acceso directo para realizar más ediciones en sus archivos durante esta fase.
+**Por favor tenga en cuenta que no tendrá acceso directo para realizar más ediciones en sus archivos durante esta fase.**
 
 Cualquier revisión adicional se puede discutir con su editor/a @editor una vez completadas las correcciones. 
 
@@ -47,7 +47,7 @@ Bonjour @auteur,
 
 Cette leçon est maintenant entre les mains de notre [correcteur/correctrice], qui envisage de terminer ses corrections avant le [DATE].
 
-@auteur, veuillez noter que vous n’aurez pas accès au fichier pour y faire des changements pendant cette Phase.
+**Veuillez noter que vous n’aurez pas accès au fichier pour y faire des changements pendant cette phase.**
 
 Vous pourrez discuter de changements additionnels avec votre [rédacteur/rédactrice] après le retour [du correcteur/de la correctrice].
 
@@ -61,7 +61,7 @@ Olá @autor,
 
 Neste momento, esta lição encontra-se com o revisor do texto / copyeditor @copyeditor, que completará o trabalho até ~[DATA].
 
-@autor, não poderá realizar mais alterações aos seus ficheiros durante esta Fase.
+**Não poderá realizar mais alterações aos seus ficheiros durante esta fase.**
 
 As revisões adicionais poderão ser debatidas com o seu editor @editor, após o fim da revisão do texto. 
 
