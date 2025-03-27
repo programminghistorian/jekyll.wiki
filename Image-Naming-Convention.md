@@ -65,3 +65,39 @@ es-tr-vision-artificial-para-humanidades-04.png
 If you were the Spanish Managing Editor preparing to move the files (above) over to Jekyll for publication, you would only need to move those with the `es-tr` prefix.
 
 --
+
+
+### Icon naming convention
+
+Some lessons may want to display icons inline (small square images about the height of a capital letter). This can be added inline using the following syntax:
+
+```
+![IconName](http://programminghistorian.github.io/ph-submissions/images/lesson-slug/icon-filename-1.png)
+```
+
+(Note that icons can also be `gif`.) 
+We reduce the link to only `/images/lesson-slug/icon-filename-1.png` when staging in Jekyll.
+
+The icon-filename convention is almost identical to the image filename convention. The only difference is replacing `01` with `icon1`:
+
+```
+es-or-introduccion-map-warper-icon1.png
+es-or-introduccion-map-warper-icon2.png
+es-or-introduccion-map-warper-icon3.png
+es-or-introduccion-map-warper-icon4.png
+etc.
+```
+
+The sequence of images is separate from the sequence of icons. To illustrate, the lesson es-or-introduccion-map-warper has:
+
+```
+es-or-introduccion-map-warper-01.png
+es-or-introduccion-map-warper-02.png
+es-or-introduccion-map-warper-03.png
+es-or-introduccion-map-warper-04.png
+es-or-introduccion-map-warper-icon1.png
+es-or-introduccion-map-warper-icon2.png
+es-or-introduccion-map-warper-icon3.png
+es-or-introduccion-map-warper-icon4.png
+etc.
+```
