@@ -100,6 +100,9 @@ Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu 
 
 {% include figure.html filename="file-name-1.png" alt="Visual description of figure image" caption="Figure 1. Caption text to display" %}
 
+Inline icons (small size about the height of a capital letter): ![IconName](http://programminghistorian.github.io/ph-submissions/images/lesson-slug/lesson-slug.png) (or .gif)
+---> This can be reduced to a relative link `/images/lesson-slug/lesson-slug.png` once staged to Jekyll
+
 {% include youtube.html video_id="VIDEO_ID" %}
 
 ### Subsection Title: Use Header Three
