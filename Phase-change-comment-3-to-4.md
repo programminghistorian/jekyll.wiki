@@ -24,7 +24,7 @@ This phase is an opportunity for you to hear feedback from peers in the communit
 
 Editor @editor will invite two reviewers to read your lesson/translation, test your code, and provide constructive feedback. In the spirit of openness, reviews will be posted as comments in this issue (unless you specifically request a closed review).
 
-After both reviews, Editor will summarise the suggestions to clarify your priorities in Phase 5: Revision 2.
+After both reviews, Editor will summarise the suggestions to clarify your priorities in Phase 5: Second Revision.
 
 [REPLACE WITH THREE BACKTICKS ```]mermaid
 %%{init: { 'logLevel': 'debug', 'theme': 'dark', 'themeVariables': {
@@ -33,13 +33,13 @@ After both reviews, Editor will summarise the suggestions to clarify your priori
               'cScale2': '#444444', 'cScaleLabel2': '#ffffff'
        } } }%%
 timeline
-Section Phase 3 <br> Revision 1
+Section Phase 3 <br> First Revision
 Who worked on this? : Author (@name)
 All  Phase 3 tasks completed? : Yes
 Section Phase 4 <br> Open Peer Review
 Who's working on this? : Reviewers (TBC)
 Expected completion date? : ~60 days after request is accepted
-Section Phase 5 <br> Revision 2
+Section Phase 5 <br> Second Revision
 Who's responsible? : Author (@name)
 Expected timeframe? : ~30 days after editor's summary
 [REPLACE WITH THREE BACKTICKS ```]
@@ -60,7 +60,7 @@ This phase is an opportunity for you to hear feedback from peers in the communit
 
 Editor @editor will invite two reviewers to read your lesson/translation, test your code, and provide constructive feedback. In the spirit of openness, reviews will be posted as comments in this issue (unless you specifically request a closed review).
 
-After both reviews, Editor will summarise the suggestions to clarify your priorities in Phase 5: Revision 2.
+After both reviews, Editor will summarise the suggestions to clarify your priorities in Phase 5: Second Revision.
 
 [REPLACE WITH THREE BACKTICKS ```]mermaid
 %%{init: { 'logLevel': 'debug', 'theme': 'dark', 'themeVariables': {
@@ -69,13 +69,13 @@ After both reviews, Editor will summarise the suggestions to clarify your priori
               'cScale2': '#444444', 'cScaleLabel2': '#ffffff'
        } } }%%
 timeline
-Section Phase 3 <br> Revision 1
+Section Phase 3 <br> First Revision
 Who worked on this? : Author (@name)
 All  Phase 3 tasks completed? : Yes
 Section Phase 4 <br> Open Peer Review
 Who's working on this? : Reviewers (TBC)
 Expected completion date? : ~60 days after request is accepted
-Section Phase 5 <br> Revision 2
+Section Phase 5 <br> Second Revision
 Who's responsible? : Author (@name)
 Expected timeframe? : ~30 days after editor's summary
 [REPLACE WITH THREE BACKTICKS ```]
@@ -96,7 +96,7 @@ This phase is an opportunity for you to hear feedback from peers in the communit
 
 Editor @editor will invite two reviewers to read your lesson/translation, test your code, and provide constructive feedback. In the spirit of openness, reviews will be posted as comments in this issue (unless you specifically request a closed review).
 
-After both reviews, Editor will summarise the suggestions to clarify your priorities in Phase 5: Revision 2.
+After both reviews, Editor will summarise the suggestions to clarify your priorities in Phase 5: Second Revision.
 
 [REPLACE WITH THREE BACKTICKS ```]mermaid
 %%{init: { 'logLevel': 'debug', 'theme': 'dark', 'themeVariables': {
@@ -105,13 +105,13 @@ After both reviews, Editor will summarise the suggestions to clarify your priori
               'cScale2': '#444444', 'cScaleLabel2': '#ffffff'
        } } }%%
 timeline
-Section Phase 3 <br> Revision 1
+Section Phase 3 <br> First Revision
 Who worked on this? : Author (@name)
 All  Phase 3 tasks completed? : Yes
 Section Phase 4 <br> Open Peer Review
 Who's working on this? : Reviewers (TBC)
 Expected completion date? : ~60 days after request is accepted
-Section Phase 5 <br> Revision 2
+Section Phase 5 <br> Second Revision
 Who's responsible? : Author (@name)
 Expected timeframe? : ~30 days after editor's summary
 [REPLACE WITH THREE BACKTICKS ```]
@@ -132,7 +132,7 @@ This phase is an opportunity for you to hear feedback from peers in the communit
 
 Editor @editor will invite two reviewers to read your lesson/translation, test your code, and provide constructive feedback. In the spirit of openness, reviews will be posted as comments in this issue (unless you specifically request a closed review).
 
-After both reviews, Editor will summarise the suggestions to clarify your priorities in Phase 5: Revision 2.
+After both reviews, Editor will summarise the suggestions to clarify your priorities in Phase 5: Second Revision.
 
 [REPLACE WITH THREE BACKTICKS ```]mermaid
 %%{init: { 'logLevel': 'debug', 'theme': 'dark', 'themeVariables': {
@@ -141,13 +141,13 @@ After both reviews, Editor will summarise the suggestions to clarify your priori
               'cScale2': '#444444', 'cScaleLabel2': '#ffffff'
        } } }%%
 timeline
-Section Phase 3 <br> Revision 1
+Section Phase 3 <br> First Revision
 Who worked on this? : Author (@name)
 All  Phase 3 tasks completed? : Yes
 Section Phase 4 <br> Open Peer Review
 Who's working on this? : Reviewers (TBC)
 Expected completion date? : ~60 days after request is accepted
-Section Phase 5 <br> Revision 2
+Section Phase 5 <br> Second Revision
 Who's responsible? : Author (@name)
 Expected timeframe? : ~30 days after editor's summary
 [REPLACE WITH THREE BACKTICKS ```]
