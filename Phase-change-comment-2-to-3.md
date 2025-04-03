@@ -18,7 +18,7 @@ Hello Author @author,
 
 ### What's happening now?
 
-Your lesson has been moved to the next phase of our workflow which is **Phase 3: Revision 1**. 
+Your lesson has been moved to the next phase of our workflow which is **Phase 3: First Revision**. 
 
 This phase is an opportunity for you to revise your draft in response to @editor's initial feedback. 
 
@@ -43,7 +43,7 @@ timeline
 Section Phase 2 <br> Initial Edit
 Who worked on this? : Editor (@name) 
 All  Phase 2 tasks completed? : Yes
-Section Phase 3 <br> Revision 1
+Section Phase 3 <br> First Revision
 Who's working on this? : Author (@name)  
 Expected completion date? : Month 1
 Section Phase 4 <br> Open Peer Review
@@ -61,7 +61,7 @@ Hola Author @author,
 
 ### What's happening now?
 
-Your lesson has been moved to the next phase of our workflow which is **Phase 3: Revision 1**. 
+Your lesson has been moved to the next phase of our workflow which is **Phase 3: First Revision**. 
 
 This phase is an opportunity for you to revise your draft in response to @editor's initial feedback. 
 
@@ -86,7 +86,7 @@ timeline
 Section Phase 2 <br> Initial Edit
 Who worked on this? : Editor (@name) 
 All  Phase 2 tasks completed? : Yes
-Section Phase 3 <br> Revision 1
+Section Phase 3 <br> First Revision
 Who's working on this? : Author (@name)  
 Expected completion date? : Month 1
 Section Phase 4 <br> Open Peer Review
@@ -104,7 +104,7 @@ Bonjour Author @author,
 
 ### What's happening now?
 
-Your lesson has been moved to the next phase of our workflow which is **Phase 3: Revision 1**. 
+Your lesson has been moved to the next phase of our workflow which is **Phase 3: First Revision**. 
 
 This phase is an opportunity for you to revise your draft in response to @editor's initial feedback. 
 
@@ -129,7 +129,7 @@ timeline
 Section Phase 2 <br> Initial Edit
 Who worked on this? : Editor (@name) 
 All  Phase 2 tasks completed? : Yes
-Section Phase 3 <br> Revision 1
+Section Phase 3 <br> First Revision
 Who's working on this? : Author (@name)  
 Expected completion date? : Month 1
 Section Phase 4 <br> Open Peer Review
@@ -147,7 +147,7 @@ Olá Author @author,
 
 ### What's happening now?
 
-Your lesson has been moved to the next phase of our workflow which is **Phase 3: Revision 1**. 
+Your lesson has been moved to the next phase of our workflow which is **Phase 3: First Revision**. 
 
 This phase is an opportunity for you to revise your draft in response to @editor's initial feedback. 
 
@@ -172,7 +172,7 @@ timeline
 Section Phase 2 <br> Initial Edit
 Who worked on this? : Editor (@name) 
 All  Phase 2 tasks completed? : Yes
-Section Phase 3 <br> Revision 1
+Section Phase 3 <br> First Revision
 Who's working on this? : Author (@name)  
 Expected completion date? : Month 1
 Section Phase 4 <br> Open Peer Review
