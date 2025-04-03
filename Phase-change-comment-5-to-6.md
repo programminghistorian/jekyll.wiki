@@ -41,7 +41,7 @@ When our Sustainability + Accessibility actions are complete, the Managing Edito
               'cScale2': '#444444', 'cScaleLabel2': '#ffffff'
        } } }%%
 timeline
-Section Phase 5 <br> Revision 2
+Section Phase 5 <br> Second Revision
 Who worked on this? : Author (@Author)
 All  Phase 5 tasks completed? : Yes
 Section Phase 6 <br> Sustainability + Accessibility
@@ -60,7 +60,7 @@ Expected timeframe? : ~10 days
               'cScale2': '#444444', 'cScaleLabel2': '#ffffff'
        } } }%%
 timeline
-Section Phase 5 <br> Revision 2
+Section Phase 5 <br> Second Revision
 Who worked on this? : Author (@Author)
 All  Phase 5 tasks completed? : Yes
 Section Phase 6 <br> Sustainability + Accessibility
@@ -104,7 +104,7 @@ When our Sustainability + Accessibility actions are complete, the Managing Edito
               'cScale2': '#444444', 'cScaleLabel2': '#ffffff'
        } } }%%
 timeline
-Section Phase 5 <br> Revision 2
+Section Phase 5 <br> Second Revision
 Who worked on this? : Author (@Author)
 All  Phase 5 tasks completed? : Yes
 Section Phase 6 <br> Sustainability + Accessibility
@@ -123,7 +123,7 @@ Expected timeframe? : ~10 days
               'cScale2': '#444444', 'cScaleLabel2': '#ffffff'
        } } }%%
 timeline
-Section Phase 5 <br> Revision 2
+Section Phase 5 <br> Second Revision
 Who worked on this? : Author (@Author)
 All  Phase 5 tasks completed? : Yes
 Section Phase 6 <br> Sustainability + Accessibility
@@ -167,7 +167,7 @@ When our Sustainability + Accessibility actions are complete, the Managing Edito
               'cScale2': '#444444', 'cScaleLabel2': '#ffffff'
        } } }%%
 timeline
-Section Phase 5 <br> Revision 2
+Section Phase 5 <br> Second Revision
 Who worked on this? : Author (@Author)
 All  Phase 5 tasks completed? : Yes
 Section Phase 6 <br> Sustainability + Accessibility
@@ -186,7 +186,7 @@ Expected timeframe? : ~10 days
               'cScale2': '#444444', 'cScaleLabel2': '#ffffff'
        } } }%%
 timeline
-Section Phase 5 <br> Revision 2
+Section Phase 5 <br> Second Revision
 Who worked on this? : Author (@Author)
 All  Phase 5 tasks completed? : Yes
 Section Phase 6 <br> Sustainability + Accessibility
@@ -230,7 +230,7 @@ When our Sustainability + Accessibility actions are complete, the Managing Edito
               'cScale2': '#444444', 'cScaleLabel2': '#ffffff'
        } } }%%
 timeline
-Section Phase 5 <br> Revision 2
+Section Phase 5 <br> Second Revision
 Who worked on this? : Author (@Author)
 All  Phase 5 tasks completed? : Yes
 Section Phase 6 <br> Sustainability + Accessibility
@@ -249,7 +249,7 @@ Expected timeframe? : ~10 days
               'cScale2': '#444444', 'cScaleLabel2': '#ffffff'
        } } }%%
 timeline
-Section Phase 5 <br> Revision 2
+Section Phase 5 <br> Second Revision
 Who worked on this? : Author (@Author)
 All  Phase 5 tasks completed? : Yes
 Section Phase 6 <br> Sustainability + Accessibility
