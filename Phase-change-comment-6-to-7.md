@@ -22,7 +22,7 @@ Your lesson has been moved to the final phase of our workflow which is **Phase 7
 
 In this phase, the Managing Editor @ManagingEditor will read your lesson through one more time, to provide final feedback or suggest additional revisions.
 
-When you, your Editor @Editor and the Managing Editor @ManagingEditor agree that the lesson is ready, the Managing Editor @ManagingEditor and I will stage it for publication.
+When you, your Editor @Editor and the Managing Editor @ManagingEditor agree that the lesson is ready, I will stage it for publication.
 
 [REPLACE WITH THREE BACKTICKS ```]mermaid
 %%{init: { 'logLevel': 'debug', 'theme': 'dark', 'themeVariables': {
@@ -35,7 +35,7 @@ Section Phase 6 <br> Sustainability + Accessibility
 Who worked on this? : Publishing Team
 All  Phase 6 tasks completed? : Yes
 Section Phase 7 <br> Publication
-Who's working on this? : Managing Editor @ManagingEditor
+Who's working on this? : Managing Editor @ManagingEditor & Publishing Manager @anisa-hawes
 Expected timeframe? : ~10 days
 [REPLACE WITH THREE BACKTICKS ```]
 
@@ -53,7 +53,7 @@ Your lesson has been moved to the final phase of our workflow which is **Phase 7
 
 In this phase, the Managing Editor @ManagingEditor will read your lesson through one more time, to provide final feedback or suggest additional revisions.
 
-When you, your Editor @Editor and the Managing Editor @ManagingEditor agree that the lesson is ready, the Managing Editor @ManagingEditor and I will stage it for publication.
+When you, your Editor @Editor and the Managing Editor @ManagingEditor agree that the lesson is ready, I will stage it for publication.
 
 [REPLACE WITH THREE BACKTICKS ```]mermaid
 %%{init: { 'logLevel': 'debug', 'theme': 'dark', 'themeVariables': {
@@ -66,7 +66,7 @@ Section Phase 6 <br> Sustainability + Accessibility
 Who worked on this? : Publishing Team
 All  Phase 6 tasks completed? : Yes
 Section Phase 7 <br> Publication
-Who's working on this? : Managing Editor @ManagingEditor
+Who's working on this? : Managing Editor @ManagingEditor & Publishing Manager @anisa-hawes
 Expected timeframe? : ~10 days
 [REPLACE WITH THREE BACKTICKS ```]
 
@@ -84,7 +84,7 @@ Your lesson has been moved to the final phase of our workflow which is **Phase 7
 
 In this phase, the Managing Editor @ManagingEditor will read your lesson through one more time, to provide final feedback or suggest additional revisions.
 
-When you, your Editor @Editor and the Managing Editor @ManagingEditor agree that the lesson is ready, the Managing Editor @ManagingEditor and I will stage it for publication.
+When you, your Editor @Editor and the Managing Editor @ManagingEditor agree that the lesson is ready, I will stage it for publication.
 
 [REPLACE WITH THREE BACKTICKS ```]mermaid
 %%{init: { 'logLevel': 'debug', 'theme': 'dark', 'themeVariables': {
@@ -97,7 +97,7 @@ Section Phase 6 <br> Sustainability + Accessibility
 Who worked on this? : Publishing Team
 All  Phase 6 tasks completed? : Yes
 Section Phase 7 <br> Publication
-Who's working on this? : Managing Editor @ManagingEditor
+Who's working on this? : Managing Editor @ManagingEditor & Publishing Manager @anisa-hawes
 Expected timeframe? : ~10 days
 [REPLACE WITH THREE BACKTICKS ```]
 
@@ -115,7 +115,7 @@ Your lesson has been moved to the final phase of our workflow which is **Phase 7
 
 In this phase, the Managing Editor @ManagingEditor will read your lesson through one more time, to provide final feedback or suggest additional revisions.
 
-When you, your Editor @Editor and the Managing Editor @ManagingEditor agree that the lesson is ready, the Managing Editor @ManagingEditor and I will stage it for publication.
+When you, your Editor @Editor and the Managing Editor @ManagingEditor agree that the lesson is ready, I will stage it for publication.
 
 [REPLACE WITH THREE BACKTICKS ```]mermaid
 %%{init: { 'logLevel': 'debug', 'theme': 'dark', 'themeVariables': {
@@ -128,7 +128,7 @@ Section Phase 6 <br> Sustainability + Accessibility
 Who worked on this? : Publishing Team
 All  Phase 6 tasks completed? : Yes
 Section Phase 7 <br> Publication
-Who's working on this? : Managing Editor @ManagingEditor
+Who's working on this? : Managing Editor @ManagingEditor & Publishing Manager @anisa-hawes
 Expected timeframe? : ~10 days
 [REPLACE WITH THREE BACKTICKS ```]
 
