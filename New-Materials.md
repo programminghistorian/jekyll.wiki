@@ -213,3 +213,10 @@ partnership-url: /pt/jisc-tna-parceria
 Adding `\` in front of the `"` is called 'escaping' the quotations marks. That means instructing the code to ignore them as liquid syntax or active code, and simply display them as written.
 
 However, in my experience this _doesn't always work_. The alternative is to replace with angled quotation marks, or 'single quotation marks'.
+
+**13.** If the lesson has been tested, add the following two fields to the YAML header:
+
+```
+lesson-testers: Forename Surname
+tested-date: YYYY/MM/DD
+```
