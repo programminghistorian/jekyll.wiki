@@ -20,9 +20,9 @@ Hello Author @author,
 
 Your lesson has been moved to the final phase of our workflow which is **Phase 7: Publication**.
 
-In this phase, the Managing Editor @ManagingEditor will read your lesson through one more time, to provide final feedback or suggest additional revisions.
+In this phase, I will prepare and stage the lesson files for the Managing Editor NAME @ManagingEditor to review them one last time and provide final feedback or suggest additional revisions. 
 
-When you, your Editor @Editor and the Managing Editor @ManagingEditor agree that the lesson is ready, I will stage it for publication.
+When ManagingEditor and I agree that the lesson is ready, it will be published on the _Programming Historian_ website.
 
 [REPLACE WITH THREE BACKTICKS ```]mermaid
 %%{init: { 'logLevel': 'debug', 'theme': 'dark', 'themeVariables': {
@@ -51,9 +51,9 @@ Hola Author @author,
 
 Your lesson has been moved to the final phase of our workflow which is **Phase 7: Publication**.
 
-In this phase, the Managing Editor @ManagingEditor will read your lesson through one more time, to provide final feedback or suggest additional revisions.
+In this phase, I will prepare and stage the lesson files for the Managing Editor NAME @ManagingEditor to review them one last time and provide final feedback or suggest additional revisions. 
 
-When you, your Editor @Editor and the Managing Editor @ManagingEditor agree that the lesson is ready, I will stage it for publication.
+When ManagingEditor and I agree that the lesson is ready, it will be published on the _Programming Historian_ website.
 
 [REPLACE WITH THREE BACKTICKS ```]mermaid
 %%{init: { 'logLevel': 'debug', 'theme': 'dark', 'themeVariables': {
@@ -82,9 +82,9 @@ Bonjour Author @author,
 
 Your lesson has been moved to the final phase of our workflow which is **Phase 7: Publication**.
 
-In this phase, the Managing Editor @ManagingEditor will read your lesson through one more time, to provide final feedback or suggest additional revisions.
+In this phase, I will prepare and stage the lesson files for the Managing Editor NAME @ManagingEditor to review them one last time and provide final feedback or suggest additional revisions. 
 
-When you, your Editor @Editor and the Managing Editor @ManagingEditor agree that the lesson is ready, I will stage it for publication.
+When ManagingEditor and I agree that the lesson is ready, it will be published on the _Programming Historian_ website.
 
 [REPLACE WITH THREE BACKTICKS ```]mermaid
 %%{init: { 'logLevel': 'debug', 'theme': 'dark', 'themeVariables': {
@@ -113,9 +113,9 @@ Olá Author @author,
 
 Your lesson has been moved to the final phase of our workflow which is **Phase 7: Publication**.
 
-In this phase, the Managing Editor @ManagingEditor will read your lesson through one more time, to provide final feedback or suggest additional revisions.
+In this phase, I will prepare and stage the lesson files for the Managing Editor NAME @ManagingEditor to review them one last time and provide final feedback or suggest additional revisions. 
 
-When you, your Editor @Editor and the Managing Editor @ManagingEditor agree that the lesson is ready, I will stage it for publication.
+When ManagingEditor and I agree that the lesson is ready, it will be published on the _Programming Historian_ website.
 
 [REPLACE WITH THREE BACKTICKS ```]mermaid
 %%{init: { 'logLevel': 'debug', 'theme': 'dark', 'themeVariables': {
