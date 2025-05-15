@@ -38,7 +38,7 @@ Who worked on this? : Author (@name)
 All  Phase 3 tasks completed? : Yes
 Section Phase 4 <br> Open Peer Review
 Who's working on this? : Reviewers (TBC)
-Expected completion date? : ~60 days after request is accepted
+Expected completion date? : ~30 days after request is accepted
 Section Phase 5 <br> Second Revision
 Who's responsible? : Author (@name)
 Expected timeframe? : ~30 days after editor's summary
@@ -74,7 +74,7 @@ Who worked on this? : Author (@name)
 All  Phase 3 tasks completed? : Yes
 Section Phase 4 <br> Open Peer Review
 Who's working on this? : Reviewers (TBC)
-Expected completion date? : ~60 days after request is accepted
+Expected completion date? : ~30 days after request is accepted
 Section Phase 5 <br> Second Revision
 Who's responsible? : Author (@name)
 Expected timeframe? : ~30 days after editor's summary
@@ -110,7 +110,7 @@ Who worked on this? : Author (@name)
 All  Phase 3 tasks completed? : Yes
 Section Phase 4 <br> Open Peer Review
 Who's working on this? : Reviewers (TBC)
-Expected completion date? : ~60 days after request is accepted
+Expected completion date? : ~30 days after request is accepted
 Section Phase 5 <br> Second Revision
 Who's responsible? : Author (@name)
 Expected timeframe? : ~30 days after editor's summary
@@ -146,7 +146,7 @@ Who worked on this? : Author (@name)
 All  Phase 3 tasks completed? : Yes
 Section Phase 4 <br> Open Peer Review
 Who's working on this? : Reviewers (TBC)
-Expected completion date? : ~60 days after request is accepted
+Expected completion date? : ~30 days after request is accepted
 Section Phase 5 <br> Second Revision
 Who's responsible? : Author (@name)
 Expected timeframe? : ~30 days after editor's summary
