@@ -99,12 +99,7 @@ These guidelines are based on a key understanding that we want our readers to be
 **Notebooks in ph-submissions:**
 - Authors may share with us an `.ipynb` file or a link to their notebook in Google Colab. If the latter, we download it from Google Colab as an `.ipynb` file. **Authors should ensure they have cleared all cell outputs before preparing their file.** 
 - We upload this file to the lesson's assets folder by copy and pasting the raw code from a local text editor (TextEdit on Mac, Atom...), and name the file `lesson-slug.ipynb`.
-- Before committing this first upload, we insert a snippet of code which will generate the `Open in Colab` button at the top of the file under
-```
-{
-  "cells": [
-```
-
+- Before committing this first upload, we insert a snippet of code which will generate the `Open in Colab` button at the top of the file:
 ```
 {
    "cell_type": "markdown",
