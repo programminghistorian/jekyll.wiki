@@ -24,6 +24,8 @@ This phase is an opportunity for you to hear feedback from peers in the communit
 
 Editor @editor will invite two reviewers to read your lesson/translation, test your code, and provide constructive feedback. In the spirit of openness, reviews will be posted as comments in this issue (unless you specifically request a closed review).
 
+To ensure that both reviewers can give feedback on the same document, **please do not make any changes to your lesson during this phase.** 
+
 After both reviews, Editor will summarise the suggestions to clarify your priorities in Phase 5: Second Revision.
 
 [REPLACE WITH THREE BACKTICKS ```]mermaid
@@ -59,6 +61,8 @@ Your lesson has been moved to the next phase of our workflow which is **Phase 4:
 This phase is an opportunity for you to hear feedback from peers in the community.
 
 Editor @editor will invite two reviewers to read your lesson/translation, test your code, and provide constructive feedback. In the spirit of openness, reviews will be posted as comments in this issue (unless you specifically request a closed review).
+
+To ensure that both reviewers can give feedback on the same document, **please do not make any changes to your lesson during this phase.** 
 
 After both reviews, Editor will summarise the suggestions to clarify your priorities in Phase 5: Second Revision.
 
@@ -96,6 +100,8 @@ This phase is an opportunity for you to hear feedback from peers in the communit
 
 Editor @editor will invite two reviewers to read your lesson/translation, test your code, and provide constructive feedback. In the spirit of openness, reviews will be posted as comments in this issue (unless you specifically request a closed review).
 
+To ensure that both reviewers can give feedback on the same document, **please do not make any changes to your lesson during this phase.** 
+
 After both reviews, Editor will summarise the suggestions to clarify your priorities in Phase 5: Second Revision.
 
 [REPLACE WITH THREE BACKTICKS ```]mermaid
@@ -131,6 +137,8 @@ Your lesson has been moved to the next phase of our workflow which is **Phase 4:
 This phase is an opportunity for you to hear feedback from peers in the community.
 
 Editor @editor will invite two reviewers to read your lesson/translation, test your code, and provide constructive feedback. In the spirit of openness, reviews will be posted as comments in this issue (unless you specifically request a closed review).
+
+To ensure that both reviewers can give feedback on the same document, **please do not make any changes to your lesson during this phase.** 
 
 After both reviews, Editor will summarise the suggestions to clarify your priorities in Phase 5: Second Revision.
 
