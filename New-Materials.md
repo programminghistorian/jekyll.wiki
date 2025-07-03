@@ -102,8 +102,8 @@ Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu 
 
 Links to other sections within the lesson are formatted as outlined below:
 
-     - Spaces are replaced with hyphens [Unfiltered Frequencies]([#unfiltered-frequencies](https://programminghistorian.org/en/lessons/corpus-analysis-voyant-tools#unfiltered-frequencies))
-     - Where there are apostrophes, we close the gaps between elided words [Qu’est-ce que dplyr ?([#quest-ce-que-dplyr](https://programminghistorian.org/fr/lecons/gestion-manipulation-donnees-r#quest-ce-que-dplyr)) 
+     - Spaces are replaced with hyphens `[Unfiltered Frequencies](#unfiltered-frequencies)`
+     - Where there are apostrophes, we close the gaps between elided words `[Qu’est-ce que dplyr ?(#quest-ce-que-dplyr)` 
      - [Punctuation marks ? or ! are replaced by hyphens, and & would be replaced by two hyphens] **TBC**
 
 Inline icons (small size about the height of a capital letter): ![IconName](http://programminghistorian.github.io/ph-submissions/images/lesson-slug/lesson-slug.png) (or .gif)
