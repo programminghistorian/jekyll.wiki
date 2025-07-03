@@ -48,7 +48,7 @@ Hola @author, nuestro formulario de declaración es para reconocer sus derechos 
 **FR**
 
 ```
-Bonjour @author, notre formulaire de déclaration de droit d'auteur est une occasion de reconnaître le droit d'auteur et de nous accorder la permission de publier la leçon. Pourriez-vous [télécharger ce formulaire](https://programminghistorian.org/assets/forms/Droit-d-auteur-et-authorisation-de-publication.pdf), le compléter et me l'envoyer par courriel (publishing.assistant [@] programminghistorian.org). Merci beaucoup.
+Bonjour @author, notre formulaire de déclaration de droit d'auteur est une occasion de reconnaître le droit d'auteur et de nous accorder la permission de publier la leçon. Pourriez-vous [télécharger ce formulaire](https://programminghistorian.org/assets/forms/Droit-d-auteur-et-authorisation-de-publication.pdf), le compléter et me l'envoyer par courriel (publishing.assistant [@] programminghistorian.org) ? Merci beaucoup.
 ```
 
 **PT**
