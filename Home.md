@@ -52,7 +52,8 @@
 
 ### Administration and Documentation
 #### Members Admin
-[Editorial Team Admin](https://github.com/programminghistorian/jekyll/wiki/editorial-team-admin)      
+[Editorial Team Admin](https://github.com/programminghistorian/jekyll/wiki/editorial-team-admin)   
+[Managing Editors Admin](https://github.com/programminghistorian/jekyll/wiki/Managing-Editors-Admin)   
 [Board of Trustees Admin](https://github.com/programminghistorian/jekyll/wiki/board-of-trustees-admin)
 
 #### Internal Records 
