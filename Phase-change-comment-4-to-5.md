@@ -18,7 +18,7 @@ Hello Author @author,
 
 ### What's happening now?
 
-Your lesson has been moved to the next phase of our workflow which is **Phase 5: Revision 2**.
+Your lesson has been moved to the next phase of our workflow which is **Phase 5: Second Revision**.
 
 This phase is an opportunity for you to revise your draft in response to the peer reviewers' feedback.
 
@@ -39,7 +39,7 @@ timeline
 Section Phase 4 <br> Open Peer Review
 Who worked on this? : Reviewers (@name + @name)
 All  Phase 4 tasks completed? : Yes
-Section Phase 5 <br> Revision 2
+Section Phase 5 <br> Second Revision
 Who's working on this? : Author (@name)
 Expected completion date? : Month 1
 Section Phase 6 <br> Sustainability + Accessibility
@@ -57,7 +57,7 @@ Hola Author @author,
 
 ### What's happening now?
 
-Your lesson has been moved to the next phase of our workflow which is **Phase 5: Revision 2**.
+Your lesson has been moved to the next phase of our workflow which is **Phase 5: Second Revision**.
 
 This phase is an opportunity for you to revise your draft in response to the peer reviewers' feedback.
 
@@ -78,7 +78,7 @@ timeline
 Section Phase 4 <br> Open Peer Review
 Who worked on this? : Reviewers (@name + @name)
 All  Phase 4 tasks completed? : Yes
-Section Phase 5 <br> Revision 2
+Section Phase 5 <br> Second Revision
 Who's working on this? : Author (@name)
 Expected completion date? : Month 1
 Section Phase 6 <br> Sustainability + Accessibility
@@ -96,7 +96,7 @@ Bonjour Author @author,
 
 ### What's happening now?
 
-Your lesson has been moved to the next phase of our workflow which is **Phase 5: Revision 2**.
+Your lesson has been moved to the next phase of our workflow which is **Phase 5: Second Revision**.
 
 This phase is an opportunity for you to revise your draft in response to the peer reviewers' feedback.
 
@@ -117,7 +117,7 @@ timeline
 Section Phase 4 <br> Open Peer Review
 Who worked on this? : Reviewers (@name + @name)
 All  Phase 4 tasks completed? : Yes
-Section Phase 5 <br> Revision 2
+Section Phase 5 <br> Second Revision
 Who's working on this? : Author (@name)
 Expected completion date? : Month 1
 Section Phase 6 <br> Sustainability + Accessibility
@@ -135,7 +135,7 @@ Olá Author @author,
 
 ### What's happening now?
 
-Your lesson has been moved to the next phase of our workflow which is **Phase 5: Revision 2**.
+Your lesson has been moved to the next phase of our workflow which is **Phase 5: Second Revision**.
 
 This phase is an opportunity for you to revise your draft in response to the peer reviewers' feedback.
 
@@ -156,7 +156,7 @@ timeline
 Section Phase 4 <br> Open Peer Review
 Who worked on this? : Reviewers (@name + @name)
 All  Phase 4 tasks completed? : Yes
-Section Phase 5 <br> Revision 2
+Section Phase 5 <br> Second Revision
 Who's working on this? : Author (@name)
 Expected completion date? : Month 1
 Section Phase 6 <br> Sustainability + Accessibility
