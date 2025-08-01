@@ -86,7 +86,7 @@ Datasets include for example a CSV file, or a directory of images for analysis. 
 
 **Notebooks**
 
-If authors choose, they may create a notebook as a supplementary resource to support teaching and learning, **after Phase 4 Open Peer Review is complete**. Notebooks associated with lessons are hosted within our infrastructure so that we can manage them as assets and ensure their sustainability.
+If authors choose, they may create a notebook as a supplementary resource to support teaching and learning, **after Phase 6 Sustainability & Accessibility is complete**. Notebooks associated with lessons are hosted within our infrastructure so that we can manage them as assets and ensure their sustainability.
 
 To support this, we’ve developed some guidelines for authors who choose to integrate notebooks in their lessons. Our aim is to ensure effective maintenance, future translatability, and flexible usability. 
 
