@@ -7,7 +7,7 @@ We have committed to providing alt-text for all figure images, plots and graphs 
 Alt-text is integrated into the liquid syntax we use to include images. The required format is:   
 `{% include figure.html filename="file-name.png" alt="Visual description of figure image" caption="Caption text to display" %}`
 
-There are (lots of) guidance notes about how to write good alt-text around online, but we haven't developed something PH-specific yet.
+There are (lots of) guidance notes about how to write good alt-text around online, but we haven't developed something PH-specific yet. 
 
 We have found [Amy Cesal's guide to Writing Alt Text for Data Visualization](https://medium.com/nightingale/writing-alt-text-for-data-visualization-2a218ef43f81) useful. This guide advises that alt-text for graphs and data visualisations should consist of the following:
 
@@ -32,7 +32,9 @@ Hello @Author,
 
 The syntax which we use to embed figures within our lessons includes an 'alt-text': this descriptive element enables screen readers to read the information conveyed in the images for people with visual impairments, different learning abilities, or who cannot otherwise view them, for example due to a slow internet connection. **It's important to say that 'alt-text' should go further than repeating the figure captions.**
 
-We have found [Amy Cesal's guide to Writing Alt Text for Data Visualization](https://medium.com/nightingale/writing-alt-text-for-data-visualization-2a218ef43f81) useful. This guide advises that alt-text for graphs and data visualisations should consist of the following:
+Bristol University Press has put together a comprehensive article to [guide authors on writing alt text](https://bristoluniversitypress.co.uk/author-hub/production-process/alt-text).
+
+We have also found [Amy Cesal's guide to Writing Alt Text for Data Visualization](https://medium.com/nightingale/writing-alt-text-for-data-visualization-2a218ef43f81) useful. This guide advises that alt-text for graphs and data visualisations should consist of the following:
 
 `alt="[Chart type] of [data type] where [reason for including chart]"` 
 
