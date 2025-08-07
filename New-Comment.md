@@ -49,7 +49,7 @@ Vous trouverez les fichiers ici :
 - images: [/images/lesson-slug](https://github.com/programminghistorian/ph-submissions/tree/gh-pages/images/lesson-slug)
 - assets: [/assets/lesson-slug](https://github.com/programminghistorian/ph-submissions/tree/gh-pages/assets/lesson-slug)
 
-@author, lorsque vous aurez accepté notre invitation à rejoindre le dépot ph-submissions en tant que collaborateur·rice externe, vous aurez la possibilité d'éditer directement vos fichiers. _Nous vous demandons de travailler directement sur les fichiers ci-dessus sans fourcher notre dépot, ni utiliser le système de Pull Requests._
+@author, lorsque vous aurez accepté notre invitation à rejoindre le dépôt ph-submissions en tant que collaborateur·rice externe, vous aurez la possibilité d'éditer directement vos fichiers. _Nous vous demandons de travailler directement sur les fichiers ci-dessus sans fourcher notre dépôt, ni utiliser le système de Pull Requests._
 
 Vous pouvez parcourir l’aperçu de la soumission ici :
 - <http://programminghistorian.github.io/ph-submissions/fr/en-cours/originales/lesson-slug>
@@ -112,7 +112,7 @@ Vous trouverez les fichiers ici :
 - images: [/images/original-lesson-slug](https://github.com/programminghistorian/ph-submissions/tree/gh-pages/images/original-lesson-slug)
 - assets: [/assets/lesson-slug](https://github.com/programminghistorian/ph-submissions/tree/gh-pages/assets/lesson-slug)
 
-@translator, lorsque vous aurez accepté notre invitation à rejoindre le dépot ph-submissions en tant que collaborateur·rice externe, vous aurez la possibilité d'éditer directement vos fichiers. _Nous vous demandons de travailler directement sur les fichiers ci-dessus sans fourcher notre dépot, ni utiliser le système de Pull Requests._
+@translator, lorsque vous aurez accepté notre invitation à rejoindre le dépôt ph-submissions en tant que collaborateur·rice externe, vous aurez la possibilité d'éditer directement vos fichiers. _Nous vous demandons de travailler directement sur les fichiers ci-dessus sans fourcher notre dépôt, ni utiliser le système de Pull Requests._
 
 Vous pouvez parcourir l’aperçu de la soumission ici :
 - <http://programminghistorian.github.io/ph-submissions/fr/en-cours/traductions/lesson-slug>
