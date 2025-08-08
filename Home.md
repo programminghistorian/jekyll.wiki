@@ -34,8 +34,7 @@
 
 ### Communications    
 #### Social Media Documentation    
-[Lesson announcements](https://github.com/programminghistorian/jekyll/wiki/Lesson-announcements)  
-[Workflow Guidance](https://github.com/programminghistorian/jekyll/wiki/workflow-guidance)  
+[Various Guidance](https://github.com/programminghistorian/jekyll/wiki/various-guidance)  
 [Posting schedule](https://github.com/programminghistorian/jekyll/wiki/posting-schedule)  
 
 #### Bulletin   
