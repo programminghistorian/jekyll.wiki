@@ -31,9 +31,8 @@
 - [[Tracking lesson phase changes]]
 
 ### Communications   
-#### Social Media   
-- [[Lesson announcements]]    
-- [[Workflow Guidance]]   
+#### Social Media       
+- [[Various Guidance]]   
 - [[Posting schedule]]   
 
 #### Bulletin
