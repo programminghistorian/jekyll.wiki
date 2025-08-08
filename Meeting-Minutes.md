@@ -236,7 +236,16 @@ Next Meeting: **YYYY-MM-DD**
 
 #### BoT Approved Minutes
 
-This template is used to generate the "Approved" version of the Board of Trustees Meeting Minutes. This must be written and transformed into a `.pdf` file using a text editor on a local computer, then uploaded to the relevant directory. Because the `Logo` and `Stamp of approval` are linked to a file stored on one's own computer, the filename may have to be adapted.
+This template is used to generate the "Approved" version of the Board of Trustees Meeting Minutes. This must be written and transformed into a `.pdf` file using a text editor on a local computer, then uploaded to the relevant directory. 
+- You must save the PH logo and the 'Approved' stamp under the correct filenames: `ph-logo.png` and `APPROVED.png`.
+- `ph-logo.png` and `APPROVED.png` must be saved in the same folder as the Markdown file you are working on in order to display when the file is converted to PDF.
+
+Convert to PDF using VSCode and the `vscode-pdf extension`:
+
+1. Open the Markdown file you want to convert in VS Code.
+2. Open the Command Palette by pressing `Ctrl+Shift+P` (on Windows/Linux) or `Cmd+Shift+P` (on macOS).
+3. In the Command Palette, type "Markdown PDF" and select the option Markdown PDF: Export (pdf).
+4. The extension will then generate and save the PDF file in the same directory as your Markdown file.
 
 ```
 ![Logo](ph-logo.png)
@@ -244,68 +253,7 @@ This template is used to generate the "Approved" version of the Board of Trustee
 ## Board of Trustees Meeting Minutes
 YYYY-MM-DD, 00:00 UTC
 
-**PRESENT:**
-[Names and initials]
-
-**APOLOGIES:**
-[Names and initials]
-
-See also : [Issue XXXX](https://github.com/programminghistorian/jekyll/issues/XXXX)
-
----
-**Notes**
-
-- Quorum is 3 (Article 9.1) and our max size 7 (Article 13)
-- we vote, and in split decisions the chair has the casting vote (Article 10.1)
-- we keep records of decisions (Article 12) and resolutions [GovUK](https://www.gov.uk/running-a-limited-company/company-and-accounting-records)
----
-
-**1. Approval of [Minutes from last meeting](https://github.com/programminghistorian/project-and-business-archive/blob/master/charity/Board-of-Trustees-Meetings/YYYY/filename.md)**
-
--  
-
-**2. Actions status**
-
-- 
-
-**3. ProgHist Directors administration (e.g., changes of address)**
-
-- 
-
-**4. Publishing Managers' Report**
-
-- 
-
-**5. Agenda item**
-
-- 
-
-**6. Agenda item**
-
-- 
-
-**7. Agenda itemH**
-
-- 
-
-**8. Agenda item**
-
-- 
-
-
-**9. Any Other Business**
-
-- 
-
-> **10. Actions to take Forward**
-> - 
-> - 
-> - 
-
-Next Meeting: **YYYY-MM-DD**
-
-To be discussed:
-- 
+[Full Meeting Minutes]
 
 --  
 **END**
