@@ -242,7 +242,7 @@ This template is used to generate the "Approved" version of the Board of Trustee
 
 Convert to PDF using VSCode and the `vscode-pdf extension`:
 
-1. Open the Markdown file you want to convert in VS Code.
+1. Open the Markdown file you want to convert in VS Code. Ensure you have the `vscode-pdf` extension installed in the Extensions menu.
 2. Open the Command Palette by pressing `Ctrl+Shift+P` (on Windows/Linux) or `Cmd+Shift+P` (on macOS).
 3. In the Command Palette, type "Markdown PDF" and select the option Markdown PDF: Export (pdf).
 4. The extension will then generate and save the PDF file in the same directory as your Markdown file.
