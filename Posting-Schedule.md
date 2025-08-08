@@ -64,7 +64,7 @@ They are posted on Friday afternoon (~15:00 UK time) on Bluesky and Mastodon, in
 
 It's useful to double-check the usernames (which are often old Twitter usernames). Quickly search across Bluesky and Mastodon (sometimes Twitter or a personal website can give hints), then find and replace across all four sheets of ph-evergreens-bluesky and ph-evergreens-mastodon. Finally, update the Username Log if needed. (This should become less frequent over time.)
 
-2. Open calls (e.g. Calls for Proposals, Calls for Reviewers, Calls for Editors). Scheduled for the following Tuesday and/or Wednesday. If a third slot is needed, use Friday. Work down the spreadsheet, greying out the posts that have been used in that particular campaign as you go.
+2. Open calls (e.g. Calls for Proposals or Reviewers, upcoming events...). Scheduled for the following Tuesday and/or Wednesday. If a third slot is needed, use Friday. Work down the spreadsheet, greying out the posts that have been used in that particular campaign as you go.
 
 **Resources:** 
 - 'Calls' tab in themed-posts
