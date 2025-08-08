@@ -13,6 +13,8 @@ Contents of this page:
 
 This page offers guidance on how to navigate the various documents supporting our social media workflow, which can be found in the shared `Social Media Documentation` Google Folder.
 
+Further information available on the [Posting Schedule](https://github.com/programminghistorian/jekyll/wiki/Posting-Schedule) Wiki page.
+
 #### Lesson Announcements
 
 Part of our [Checklist Comment](https://github.com/programminghistorian/jekyll/wiki/checklists-comment) asks us to prepare announcement posts to advertise the publication of a new lesson. The templates for these can be found on [this page](https://github.com/programminghistorian/jekyll/wiki/lesson-announcements) of the Wiki, as well as in the `new-lesson-announcements` spreadsheet of the Google Folder.
