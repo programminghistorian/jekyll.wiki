@@ -102,7 +102,7 @@ Files we are preparing for transfer to Jekyll:
 
 Promotion:
 - [ ] Prepare announcement post – @author, would you like to share a Bluesky and/or Mastodon username for us to tag you on our channels?
-- [ ] Prepare evergreen posts – @ManagingEditor, could you please provide 2 posts for future promotion via our social media channels? **Please use the [Bluesky character counter tool](https://nuelink.com/tools/bluesky-character-counter) to ensure the post will fit.** You can add them directly to the `ph-evergreens-bluesky` spreadsheet that has been shared with you, or email them to me at publishing.assistant[@]programminghistorian.org.
+- [ ] Prepare evergreen posts – @ManagingEditor, could you please provide 2 posts for future promotion via our social media channels? **Please use the [Bluesky character counter tool](https://nuelink.com/tools/bluesky-character-counter) to ensure the post will fit.** You can add them directly to the `ph-evergreens-bluesky` spreadsheet that has been shared with you, or email them to me at admin[@]programminghistorian.org.
 
 Publisher's post-publication tasks:
 - [ ] Add lesson slug to the Annual Count of Published Lessons
@@ -170,7 +170,7 @@ Files we are preparing for transfer to Jekyll:
 
 Promotion:
 - [ ] Prepare announcement post – @translator, would you like to share a Bluesky and/or Mastodon username for us to tag you on our channels?
-- [ ] Prepare evergreen posts – @ManagingEditor, could you please provide x2 posts for future promotion via our social media channels? **Please use the [Bluesky character counter tool](https://nuelink.com/tools/bluesky-character-counter) to ensure the post will fit.** You can add them directly to the `ph-evergreens-bluesky` spreadsheet that has been shared with you, or email them to me at publishing.assistant[@]programminghistorian.org.
+- [ ] Prepare evergreen posts – @ManagingEditor, could you please provide x2 posts for future promotion via our social media channels? **Please use the [Bluesky character counter tool](https://nuelink.com/tools/bluesky-character-counter) to ensure the post will fit.** You can add them directly to the `ph-evergreens-bluesky` spreadsheet that has been shared with you, or email them to me at admin[@]programminghistorian.org.
 
 Publisher's post-publication tasks:
 - [ ] Add lesson slug to the Annual Count of Published Lessons
