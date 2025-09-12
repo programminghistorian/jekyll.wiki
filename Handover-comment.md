@@ -43,12 +43,13 @@ This lesson's sustainability + accessibility checks are now complete.
 - gallery avatar: [/gallery](https://github.com/programminghistorian/ph-submissions/blob/gh-pages/gallery/lesson-slug.png)
 
 Promotion:
-- [ ] Template announcement posts
+- [ ] Prepare announcement posts
 - [ ] Prepare evergreen posts – @ManagingEditor, could you please provide x2 posts for future promotion via our social media channels? You can add these directly to the `ph-evergreens-twitter-x` spreadsheet that has been shared with you, or email them to me at publishing.assistant[@]programminghistorian.org.
 
 Publisher's post-publication tasks:
 - [ ] Add lesson slug to the Annual Count of Published Lessons
 - [ ] Update the ph_data folder in the ph-contributors repository 
+- [ ] Update username-log for social media @mentions
 ```
 
 ```
@@ -80,12 +81,13 @@ This lesson's sustainability + accessibility checks are now complete.
 - gallery avatar: [/gallery](https://github.com/programminghistorian/ph-submissions/blob/gh-pages/gallery/lesson-slug.png)
 
 Promotion:
-- [ ] Template announcement posts
+- [ ] Prepare announcement posts
 - [ ] Prepare evergreen posts – @ManagingEditor, could you please provide x2 posts for future promotion via our social media channels? You can add these directly to the `ph-evergreens-twitter-x` spreadsheet that has been shared with you, or email them to me at publishing.assistant[@]programminghistorian.org.
 
 Publisher's post-publication tasks:
 - [ ] Add lesson slug to the Annual Count of Published Lessons
 - [ ] Update the ph_data folder in the ph-contributors repository 
+- [ ] Update username-log for social media @mentions
 ```
 
 ```
@@ -117,12 +119,13 @@ This lesson's sustainability + accessibility checks are now complete.
 - gallery avatar: [/gallery](https://github.com/programminghistorian/ph-submissions/blob/gh-pages/gallery/lesson-slug.png)
 
 Promotion:
-- [ ] Template announcement posts
+- [ ] Prepare announcement posts
 - [ ] Prepare evergreen posts – @ManagingEditor, could you please provide x2 posts for future promotion via our social media channels? You can add these directly to the `ph-evergreens-twitter-x` spreadsheet that has been shared with you, or email them to me at publishing.assistant[@]programminghistorian.org.
 
 Publisher's post-publication tasks:
 - [ ] Add lesson slug to the Annual Count of Published Lessons
 - [ ] Update the ph_data folder in the ph-contributors repository 
+- [ ] Update username-log for social media @mentions
 ```
 
 ```
@@ -154,12 +157,13 @@ This lesson's sustainability + accessibility checks are now complete.
 - gallery avatar: [/gallery](https://github.com/programminghistorian/ph-submissions/blob/gh-pages/gallery/lesson-slug.png)
 
 Promotion:
-- [ ] Template announcement posts
+- [ ] Prepare announcement posts
 - [ ] Prepare evergreen posts – @ManagingEditor, could you please provide x2 posts for future promotion via our social media channels? You can add these directly to the `ph-evergreens-twitter-x` spreadsheet that has been shared with you, or email them to me at publishing.assistant[@]programminghistorian.org.
 
 Publisher's post-publication tasks:
 - [ ] Add lesson slug to the Annual Count of Published Lessons
 - [ ] Update the ph_data folder in the ph-contributors repository 
+- [ ] Update username-log for social media @mentions
 ```
 
 #### Translated lesson  
@@ -193,12 +197,13 @@ This lesson's sustainability + accessibility checks are now complete.
 - assets: [/assets/lesson-slug](https://github.com/programminghistorian/ph-submissions/tree/gh-pages/assets/lesson-slug)
 
 Promotion:
-- [ ] Template announcement posts
+- [ ] Prepare announcement posts
 - [ ] Prepare evergreen posts – @ManagingEditor, could you please provide x2 posts for future promotion via our social media channels? You can add these directly to the `ph-evergreens-twitter-x` spreadsheet that has been shared with you, or email them to me at publishing.assistant[@]programminghistorian.org.
 
 Publisher's post-publication tasks:
 - [ ] Add lesson slug to the Annual Count of Published Lessons
 - [ ] Update the ph_data folder in the ph-contributors repository 
+- [ ] Update username-log for social media @mentions
 ```
 
 ```
@@ -228,12 +233,13 @@ This lesson's sustainability + accessibility checks are now complete.
 - assets: [/assets/lesson-slug](https://github.com/programminghistorian/ph-submissions/tree/gh-pages/assets/lesson-slug)
 
 Promotion:
-- [ ] Template announcement posts
+- [ ] Prepare announcement posts
 - [ ] Prepare evergreen posts – @ManagingEditor, could you please provide x2 posts for future promotion via our social media channels? You can add these directly to the `ph-evergreens-twitter-x` spreadsheet that has been shared with you, or email them to me at publishing.assistant[@]programminghistorian.org.
 
 Publisher's post-publication tasks:
 - [ ] Add lesson slug to the Annual Count of Published Lessons
 - [ ] Update the ph_data folder in the ph-contributors repository 
+- [ ] Update username-log for social media @mentions
 ```
 
 ```
@@ -263,12 +269,13 @@ This lesson's sustainability + accessibility checks are now complete.
 - assets: [/assets/lesson-slug](https://github.com/programminghistorian/ph-submissions/tree/gh-pages/assets/lesson-slug)
 
 Promotion:
-- [ ] Template announcement posts
+- [ ] Prepare announcement posts
 - [ ] Prepare evergreen posts – @ManagingEditor, could you please provide x2 posts for future promotion via our social media channels? You can add these directly to the `ph-evergreens-twitter-x` spreadsheet that has been shared with you, or email them to me at publishing.assistant[@]programminghistorian.org.
 
 Publisher's post-publication tasks:
 - [ ] Add lesson slug to the Annual Count of Published Lessons
 - [ ] Update the ph_data folder in the ph-contributors repository 
+- [ ] Update username-log for social media @mentions
 ```
 
 ```
@@ -298,10 +305,11 @@ This lesson's sustainability + accessibility checks are now complete.
 - assets: [/assets/lesson-slug](https://github.com/programminghistorian/ph-submissions/tree/gh-pages/assets/lesson-slug)
 
 Promotion:
-- [ ] Template announcement posts
+- [ ] Prepare announcement posts
 - [ ] Prepare evergreen posts – @ManagingEditor, could you please provide x2 posts for future promotion via our social media channels? You can add these directly to the `ph-evergreens-twitter-x` spreadsheet that has been shared with you, or email them to me at publishing.assistant[@]programminghistorian.org.
 
 Publisher's post-publication tasks:
 - [ ] Add lesson slug to the Annual Count of Published Lessons
 - [ ] Update the ph_data folder in the ph-contributors repository 
+- [ ] Update username-log for social media @mentions
 ```
