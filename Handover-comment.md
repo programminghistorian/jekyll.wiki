@@ -50,6 +50,7 @@ Publisher's post-publication tasks:
 - [ ] Add lesson slug to the Annual Count of Published Lessons
 - [ ] Update the ph_data folder in the ph-contributors repository 
 - [ ] Update username-log for social media @mentions
+- [ ] Archive file in ph-submissions
 ```
 
 ```
@@ -88,6 +89,7 @@ Publisher's post-publication tasks:
 - [ ] Add lesson slug to the Annual Count of Published Lessons
 - [ ] Update the ph_data folder in the ph-contributors repository 
 - [ ] Update username-log for social media @mentions
+- [ ] Archive file in ph-submissions
 ```
 
 ```
@@ -126,6 +128,7 @@ Publisher's post-publication tasks:
 - [ ] Add lesson slug to the Annual Count of Published Lessons
 - [ ] Update the ph_data folder in the ph-contributors repository 
 - [ ] Update username-log for social media @mentions
+- [ ] Archive file in ph-submissions
 ```
 
 ```
@@ -164,6 +167,7 @@ Publisher's post-publication tasks:
 - [ ] Add lesson slug to the Annual Count of Published Lessons
 - [ ] Update the ph_data folder in the ph-contributors repository 
 - [ ] Update username-log for social media @mentions
+- [ ] Archive file in ph-submissions
 ```
 
 #### Translated lesson  
@@ -204,6 +208,7 @@ Publisher's post-publication tasks:
 - [ ] Add lesson slug to the Annual Count of Published Lessons
 - [ ] Update the ph_data folder in the ph-contributors repository 
 - [ ] Update username-log for social media @mentions
+- [ ] Archive file in ph-submissions
 ```
 
 ```
@@ -240,6 +245,7 @@ Publisher's post-publication tasks:
 - [ ] Add lesson slug to the Annual Count of Published Lessons
 - [ ] Update the ph_data folder in the ph-contributors repository 
 - [ ] Update username-log for social media @mentions
+- [ ] Archive file in ph-submissions
 ```
 
 ```
@@ -276,6 +282,7 @@ Publisher's post-publication tasks:
 - [ ] Add lesson slug to the Annual Count of Published Lessons
 - [ ] Update the ph_data folder in the ph-contributors repository 
 - [ ] Update username-log for social media @mentions
+- [ ] Archive file in ph-submissions
 ```
 
 ```
@@ -312,4 +319,5 @@ Publisher's post-publication tasks:
 - [ ] Add lesson slug to the Annual Count of Published Lessons
 - [ ] Update the ph_data folder in the ph-contributors repository 
 - [ ] Update username-log for social media @mentions
+- [ ] Archive file in ph-submissions
 ```
