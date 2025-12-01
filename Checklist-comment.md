@@ -107,7 +107,8 @@ Promotion:
 Publisher's post-publication tasks:
 - [ ] Add lesson slug to the Annual Count of Published Lessons
 - [ ] Update the ph_data folder in the ph-contributors repository 
-- [ ] Update username-log for social media @mentions
+- [ ] Update username-log for social media @mentions. 
+- [ ] Archive ph-submissions `.md` file
 ```
 
 
@@ -176,5 +177,6 @@ Promotion:
 Publisher's post-publication tasks:
 - [ ] Add lesson slug to the Annual Count of Published Lessons
 - [ ] Update the ph_data folder in the ph-contributors repository 
-- [ ] Update username-log for social media @mentions
+- [ ] Update username-log for social media @mentions 
+- [ ] Archive ph-submissions `.md` file
 ```
