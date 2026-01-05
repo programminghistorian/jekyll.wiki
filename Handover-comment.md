@@ -44,7 +44,7 @@ This lesson's sustainability + accessibility checks are now complete.
 
 Promotion:
 - [ ] Prepare announcement posts
-- [ ] Prepare evergreen posts – @ManagingEditor, could you please provide x2 posts for future promotion via our social media channels? You can add these directly to the `ph-evergreens-twitter-x` spreadsheet that has been shared with you, or email them to me at admin[@]programminghistorian.org.
+- [ ] Prepare evergreen posts – @ManagingEditor, could you please provide x2 posts for future promotion via our social media channels? You can add these directly to the `ph-evergreens-bluesky` + `ph-evergreens-mastodon` spreadsheets that have been shared with you, or email them to me at admin[@]programminghistorian.org.
 
 Publisher's post-publication tasks:
 - [ ] Add lesson slug to the Annual Count of Published Lessons
@@ -83,7 +83,7 @@ This lesson's sustainability + accessibility checks are now complete.
 
 Promotion:
 - [ ] Prepare announcement posts
-- [ ] Prepare evergreen posts – @ManagingEditor, could you please provide x2 posts for future promotion via our social media channels? You can add these directly to the `ph-evergreens-twitter-x` spreadsheet that has been shared with you, or email them to me at admin[@]programminghistorian.org.
+- [ ] Prepare evergreen posts – @ManagingEditor, could you please provide x2 posts for future promotion via our social media channels? You can add these directly to the `ph-evergreens-bluesky` + `ph-evergreens-mastodon` spreadsheets that have been shared with you, or email them to me at admin[@]programminghistorian.org.
 
 Publisher's post-publication tasks:
 - [ ] Add lesson slug to the Annual Count of Published Lessons
@@ -122,7 +122,7 @@ This lesson's sustainability + accessibility checks are now complete.
 
 Promotion:
 - [ ] Prepare announcement posts
-- [ ] Prepare evergreen posts – @ManagingEditor, could you please provide x2 posts for future promotion via our social media channels? You can add these directly to the `ph-evergreens-twitter-x` spreadsheet that has been shared with you, or email them to me at admin[@]programminghistorian.org.
+- [ ] Prepare evergreen posts – @ManagingEditor, could you please provide x2 posts for future promotion via our social media channels? You can add these directly to the `ph-evergreens-bluesky` + `ph-evergreens-mastodon` spreadsheets that have been shared with you, or email them to me at admin[@]programminghistorian.org.
 
 Publisher's post-publication tasks:
 - [ ] Add lesson slug to the Annual Count of Published Lessons
@@ -161,7 +161,7 @@ This lesson's sustainability + accessibility checks are now complete.
 
 Promotion:
 - [ ] Prepare announcement posts
-- [ ] Prepare evergreen posts – @ManagingEditor, could you please provide x2 posts for future promotion via our social media channels? You can add these directly to the `ph-evergreens-twitter-x` spreadsheet that has been shared with you, or email them to me at admin[@]programminghistorian.org.
+- [ ] Prepare evergreen posts – @ManagingEditor, could you please provide x2 posts for future promotion via our social media channels? You can add these directly to the `ph-evergreens-bluesky` + `ph-evergreens-mastodon` spreadsheets that have been shared with you, or email them to me at admin[@]programminghistorian.org.
 
 Publisher's post-publication tasks:
 - [ ] Add lesson slug to the Annual Count of Published Lessons
@@ -202,7 +202,7 @@ This lesson's sustainability + accessibility checks are now complete.
 
 Promotion:
 - [ ] Prepare announcement posts
-- [ ] Prepare evergreen posts – @ManagingEditor, could you please provide x2 posts for future promotion via our social media channels? You can add these directly to the `ph-evergreens-twitter-x` spreadsheet that has been shared with you, or email them to me at admin[@]programminghistorian.org.
+- [ ] Prepare evergreen posts – @ManagingEditor, could you please provide x2 posts for future promotion via our social media channels? You can add these directly to the `ph-evergreens-bluesky` + `ph-evergreens-mastodon` spreadsheets that have been shared with you, or email them to me at admin[@]programminghistorian.org.
 
 Publisher's post-publication tasks:
 - [ ] Add lesson slug to the Annual Count of Published Lessons
@@ -239,7 +239,7 @@ This lesson's sustainability + accessibility checks are now complete.
 
 Promotion:
 - [ ] Prepare announcement posts
-- [ ] Prepare evergreen posts – @ManagingEditor, could you please provide x2 posts for future promotion via our social media channels? You can add these directly to the `ph-evergreens-twitter-x` spreadsheet that has been shared with you, or email them to me at admin[@]programminghistorian.org.
+- [ ] Prepare evergreen posts – @ManagingEditor, could you please provide x2 posts for future promotion via our social media channels? You can add these directly to the `ph-evergreens-bluesky` + `ph-evergreens-mastodon` spreadsheets that have been shared with you, or email them to me at admin[@]programminghistorian.org.
 
 Publisher's post-publication tasks:
 - [ ] Add lesson slug to the Annual Count of Published Lessons
@@ -276,7 +276,7 @@ This lesson's sustainability + accessibility checks are now complete.
 
 Promotion:
 - [ ] Prepare announcement posts
-- [ ] Prepare evergreen posts – @ManagingEditor, could you please provide x2 posts for future promotion via our social media channels? You can add these directly to the `ph-evergreens-twitter-x` spreadsheet that has been shared with you, or email them to me at admin[@]programminghistorian.org.
+- [ ] Prepare evergreen posts – @ManagingEditor, could you please provide x2 posts for future promotion via our social media channels? You can add these directly to the `ph-evergreens-bluesky` + `ph-evergreens-mastodon` spreadsheets that have been shared with you, or email them to me at admin[@]programminghistorian.org.
 
 Publisher's post-publication tasks:
 - [ ] Add lesson slug to the Annual Count of Published Lessons
@@ -313,7 +313,7 @@ This lesson's sustainability + accessibility checks are now complete.
 
 Promotion:
 - [ ] Prepare announcement posts
-- [ ] Prepare evergreen posts – @ManagingEditor, could you please provide x2 posts for future promotion via our social media channels? You can add these directly to the `ph-evergreens-twitter-x` spreadsheet that has been shared with you, or email them to me at admin[@]programminghistorian.org.
+- [ ] Prepare evergreen posts – @ManagingEditor, could you please provide x2 posts for future promotion via our social media channels? You can add these directly to the `ph-evergreens-bluesky` + `ph-evergreens-mastodon` spreadsheets that have been shared with you, or email them to me at admin[@]programminghistorian.org.
 
 Publisher's post-publication tasks:
 - [ ] Add lesson slug to the Annual Count of Published Lessons
