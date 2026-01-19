@@ -208,13 +208,201 @@ Our English journal will open its next annual submission window in October YYYY.
 Call for Proposals text:
 
 ```
-TO BE TRANSLATED
+_[Programming Historian en español](/es/lecciones)_ busca propuestas para lecciones nuevas o traducciones para su publicación a lo largo de YYYY. Entendemos que los calendarios académicos son diferentes en cada hemisferio y por eso hemos creado dos fechas de entrega: simplemente envía tu trabajo dentro de la fecha que aplique a tu ubicación.
+
+- **Apertura de la convocatoria**: DD de MM de YYYY  
+- **Fecha límite para la presentación de propuestas si vives/trabajas en el Hemisferio Norte**:   
+DD de MM de YYYY a medianoche en tu hora local  
+- **Fecha límite para la presentación de propuestas si vives/trabajas en el Hemisferio Sur**:   
+DD de MM de YYYY a medianoche en tu hora local  
+
+## ¿Qué es una lección de _Programming Historian_?
+
+Una lección de _Programming Historian_ es un recurso de aprendizaje práctico que permite a nuestra audiencia desarrollar nuevos conocimientos prácticos sobre un método computacional o una herramienta digital. Nuestro objetivo es que se pueda aplicar lo aprendido para adquirir, transformar, analizar, visualizar o gestionar datos en sus propias investigaciones.
+
+Las mejores lecciones combinan conjunto de datos reales y código que todos puedan probar y modificar. Pero lo que las hace especiales es que van más allá: incluyen reflexiones sobre las decisiones metodológicas a tomar y exploran alternativas o herramientas diferentes. Esto es lo que diferencia una lección de _Programming Historian_ de la documentación de software.
+
+Nuestras lecciones están pensadas para quienes investigan en humanidades y ciencias sociales, aunque también las leen personas autodidactas con otros intereses. Los animamos a escribir como si estuvieran explicando su método a una colega o un compañero: Así logramos que sean más accesibles. 
+
+## ¿Cuáles son los beneficios de escribir una lección para _Programming Historian_?
+
+Nuestras lecciones ayudan a nuestra audiencia a aprender cosas nuevas, pero escribir también te beneficia a ti. Explicarle a otros cómo funciona una metodología o herramienta te obliga a entender mejor lo que haces. Te ayuda a crecer como investigador/a crítico/a e intencional y es una buena oportunidad para mejorar tu escritura o traducción técnica. Te animamos a escribir sobre un método, herramienta o conjunto de datos que conozcas bien, algo que hayas aplicado, adaptado o mejorado en tu propia investigación y pedagogía. 
+
+## Cómo enviar una propuesta
+
+Hemos creado un [formulario de Google](https://tinyurl.com/propuestas-YYYY-enviar) que puedes enviarnos directamente en línea. También hay [una versión en texto sin formato](/assets/forms/convocatoria-de-propuestas.txt) que puedes enviarnos [por correo electrónico](espanol@programminghistorian.org) si lo prefieres.  
+
+Hay espacio para que nos cuentes sobre el caso de uso de investigación que te gustaría destacar en la lección y para que expliques cómo has utilizado este método y/o herramienta como parte de tu trabajo en el ámbito de las humanidades o ciencias sociales. 
+
+Nuestras preguntas te animarán a reflexionar detenidamente sobre cómo tu elección de software, lenguajes de programación y conjunto de datos o casos de estudio pueden respaldar nuestro compromiso con la apertura de datos e información. 
+
+También te pediremos que describas cualquier requisito técnico y posibles limitaciones de acceso a este método o herramienta, ya que quienes nos leen lo hacen desde diversas regiones, con sistemas operativos diferentes y cuentan con recursos informáticos variados.
+
+Para nosotros es importante que nuestras lecciones puedan adaptarse para su uso en contextos de investigación multilingües, por lo que te pedimos que consideres si tu método o herramienta podría aplicarse o adaptarse para trabajar con datos en otros idiomas. 
+
+Si propones una traducción, el formulario brinda también la oportunidad de reflexionar sobre cómo podrías adaptar o localizar el ejemplo de la investigación o el conjunto de datos de la lección original para un público de habla hispana. También te pediremos que compartas una breve muestra de la traducción. 
+
+Al final del formulario, te damos la opción de proporcionar enlaces a ejemplos de código o a un borrador de la lección. 
+
+
+## Ideas para propuestas
+
+La edición en español de _Programming Historian_ está buscando propuestas que complementen nuestro catálogo de lecciones. Te invitamos a explorar nuestro directorio para ver qué tenemos ya y que pienses qué podrías aportar. Tienes dos opciones: 
+
+1. Proponer una lección original en español: Nos interesan especialmente las lecciones enfocadas en/o desde Latinoamérica y el Caribe, sobre computación mínima (_minimal computing_), modelos de lenguaje pequeños (SLM) o inteligencia artificial, en sus varias formas. No obstante, también consideraremos propuestas fuera de estos temas. 
+2. Proponer la traducción al español de una lección publicada en [portugués](/pt/licoes/), [inglés](/en/lessons/) o [francés](/fr/lecons/) de otra edición de _Programming Historian_. En esta convocatoria, nos gustaría especialmente impulsar la traducción de lecciones como las siguientes o similares: 
+
+Del inglés:  
+- LESSON   
+- LESSON  
+- LESSON  
+
+Del francés: 
+- LESSON   
+- LESSON  
+- LESSON  
+
+Del portugués:   
+- LESSON   
+- LESSON  
+- LESSON  
+
+**Si tienes una idea, envíanos tu propuesta antes del día DD de MM (Hemisferio Norte) o DD de MM (Hemisferio Sur) de YYYY**
+
+Nuestro equipo editorial revisará todas las propuestas y te responderemos en un plazo de 30 días tras la fecha límite de la convocatoria. Evaluamos las propuestas por su servicio a las necesidades de la comunidad y su alineamiento con los objetivos de nuestra revista: apertura, acceso global, multilingüismo y sostenibilidad. **Una vez notificadas, las propuestas seleccionadas contarán con 45 días para entregar el primer borrador.** Las lecciones no deben exceder las 8.000 palabras (incluyendo el código), teniendo la mayoría de las lecciones entre 4.000 y 6.000 palabras.
+
+>Creemos en la diversidad e igualdad de acceso en las humanidades digitales, así que te animamos especialmente a enviar propuestas si eres mujer, miembro de grupos marginalizados, LGTBQ+ o del Sur Global. Con esta convocatoria, queremos visibilizar y apoyar a comunidades hispanohablantes y multilingües.  
+
+## Preguntas
+
+Si tienes alguna pregunta, puedes escribir a la Jefa de redacción de _Programming Historian_ en español, [Jennifer Isasi](mailto:espanol@programminghistorian.org) o a nuestra Directora de publicaciones [Anisa Hawes](mailto:admin@programminghistorian.org).
+
+## Quiénes somos: _Programming Historian_
+
+Desde 2012, _Programmin Historian_ ofrece más de 250 lecciones revisadas por pares, para principiantes y expertos y disponibles en múltiples idiomas. Nuestras lecciones ayudan a los humanistas a aprender sobre herramientas, técnicas y flujos de trabajo digitales para mejorar su investigación. En los últimos años hemos crecido y ahora contamos con ediciones en [español](/es/lecciones), [inglés](/en/lessons) [francés](/fr/lecons/) y [portugués](/pt/licoes/). Somos Diamond Open Access: Los autores conservan sus derechos, no hay costos para publicar en nuestra revista, todo pasa por una revisión por pares en abierto y es de acceso libre para nuestra audiencia. 
+Funcionamos como una iniciativa impulsada por voluntarios, con el apoyo de la junta directiva de ProgHist Ltd (una organización sin fines de lucro), un pequeño equipo editorial y una comunidad global de colaboradores. Nuestra financiación proviene de una red de organizaciones en constante crecimiento de Europa, Canadá, EEUU y América Latina que creen en nosotros y apoyan nuestro trabajo a través del [Programa de Instituciones Asociadas](/es/pia).
 ```
 
 Plain text proposal form:
 
 ```
-TO BE TRANSLATED
+## Propuesta de lección para Programming Historian (versión en español)
+
+_Programming Historian_ en español los invita al envío de propuestas para nuevas lecciones y traducciones.
+
+Animamos a los posibles autores a reflexionar detenidamente sobre cómo su propuesta podría enriquecer nuestra oferta formativa. 
+
+Pueden consultar nuestra revista (https://programminghistorian.org/es/lecciones/) para descubrir qué contenido ya está disponible y considerar qué podrían aportar.
+
+Si el método o enfoque sobre el que te interesa escribir una lección ya está representado en las ediciones en [inglés](https://programminghistorian.org/en/lessons/), [francés](https://programminghistorian.org/fr/lecons/) o [portugués](https://programminghistorian.org/pt/licoes/) de _Programming Historian_, también te queremos invitar a presentar propuestas para traducir esas lecciones originales al español. Consulta la lista de traducciones a las que estamos dando prioridad para su desarrollo.
+
+¿Tienes alguna pregunta? Por favor, escribe a la editora jefe de _Programming Historian en español_, Jennifer Isasi (espanol@programminghistorian.org) o a nuestra directora de publicaciones, Anisa Hawes (admin@programminghistorian.org), en inglés.
+
+---
+
+Nombre:  
+Email:
+Localización: 
+Ayúdanos a saber desde dónde nos escribes para verificar que la fecha de entrega sea la que corresponde a tu región.
+
+¿Qué tipo de lección propones?
+- [ ] Una lección original en español *Por favor, vaya a la Sección 2*
+- [ ] Traducción al español de una lección original existente en inglés, francés o portugués. *Por favor, vaya a la Sección 3*
+
+---
+
+### Sección 2: Lección original en español 
+
+Responde a las siguientes preguntas si propones una lección *original* en español.
+
+a). ¿Cuál es el título que propones para la lección?
+
+Sugerimos un título breve y descriptivo:
+
+- Comienza con un verbo o un sustantivo para definir la actividad, el método o el proceso de aprendizaje principal.
+- Identifica el tipo de datos con los que los lectores trabajarán en la lección
+- Menciona las herramientas, bibliotecas de software o lenguajes de programación clave que utilizarán los lectores.
+
+
+1.¿Qué pueden esperar aprender los lectores de la lección que propones?
+[3-4 oraciones]
+
+2. Por favor, explícanos cómo tu propuesta podría apoyar, ampliar o complementar las lecciones que ya hemos publicado.
+Utiliza estas preguntas para estructurar tu respuesta:
+- ¿A qué lección(es) existente(s) de _Programming Historian_ podría tu propuesta servir como introducción fundamental?
+- ¿A qué lección(es) existente(s) de _Programming Historian_ podría tu propuesta aportar un avance o una ampliación?
+- ¿Cómo podría su propuesta cubrir una laguna en nuestro catálogo de lecciones?
+[200-300 palabras]
+
+
+3. Por favor, comparte algunas ideas sobre cómo llegaste a utilizar este método o herramienta como parte de tu trabajo en el ámbito de las humanidades:
+[100-300 palabras]
+
+
+4. Por favor, cuéntanos sobre el estudio de caso de investigación que propones incluir en tu lección.
+- Las lecciones exitosas se basan en conjuntos de datos reales y código de ejemplo con los que los lectores pueden interactuar y experimentar.
+[100-300 palabras]
+
+
+5. Por favor, explica cómo tu elección de software y datos respalda nuestro compromiso con la transparencia:
+Abogamos por el uso de software de código abierto, lenguajes de programación abiertos y conjuntos de datos de acceso abierto siempre que sea posible.
+Utiliza estas preguntas para estructurar tu respuesta:
+- ¿Qué software de código abierto, herramientas abiertas, lenguajes de programación abiertos o conjuntos de datos abiertos utiliza esta lección?
+- ¿Qué software propietario o herramientas comerciales (si las hay) utiliza esta lección? Recomendamos encarecidamente a los autores que elijan alternativas de código abierto.
+- ¿Qué costes (si los hay) se requieren para utilizar esta herramienta? ¿El acceso requiere que los usuarios proporcionen información de la tarjeta de crédito?
+[100-300 palabras]
+
+
+6. Por favor, proporciónanos información sobre cómo se podría aplicar o adaptar tu método o herramienta para su uso en idiomas distintos del español:
+
+Tenemos una clara preferencia por las metodologías y herramientas que se puedan utilizar en contextos de investigación multilingües, pero no es obligatorio. [100-300 palabras]
+
+7. Por favor, describe cualquier requisito técnico y posibles limitaciones de acceso para utilizar este método o herramienta:
+- Nuestros lectores trabajan con diferentes sistemas operativos y disponen de recursos informáticos variados.
+[100-200 palabras]
+
+
+8. Enlace opcional al código de ejemplo o a un borrador de un extracto de esta lección propuesta en tu repositorio personal de GitHub:
+
+
+---
+
+### Sección 3: Traducciones al español
+
+Responde a las siguientes preguntas si propones una traducción al español de una lección original existente en inglés, francés o portugués.
+
+a). ¿Cuál es el título de la lección que desea traducir (en el idioma original)?
+
+b). ¿Cuál es tu propuesta de traducción del título al español?
+
+c). Por favor, comparte un enlace a la lección que deseas traducir:
+
+
+1. Por favor, proporciona una muestra de traducción de entre 300 y 400 palabras. Te sugerimos que traduzcas los párrafos iniciales de la lección que deseas traducir.
+[300-400 palabras]
+
+
+2. ¿Por qué crees que esta lección en particular sería valiosa para traducir al español?
+- Consulta la lista de traducciones a las que damos prioridad para su desarrollo en nuestra convocatoria.
+- Si la lección que propones traducir no se encuentra en esta lista, de todos modos nos gustaría saber tu opinión.
+[200-300 palabras]
+
+
+3. Por favor, comparte algunas ideas sobre cómo llegaste a utilizar este método o herramienta como parte de tu trabajo en el ámbito de las humanidades:
+[100-300 palabras]
+
+
+4. Por favor, explícanos cómo planeas adaptar o localizar el estudio de caso de investigación, basado en la lección original, para un público hispanohablante.
+- Las lecciones exitosas se basan en conjuntos de datos reales y código de ejemplo con los que los lectores pueden interactuar y experimentar.
+[100-300 palabras]
+
+
+5. Enlace opcional al código de ejemplo o a un borrador de esta traducción propuesta en tu repositorio personal de GitHub:
+
+
+---
+
+Por favor, envía este formulario a nuestra directora de publicaciones, Anisa Hawes (admin@programminghistorian.org).
 ```
 
 
