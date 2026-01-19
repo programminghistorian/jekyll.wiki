@@ -405,6 +405,22 @@ c). Por favor, comparte un enlace a la lección que deseas traducir:
 Por favor, envía este formulario a nuestra directora de publicaciones, Anisa Hawes (admin@programminghistorian.org).
 ```
 
+#### Text boxes on website
+
+- **When call is open**
+```
+<div class="alert alert-success">
+Nuestra edición en español está buscando propuestas para nuevas lecciones originales o traducciones que se considerarán para su publicación en YYYY. Obtenga más información en nuestra <a href='/posts/convocatoria-de-propuestas'>convocatoria de propuestas</a>
+</div>
+```
+
+- **When call is closed** TO BE TRANSLATED 
+```
+<div class="alert alert-success">
+Our English journal will open its next annual submission window in October YYYY. In the meantime, you may find it useful to <a href="/posts/MOST-RECENT-CFP">consult our past call for proposals</a> (closed in January YYYY).
+</div>
+```
+
 
 ## Français
 
