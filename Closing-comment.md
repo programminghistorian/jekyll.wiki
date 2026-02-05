@@ -22,6 +22,9 @@ We appreciate your help to circulate our social media announcements about this l
 Bluesky: https://bsky.app/profile/proghist.bsky.social/post/xxxx
 Mastodon: https://hcommons.social/@proghist/xxxx
 
+We'll also highlight this lesson in the next edition of our quarterly newsletter Bulletin // Boletín // Bulletin // Boletim.
+
+
 ---
 
 
