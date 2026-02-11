@@ -24,7 +24,7 @@ This phase is an opportunity for you to revise your draft in response to the pee
 
 Editor @editor has summarised their suggestions, but feel free to ask questions if you are unsure.
 
-Please make revisions via direct commits to your file: [/en/drafts/originals/lesson-slug.md](https://github.com/programminghistorian/ph-submissions/blob/gh-pages/en/drafts/originals/lesson-slug.md). @charlottejmc and I are here to help if you encounter any difficulties.
+Please make revisions via direct commits to your file: [/en/drafts/originals/lesson-slug.md](https://github.com/programminghistorian/ph-submissions/blob/gh-pages/en/drafts/originals/lesson-slug.md). I'm here to help if you encounter any difficulties.
 
 When you and Editor are both happy with the revised draft, the Managing Editor @ManagingEditor will read it through before we move forward to Phase 6: Sustainability + Accessibility.
 
@@ -63,7 +63,7 @@ This phase is an opportunity for you to revise your draft in response to the pee
 
 Editor @editor has summarised their suggestions, but feel free to ask questions if you are unsure.
 
-Please make revisions via direct commits to your file: [/es/borradores/originales/lesson-slug.md](https://github.com/programminghistorian/ph-submissions/blob/gh-pages/es/borradores/originales/lesson-slug.md). @charlottejmc and I are here to help if you encounter any difficulties.
+Please make revisions via direct commits to your file: [/es/borradores/originales/lesson-slug.md](https://github.com/programminghistorian/ph-submissions/blob/gh-pages/es/borradores/originales/lesson-slug.md). I'm here to help if you encounter any difficulties.
 
 When you and Editor are both happy with the revised draft, the Managing Editor @ManagingEditor will read it through before we move forward to Phase 6: Sustainability + Accessibility.
 
@@ -102,7 +102,7 @@ This phase is an opportunity for you to revise your draft in response to the pee
 
 Editor @editor has summarised their suggestions, but feel free to ask questions if you are unsure.
 
-Please make revisions via direct commits to your file: [/fr/en-cours/originales/lesson-slug.md](https://github.com/programminghistorian/ph-submissions/blob/gh-pages/fr/en-cours/originales/lesson-slug.md). @charlottejmc and I are here to help if you encounter any difficulties.
+Please make revisions via direct commits to your file: [/fr/en-cours/originales/lesson-slug.md](https://github.com/programminghistorian/ph-submissions/blob/gh-pages/fr/en-cours/originales/lesson-slug.md). I'm here to help if you encounter any difficulties.
 
 When you and Editor are both happy with the revised draft, the Managing Editor @ManagingEditor will read it through before we move forward to Phase 6: Sustainability + Accessibility.
 
@@ -141,7 +141,7 @@ This phase is an opportunity for you to revise your draft in response to the pee
 
 Editor @editor has summarised their suggestions, but feel free to ask questions if you are unsure.
 
-Please make revisions via direct commits to your file: [/pt/esbocos/originais/lesson-slug.md](https://github.com/programminghistorian/ph-submissions/blob/gh-pages/pt/esbocos/originais/lesson-slug.md). @charlottejmc and I are here to help if you encounter any difficulties.
+Please make revisions via direct commits to your file: [/pt/esbocos/originais/lesson-slug.md](https://github.com/programminghistorian/ph-submissions/blob/gh-pages/pt/esbocos/originais/lesson-slug.md). I'm here to help if you encounter any difficulties.
 
 When you and Editor are both happy with the revised draft, the Managing Editor @ManagingEditor will read it through before we move forward to Phase 6: Sustainability + Accessibility.
 
