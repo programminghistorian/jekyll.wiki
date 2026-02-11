@@ -28,7 +28,7 @@ OR
 
 I've checked to ensure that you have the 'write access' you'll need to edit your draft directly. 
 
-We ask authors to work on their own files with direct commits: _we prefer you don't fork our repo, or use the Pull Request system to edit in ph-submissions_. You can make direct commits to your file here: [/en/drafts/originals/lesson-slug.md](https://github.com/programminghistorian/ph-submissions/blob/gh-pages/en/drafts/originals/lesson-slug.md). @charlottejmc and I can help if you encounter any practical problems! 
+We ask authors to work on their own files with direct commits: _we prefer you don't fork our repo, or use the Pull Request system to edit in ph-submissions_. You can make direct commits to your file here: [/en/drafts/originals/lesson-slug.md](https://github.com/programminghistorian/ph-submissions/blob/gh-pages/en/drafts/originals/lesson-slug.md). I can help if you encounter any practical problems! 
 
 When you and Editor are both happy with the revised draft, we will move forward to Phase 4: Open Peer Review.
 
@@ -71,7 +71,7 @@ OR
 
 I've checked to ensure that you have the 'write access' you'll need to edit your draft directly. 
 
-We ask authors to work on their own files with direct commits: _we prefer you don't fork our repo, or use the Pull Request system to edit in ph-submissions_. You can make direct commits to your file here: [/es/borradores/originales/lesson-slug.md](https://github.com/programminghistorian/ph-submissions/blob/gh-pages/es/borradores/originales/lesson-slug.md). @charlottejmc and I can help if you encounter any practical problems! 
+We ask authors to work on their own files with direct commits: _we prefer you don't fork our repo, or use the Pull Request system to edit in ph-submissions_. You can make direct commits to your file here: [/es/borradores/originales/lesson-slug.md](https://github.com/programminghistorian/ph-submissions/blob/gh-pages/es/borradores/originales/lesson-slug.md). I can help if you encounter any practical problems! 
 
 When you and Editor are both happy with the revised draft, we will move forward to Phase 4: Open Peer Review.
 
@@ -114,7 +114,7 @@ OR
 
 I've checked to ensure that you have the 'write access' you'll need to edit your draft directly. 
 
-We ask authors to work on their own files with direct commits: _we prefer you don't fork our repo, or use the Pull Request system to edit in ph-submissions_. You can make direct commits to your file here: [/fr/en-cours/originales/lesson-slug.md](https://github.com/programminghistorian/ph-submissions/blob/gh-pages/fr/en-cours/originales/lesson-slug.md). @charlottejmc and I can help if you encounter any practical problems! 
+We ask authors to work on their own files with direct commits: _we prefer you don't fork our repo, or use the Pull Request system to edit in ph-submissions_. You can make direct commits to your file here: [/fr/en-cours/originales/lesson-slug.md](https://github.com/programminghistorian/ph-submissions/blob/gh-pages/fr/en-cours/originales/lesson-slug.md). I can help if you encounter any practical problems! 
 
 When you and Editor are both happy with the revised draft, we will move forward to Phase 4: Open Peer Review.
 
@@ -157,7 +157,7 @@ OR
 
 I've checked to ensure that you have the 'write access' you'll need to edit your draft directly. 
 
-We ask authors to work on their own files with direct commits: _we prefer you don't fork our repo, or use the Pull Request system to edit in ph-submissions_. You can make direct commits to your file here: [/pt/esbocos/originais/lesson-slug.md](https://github.com/programminghistorian/ph-submissions/blob/gh-pages/pt/esbocos/originais/lesson-slug.md). @charlottejmc and I can help if you encounter any practical problems! 
+We ask authors to work on their own files with direct commits: _we prefer you don't fork our repo, or use the Pull Request system to edit in ph-submissions_. You can make direct commits to your file here: [/pt/esbocos/originais/lesson-slug.md](https://github.com/programminghistorian/ph-submissions/blob/gh-pages/pt/esbocos/originais/lesson-slug.md). I can help if you encounter any practical problems! 
 
 When you and Editor are both happy with the revised draft, we will move forward to Phase 4: Open Peer Review.
 
