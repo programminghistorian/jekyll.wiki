@@ -9,8 +9,7 @@ Contents of this page:
 
 ---
 
-![Screenshot 2024-07-17 at 18 44 07](https://github.com/user-attachments/assets/c62a60ff-ce46-4d1a-a95e-52f2651845a1)
-
+![Screenshot 2026-02-19 at 00 02 22](https://github.com/user-attachments/assets/8ef3ff99-d8d0-4047-b836-198c43a28daa)
 
 ### Publisher: ProgHist Ltd
 
@@ -19,24 +18,18 @@ Contents of this page:
 **Chair of Trustees**  
 James Baker (Finance Manager) 
 
-**Deputy Chair of Trustees**  
-Adam Crymble
-
 **Board of Trustees**  
-Zoe LeBlanc (Technical Advisor)  
-Sofia Papastamkou  
-Jessica Parr  
+Adam Crymble  
 Riva Quiroga  
 Anna-Maria Sichani  
+Jennifer Isasi  
+Adam Farquhar  
 
 
 --
 
 **Publishing Manager**  
 Anisa Hawes
-
-**Publishing Assistant**  
-Charlotte Chevrie
 
 **Copyeditors**  
 **Lesson Maintainers**  
