@@ -95,7 +95,7 @@ J'ai diffusé cette proposition au sein de l'équipe française afin d'obtenir l
 Le dossier de soumission doit inclure&nbsp;:
 
 - Le texte de la leçon (écrit en Markdown)
-  - Pour vous guider, nous vous recommandons la leçon de Sarah Simpkin [Getting Started with Markdown] (https://programminghistorian.org/en/lessons/getting-started-with-markdown).
+  - Pour vous guider, nous vous recommandons la leçon de Sarah Simpkin [Débuter avec Markdown](https://programminghistorian.org/fr/lecons/debuter-avec-markdown).
 - Figures&nbsp;: images / graphiques (si utilisés)
 - Données&nbsp;: livres de code / échantillons de données (si utilisés)
 
