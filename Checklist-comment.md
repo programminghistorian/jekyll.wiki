@@ -130,6 +130,7 @@ This lesson's sustainability + accessibility checks are in progress.
 
 
 Publisher's sustainability + accessibility actions:
+- [ ] Copyediting 
 - [ ] Typesetting
 - [ ] Addition of Perma.cc links
 - [ ] Addition of alt-text for all figures
