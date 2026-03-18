@@ -13,9 +13,9 @@ Contents of this page:
    - [Community and Sector Engagement](#5-Community-and-Sector-Engagement)  
    - [Governance, Records, and Reporting](#6-Governance-Records-and-Reporting)    
 - [Mutual Responsibilities and Annual Commitment Framework](#Mutual-Responsibilities-and-Annual-Commitment-Framework)
-   - [Annual Renewal of Commitment](#Annual-Renewal-of-Commitment)  
-   - [Expectations of Active Participation](#Expectations-of-Active-Participation)
-   - [Publication Output and Momentum](#Publication-Output-and-Momentum)
+   - [Annual Renewal of Commitment](#1-Annual-Renewal-of-Commitment)  
+   - [Expectations of Active Participation](#2-Expectations-of-Active-Participation)
+   - [Publication Output and Momentum](#3-Publication-Output-and-Momentum)
 ---
 
 ### Services to Publications
@@ -146,7 +146,9 @@ Editors who anticipate reduced availability are encouraged to communicate this e
 - Progressing assigned tasks within agreed timelines.
 - Communicating promptly if delays arise.
 - Contributing to discussions and decision-making processes relevant to their role.
-- Supporting the peer review and publication pipeline in line with agreed workflows.
+- Supporting the peer review and publication pipeline in line with agreed workflows.   
+- Supporting outreach and communications efforts by amplifying journal messages through personal and professional networks (e.g. via social media platforms where they are active).
+- Contributing to the Lesson Maintenance programme by assisting with the review, updating, and resolution of issues in published lessons as needed.  
 
 The aim is not rigid enforcement, but maintaining momentum and fairness across volunteer teams.
 
