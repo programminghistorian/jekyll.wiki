@@ -31,7 +31,7 @@ In this phase, your editor Editor @editor will read your lesson, and provide som
        } } }%%
 timeline
 Section Phase 1 <br> Submission
-Who worked on this? : Publishing Assistant (@assistant) 
+Who worked on this? : Publishing Manager (@manager) 
 All  Phase 1 tasks completed? : Yes
 Section Phase 2 <br> Initial Edit
 Who's working on this? : Editor (@editor)  
@@ -64,7 +64,7 @@ In this phase, your editor Editor @editor will read your lesson, and provide som
        } } }%%
 timeline
 Section Phase 1 <br> Submission
-Who worked on this? : Publishing Assistant (@assistant) 
+Who worked on this? : Publishing Manager (@manager) 
 All  Phase 1 tasks completed? : Yes
 Section Phase 2 <br> Initial Edit
 Who's working on this? : Editor (@editor)  
@@ -97,7 +97,7 @@ In this phase, your editor Editor @editor will read your lesson, and provide som
        } } }%%
 timeline
 Section Phase 1 <br> Submission
-Who worked on this? : Publishing Assistant (@assistant) 
+Who worked on this? : Publishing Manager (@manager) 
 All  Phase 1 tasks completed? : Yes
 Section Phase 2 <br> Initial Edit
 Who's working on this? : Editor (@editor)  
@@ -130,7 +130,7 @@ In this phase, your editor Editor @editor will read your lesson, and provide som
        } } }%%
 timeline
 Section Phase 1 <br> Submission
-Who worked on this? : Publishing Assistant (@assistant) 
+Who worked on this? : Publishing Manager (@manager) 
 All  Phase 1 tasks completed? : Yes
 Section Phase 2 <br> Initial Edit
 Who's working on this? : Editor (@editor)  
