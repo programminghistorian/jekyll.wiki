@@ -47,7 +47,7 @@ Promotion:
 - [ ] Prepare evergreen posts – @ManagingEditor, could you please provide x2 posts for future promotion via our social media channels? You can add these directly to the `ph-evergreens-bluesky` + `ph-evergreens-mastodon` spreadsheets that have been shared with you, or email them to me at admin[@]programminghistorian.org.
 
 Publisher's post-publication tasks:
-- [ ] Add lesson slug to the Annual Count of Published Lessons
+- [ ] Add lesson data to articles-published-dashboard
 - [ ] Update the ph_data folder in the ph-contributors repository 
 - [ ] Update username-log for social media @mentions
 - [ ] Archive file in ph-submissions
@@ -86,7 +86,7 @@ Promotion:
 - [ ] Prepare evergreen posts – @ManagingEditor, could you please provide x2 posts for future promotion via our social media channels? You can add these directly to the `ph-evergreens-bluesky` + `ph-evergreens-mastodon` spreadsheets that have been shared with you, or email them to me at admin[@]programminghistorian.org.
 
 Publisher's post-publication tasks:
-- [ ] Add lesson slug to the Annual Count of Published Lessons
+- [ ] Add lesson data to articles-published-dashboard
 - [ ] Update the ph_data folder in the ph-contributors repository 
 - [ ] Update username-log for social media @mentions
 - [ ] Archive file in ph-submissions
@@ -125,7 +125,7 @@ Promotion:
 - [ ] Prepare evergreen posts – @ManagingEditor, could you please provide x2 posts for future promotion via our social media channels? You can add these directly to the `ph-evergreens-bluesky` + `ph-evergreens-mastodon` spreadsheets that have been shared with you, or email them to me at admin[@]programminghistorian.org.
 
 Publisher's post-publication tasks:
-- [ ] Add lesson slug to the Annual Count of Published Lessons
+- [ ] Add lesson data to articles-published-dashboard
 - [ ] Update the ph_data folder in the ph-contributors repository 
 - [ ] Update username-log for social media @mentions
 - [ ] Archive file in ph-submissions
@@ -164,7 +164,7 @@ Promotion:
 - [ ] Prepare evergreen posts – @ManagingEditor, could you please provide x2 posts for future promotion via our social media channels? You can add these directly to the `ph-evergreens-bluesky` + `ph-evergreens-mastodon` spreadsheets that have been shared with you, or email them to me at admin[@]programminghistorian.org.
 
 Publisher's post-publication tasks:
-- [ ] Add lesson slug to the Annual Count of Published Lessons
+- [ ] Add lesson data to articles-published-dashboard
 - [ ] Update the ph_data folder in the ph-contributors repository 
 - [ ] Update username-log for social media @mentions
 - [ ] Archive file in ph-submissions
@@ -205,7 +205,7 @@ Promotion:
 - [ ] Prepare evergreen posts – @ManagingEditor, could you please provide x2 posts for future promotion via our social media channels? You can add these directly to the `ph-evergreens-bluesky` + `ph-evergreens-mastodon` spreadsheets that have been shared with you, or email them to me at admin[@]programminghistorian.org.
 
 Publisher's post-publication tasks:
-- [ ] Add lesson slug to the Annual Count of Published Lessons
+- [ ] Add lesson data to articles-published-dashboard
 - [ ] Update the ph_data folder in the ph-contributors repository 
 - [ ] Update username-log for social media @mentions
 - [ ] Archive file in ph-submissions
@@ -242,7 +242,7 @@ Promotion:
 - [ ] Prepare evergreen posts – @ManagingEditor, could you please provide x2 posts for future promotion via our social media channels? You can add these directly to the `ph-evergreens-bluesky` + `ph-evergreens-mastodon` spreadsheets that have been shared with you, or email them to me at admin[@]programminghistorian.org.
 
 Publisher's post-publication tasks:
-- [ ] Add lesson slug to the Annual Count of Published Lessons
+- [ ] Add lesson data to articles-published-dashboard
 - [ ] Update the ph_data folder in the ph-contributors repository 
 - [ ] Update username-log for social media @mentions
 - [ ] Archive file in ph-submissions
@@ -279,7 +279,7 @@ Promotion:
 - [ ] Prepare evergreen posts – @ManagingEditor, could you please provide x2 posts for future promotion via our social media channels? You can add these directly to the `ph-evergreens-bluesky` + `ph-evergreens-mastodon` spreadsheets that have been shared with you, or email them to me at admin[@]programminghistorian.org.
 
 Publisher's post-publication tasks:
-- [ ] Add lesson slug to the Annual Count of Published Lessons
+- [ ] Add lesson data to articles-published-dashboard
 - [ ] Update the ph_data folder in the ph-contributors repository 
 - [ ] Update username-log for social media @mentions
 - [ ] Archive file in ph-submissions
@@ -316,7 +316,7 @@ Promotion:
 - [ ] Prepare evergreen posts – @ManagingEditor, could you please provide x2 posts for future promotion via our social media channels? You can add these directly to the `ph-evergreens-bluesky` + `ph-evergreens-mastodon` spreadsheets that have been shared with you, or email them to me at admin[@]programminghistorian.org.
 
 Publisher's post-publication tasks:
-- [ ] Add lesson slug to the Annual Count of Published Lessons
+- [ ] Add lesson data to articles-published-dashboard
 - [ ] Update the ph_data folder in the ph-contributors repository 
 - [ ] Update username-log for social media @mentions
 - [ ] Archive file in ph-submissions
