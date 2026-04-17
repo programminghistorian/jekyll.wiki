@@ -78,6 +78,7 @@
 - [[Trustee Responsibilities]]
 - [[Trustee and Staff Roles]]
 - [[Services to Publications]]
+- [[Ombudspersons]]
 
 ----
 
