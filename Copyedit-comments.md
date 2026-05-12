@@ -77,7 +77,7 @@ This comment can be used as a template to post in the **Issue** comment thread w
 ```
 Hello @author and @editor, I've prepared a [PR with the copyedits for your review](https://github.com/programminghistorian/ph-submissions/pull/XXX).
 
-There, you'll be able to [review the 'rich-diff'](https://github.com/programminghistorian/ph-submissions/pull/XXX/files) to see my edits in detail. You'll also find brief instructions for how to reply to any questions or comments which came up during the copyedit.
+There, you'll be able to [review the 'rich-diff'](https://github.com/programminghistorian/ph-submissions/pull/XXX/changes) to see my edits in detail. You'll also find brief instructions for how to reply to any questions or comments which came up during the copyedit.
 
 When you're both happy, we can merge in the PR.
 ```
@@ -89,7 +89,7 @@ Bonjour @rédacteur·ice et @auteur·e,
 
 J'ai préparé une [« Pull Request »](https://github.com/programminghistorian/ph-submissions/pull/XXX) (demande de tirage) avec les corrections.
 
-Vous pourrez y [consulter le « rich-diff »](https://github.com/programminghistorian/ph-submissions/pull/XXX/files) pour voir mes modifications en détail. Vous trouverez également de brèves instructions sur la manière de répondre aux questions ou aux commentaires qui ont été formulés pendant la correction du texte.
+Vous pourrez y [consulter le « rich-diff »](https://github.com/programminghistorian/ph-submissions/pull/XXX/changes) pour voir mes modifications en détail. Vous trouverez également de brèves instructions sur la manière de répondre aux questions ou aux commentaires qui ont été formulés pendant la correction du texte.
 
 Lorsque vous serez satisfait·es, nous pourrons fusionner la branche de correction.
 ```
