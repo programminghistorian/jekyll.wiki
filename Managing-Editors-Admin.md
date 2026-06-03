@@ -99,11 +99,11 @@ managing_editor:
   pt: Forename Surname
 ```
 
-3. Update the name provided on our Lesson Query forms:
+3. Update the name provided on our Lesson Proposal forms:
 
 - EN https://programminghistorian.org/assets/forms/Lesson.Query.Form.txt
-- ES https://programminghistorian.org/assets/forms/Formulario.Consulta.Leccion.txt
-- FR https://programminghistorian.org/assets/forms/Formulaire.Tutoriel.txt
+- ES https://programminghistorian.org/assets/forms/convocatoria-de-propuestas.txt
+- FR https://programminghistorian.org/assets/forms/formulaire-proposition.txt
 - PT https://programminghistorian.org/assets/forms/formulario.proposta.licao.txt
 
 4. Update the Managing Editor's name across our Wikipedia entries:
