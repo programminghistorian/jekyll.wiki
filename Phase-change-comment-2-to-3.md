@@ -48,7 +48,7 @@ Who's working on this? : Author (@name)
 Expected completion date? : Month 1
 Section Phase 4 <br> Open Peer Review
 Who's responsible? : Reviewers (TBC) 
-Expected timeframe? : ~60 days after request is accepted
+Expected timeframe? : ~30 days after request is accepted
 [REPLACE WITH THREE BACKTICKS ```]
 
 >Note: _The Mermaid diagram above may not render on GitHub mobile. Please check in via desktop when you have a moment._
@@ -91,7 +91,7 @@ Who's working on this? : Author (@name)
 Expected completion date? : Month 1
 Section Phase 4 <br> Open Peer Review
 Who's responsible? : Reviewers (TBC) 
-Expected timeframe? : ~60 days after request is accepted
+Expected timeframe? : ~30 days after request is accepted
 [REPLACE WITH THREE BACKTICKS ```]
 
 >Note: _The Mermaid diagram above may not render on GitHub mobile. Please check in via desktop when you have a moment._
@@ -134,7 +134,7 @@ Who's working on this? : Author (@name)
 Expected completion date? : Month 1
 Section Phase 4 <br> Open Peer Review
 Who's responsible? : Reviewers (TBC) 
-Expected timeframe? : ~60 days after request is accepted
+Expected timeframe? : ~30 days after request is accepted
 [REPLACE WITH THREE BACKTICKS ```]
 
 >Note: _The Mermaid diagram above may not render on GitHub mobile. Please check in via desktop when you have a moment._
@@ -177,7 +177,7 @@ Who's working on this? : Author (@name)
 Expected completion date? : Month 1
 Section Phase 4 <br> Open Peer Review
 Who's responsible? : Reviewers (TBC) 
-Expected timeframe? : ~60 days after request is accepted
+Expected timeframe? : ~30 days after request is accepted
 [REPLACE WITH THREE BACKTICKS ```]
 
 >Note: _The Mermaid diagram above may not render on GitHub mobile. Please check in via desktop when you have a moment._
