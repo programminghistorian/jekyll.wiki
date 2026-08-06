@@ -64,6 +64,7 @@
 ### Lesson Production and Development  
 - [[Defining Difficulty]]  
 - [[Maintenance workflow]]
+- [[New Lesson Maintenance Policy]]
 
 ### Language and Writing    
 - [[Agreed Terminology for PH en français]]
