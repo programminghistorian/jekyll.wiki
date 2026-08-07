@@ -14,7 +14,7 @@ The image must be:
 - an illustration (not a photograph) 
 - at least 200 pixels width and height 
 
-Image collections of the [Public Domain Image Archive](https://pdimagearchive.org/), [British Library](https://www.flickr.com/photos/britishlibrary/albums), [Internet Archive Book Images](https://www.flickr.com/photos/internetarchivebookimages/), [Library of Congress Maps](https://www.loc.gov/maps/collections/) as well as their [Photos/Prints/Drawings](https://www.loc.gov/photos/collections/), or the [Virtual Manuscript Library of Switzerland](https://www.e-codices.unifr.ch/en) are useful places to search.
+Image collections of the [Public Domain Image Archive](https://pdimagearchive.org/), [British Library](https://huggingface.co/spaces/davanstrien/bl-images-search), [Internet Archive Book Images](https://www.flickr.com/photos/internetarchivebookimages/), [Library of Congress Maps](https://www.loc.gov/maps/collections/) as well as their [Photos/Prints/Drawings](https://www.loc.gov/photos/collections/), or the [Virtual Manuscript Library of Switzerland](https://www.e-codices.unifr.ch/en) are useful places to search.
 
 **Step 2. Save two versions**
 
