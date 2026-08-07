@@ -48,7 +48,7 @@ Authorial / editorial input to YAML:
 >- non-offensive
 >- an illustration (not a photograph)
 >- at least 200 pixels width and height
->- Image collections of the [British Library](https://www.flickr.com/photos/britishlibrary/albums), [Public Domain Archive](https://pdimagearchive.org/), [Internet Archive Book Images](https://www.flickr.com/photos/internetarchivebookimages/), [Library of Congress Maps](https://www.loc.gov/maps/collections/) as well as their [Photos/Prints/Drawings](https://www.loc.gov/photos/collections/) or the [Virtual Manuscript Library of 
+>- Image collections of the [British Library](https://huggingface.co/spaces/davanstrien/bl-images-search), [Public Domain Archive](https://pdimagearchive.org/), [Internet Archive Book Images](https://www.flickr.com/photos/internetarchivebookimages/), [Library of Congress Maps](https://www.loc.gov/maps/collections/) as well as their [Photos/Prints/Drawings](https://www.loc.gov/photos/collections/) or the [Virtual Manuscript Library of 
 >Switzerland](https://www.e-codices.unifr.ch/en) are useful places to search
 
 - [ ] Provide `avatar_alt:` (visual description of that thumbnail image)
