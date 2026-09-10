@@ -31,17 +31,20 @@ Welcome / bienvenidos / bienvenue / bem-vindos, Forename! Welcome to the _Progra
 - [ ] @anisa-hawes will introduce you to our Active Lessons Project Board
 - [ ] @anisa-hawes will introduce you to our ph-submissions repository and our editorial workflow
 - [ ] @anisa-hawes will invite you to our GitHub organisation so you can contribute to the site
-- [ ] @anisa-hawes will invite you to our Google Group, Slack and Discord communities
+- [ ] @anisa-hawes will invite you to our Slack and Discord communities
 - [ ] @anisa-hawes will add your name to our Register of Members
+- [ ] @anisa-hawes will invite you to the next scheduled [Community Calls](https://github.com/programminghistorian/jekyll/issues/3787)
 
 ## What you need to do:
 
-- [ ] Provide/set up a Google-enabled email address for our Google Group
 - [ ] Provide/set up a GitHub username for our Submissions Repository
 - [ ] [Read the Overview of our Editorial Workflow](https://github.com/programminghistorian/ph-submissions/wiki/Overview-of-Editorial-workflow)
-- [ ] Read the [author](https://programminghistorian.org/en/author-guidelines), [reviewer](https://programminghistorian.org/en/reviewer-guidelines) and [translator](https://programminghistorian.org/en/translator-guidelines) guidelines pages of our website 
-- [ ] Read the [Privileges and Responsibilities of Membership page of our Wiki](https://github.com/programminghistorian/jekyll/wiki/Privileges-and-Responsibilities-of-Membership)
+- [ ] Read the [Mutual Responsibilities and Annual Commitment Framework on our Wiki](https://github.com/programminghistorian/jekyll/wiki/Services-to-Publications#mutual-responsibilities-and-annual-commitment-framework-1)
 - [ ] Read the [Code of Conduct](https://github.com/programminghistorian/jekyll/blob/gh-pages/CODE_OF_CONDUCT.md)
+
+## The Culture of our Project
+
+We have invited you to join the team because we value your opinions. We encourage all of our editors to contribute to discussions on GitHub or via email, and to civilly express their views, even if they disagree with any or all other members. This right to express one's opinions is central to our project. Please take this to heart.
 
 ## The Culture of our Project
 
