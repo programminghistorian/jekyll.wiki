@@ -29,7 +29,7 @@ Welcome / bienvenidos / bienvenue / bem-vindos, Forename! Welcome to the _Progra
 
 - [ ] Our Publishing Team will add your profile to [the Project Team pages](https://programminghistorian.org/en/project-team) of our website 
 - [ ] @anisa-hawes will introduce you to our Active Lessons Project Board
-- [ ] @anisa-hawes will introduce you to our ph-submissions repository and our editorial workflow
+- [ ] @anisa-hawes will introduce you to our ph-submissions repository and our publishing workflow
 - [ ] @anisa-hawes will invite you to our GitHub organisation so you can contribute to the site
 - [ ] @anisa-hawes will invite you to our Slack and Discord communities
 - [ ] @anisa-hawes will add your name to our Register of Members
