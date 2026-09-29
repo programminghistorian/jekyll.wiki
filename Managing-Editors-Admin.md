@@ -126,7 +126,8 @@ English:
 * Jessica Parr (2017-2018)
 * Anandi Silva Knuppel (2018-2019)
 * Sarah Melton (2019-2022)
-* Alex Wermer-Colan (2023-Present)
+* Alex Wermer-Colan (2023-2026)
+* Laura Alice Chapot (2026-Present)
 
 Spanish:
 * Antonio Rojas (2017-2018)
@@ -136,7 +137,8 @@ Spanish:
 
 French
 * Sofia Papastamkou (2018-2022)
-* Marie Flesh (2022-Present)
+* Marie Flesh (2022-2026)
+* Daphné Mathelier (2026-Present)
 
 Portuguese
 * Daniel Alves (2021-2024)
