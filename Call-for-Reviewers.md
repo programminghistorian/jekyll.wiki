@@ -72,7 +72,7 @@ Thank you.
 
 ## Questions
 
-If you’d like to ask any questions, please write to the Managing Editor of _Programming Historian in English_, [Alex Wermer-Colan](mailto:english@programminghistorian.org) or to our Publishing Manager, [Anisa Hawes](mailto:admin@programminghistorian.org).
+If you’d like to ask any questions, please write to the Managing Editor of _Programming Historian in English_, [Managing Editor](mailto:english@programminghistorian.org) or to our Publishing Manager, [Anisa Hawes](mailto:admin@programminghistorian.org).
 
 ## Some background about _Programming Historian_
 
