@@ -16,6 +16,7 @@
 - [[DOI]]  
 - [[Gallery image]]
 - [[Checklist comment]]
+- [[Technical context box]]
 - [[Handover comment]]     
 - [[Closing comment]]
 
