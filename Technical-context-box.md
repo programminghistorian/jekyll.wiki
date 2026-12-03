@@ -56,7 +56,7 @@ Contents of this page:
     <dt><b>Servicios externos:</b></dt>
     <dd>[Indica si la lección depende de API, servicios web o plataformas en línea]</dd>
     <dt><b>Última prueba:</b></dt>
-    <dd>Durante la revisión por pares, en septiembre de 2026</dd>
+    <dd>Durante la revisión por pares, en [mes de YYYY]</dd>
   </dl>
 </div>
 ```
