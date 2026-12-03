@@ -55,8 +55,8 @@ Contents of this page:
     <dd>[Título del conjunto de datos, versión o lanzamiento, fuente y enlace de acceso]</dd>
     <dt><b>Servicios externos:</b></dt>
     <dd>[Indica si la lección depende de API, servicios web o plataformas en línea]</dd>
-    <dt><b>Testing information:</b></dt>
-    <dd>Tested during peer review in [month year]</dd>
+    <dt><b>Última prueba:</b></dt>
+    <dd>Durante la revisión por pares, en septiembre de 2026</dd>
   </dl>
 </div>
 ```
