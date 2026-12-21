@@ -25,9 +25,9 @@ Contents of this page:
     <dt><b>Hardware or resource requirements:</b></dt>
     <dd>[RAM, GPU, disk space]</dd>
     <dt><b>Software and dependencies:</b></dt>
-    <dd>[Main programming language or software/tool, key packages/libraries, and relevant versions]</dd>
+    <dd markdown="span">[Main programming language or software/tool, key packages/libraries, and relevant versions]</dd>
     <dt><b>Data:</b></dt>
-    <dd>[Dataset title, version or release, source, and access link]</dd>
+    <dd markdown="span">[Dataset title, version or release, source, and access link]</dd>
     <dt><b>External services:</b></dt>
     <dd>[Whether the lesson relies on APIs, web services, or online platforms]</dd>
     <dt><b>Testing information:</b></dt>
@@ -49,10 +49,10 @@ Contents of this page:
     <dd>[Sistema(s) operativo(s) y versión(es)]</dd>
     <dt><b>Requisitos de hardware o recursos:</b></dt>
     <dd>[Memoria RAM, GPU, espacio en disco]</dd>
-    <dt><b>Software y dependencias:</b></dt>
+    <dd markdown="span">Software y dependencias:</b></dt>
     <dd>[Lenguaje de programación principal o software/herramienta, paquetes/bibliotecas clave y versiones correspondientes]</dd>
     <dt><b>Datos:</b></dt>
-    <dd>[Título del conjunto de datos, versión o lanzamiento, fuente y enlace de acceso]</dd>
+    <dd markdown="span">[Título del conjunto de datos, versión o lanzamiento, fuente y enlace de acceso]</dd>
     <dt><b>Servicios externos:</b></dt>
     <dd>[Indica si la lección depende de API, servicios web o plataformas en línea]</dd>
     <dt><b>Última prueba:</b></dt>
@@ -75,9 +75,9 @@ Contents of this page:
     <dt><b>Requisitos de hardware ou de outros recursos:</b></dt>
     <dd>[Memória RAM, GPU e espaço em disco]</dd>
     <dt><b>Software e dependências:</b></dt>
-    <dd>[Linguagem de programação, software ou ferramenta principal, pacotes ou bibliotecas essenciais e versões relevantes]</dd>
+    <dd markdown="span">[Linguagem de programação, software ou ferramenta principal, pacotes ou bibliotecas essenciais e versões relevantes]</dd>
     <dt><b>Dados:</b></dt>
-    <dd>[Título do dataset, versão ou edição, fonte e link de acesso]</dd>
+    <dd markdown="span">[Título do dataset, versão ou edição, fonte e link de acesso]</dd>
     <dt><b>Serviços externos:</b></dt>
     <dd>[Indicar se a lição depende de APIs, serviços web ou plataformas online]</dd>
     <dt><b>Informações sobre os testes:</b></dt>
