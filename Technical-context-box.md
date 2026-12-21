@@ -60,3 +60,28 @@ Contents of this page:
   </dl>
 </div>
 ```
+
+## Português
+
+```
+<div class="alert alert-info">
+  <h3>Contexto técnico da lição</h3>
+  <p><em>Este quadro resume o contexto técnico da lição: o software e os dados utilizados, o hardware e os serviços necessários e os sistemas operacionais em que a lição foi testada.</em></p>
+  <dl>
+    <dt><b>Ambientes computacionais compatíveis:</b></dt>
+    <dd>[Ambientes para os quais a lição foi desenvolvida]</dd>
+    <dt><b>Compatibilidade testada:</b></dt>
+    <dd>[Sistemas operacionais e versões em que a lição foi testada]</dd>
+    <dt><b>Requisitos de hardware ou de outros recursos:</b></dt>
+    <dd>[Memória RAM, GPU e espaço em disco]</dd>
+    <dt><b>Software e dependências:</b></dt>
+    <dd>[Linguagem de programação, software ou ferramenta principal, pacotes ou bibliotecas essenciais e versões relevantes]</dd>
+    <dt><b>Dados:</b></dt>
+    <dd>[Título do dataset, versão ou edição, fonte e link de acesso]</dd>
+    <dt><b>Serviços externos:</b></dt>
+    <dd>[Indicar se a lição depende de APIs, serviços web ou plataformas online]</dd>
+    <dt><b>Informações sobre os testes:</b></dt>
+    <dd>Lição testada durante a revisão por pares em [mês e ano].</dd>
+  </dl>
+</div>
+```
